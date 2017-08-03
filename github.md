@@ -2,8 +2,8 @@ Github and Code Repositories
 ============================
 
 * [Introduction](#Introduction)
-* [Opening a GitHub Account and & Setting Up Git](#Opening a GitHub Account and & Setting Up Git)
-* [Teams & Repositories](#teams & repositories)
+* [Opening a GitHub Account and & Setting Up Git](#Opening-a-GitHub-Account-&-Setting-Up-Git)
+* [Teams & Repositories](#teams-&-repositories)
 
 
 ## Introduction
