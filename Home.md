@@ -2,7 +2,7 @@
 
 * [Welcome!](#welcome!)
 * [Main Topics](#main-topics)
-* [Lab Specific Topics](#lab-specific-topics)
+* [Lab-Specific Topics](#lab-specific-topics)
 * [Additional Resources](#additional-resources)
 
 ## Welcome!
@@ -18,11 +18,11 @@ This wiki is aimed to be your one-stop shop for all information you might need t
 
 ## Lab Specific Topics
 
-* [Augmented Cognition Lab](AC)
-* [Biomedical Signal Processing Lab](BSP)
-* [Cognitive Systems Lab](CSL)
-* [Data, Networks, and Algorithms Lab](DNAL)
-* [Machine Learning Lab](ML)
+* [**AC:** Augmented Cognition Lab](AC)
+* [**BSP:** Biomedical Signal Processing Lab](BSP)
+* [**CSL:** Cognitive Systems Lab](CSL)
+* [**DNAL:** Data, Networks, and Algorithms Lab](DNAL)
+* [**ML:** Machine Learning Lab](ML)
 
 ## Additional Resources
 
