@@ -2,8 +2,8 @@ Github and Code Repositories
 ============================
 
 * [Introduction](#Introduction)
-* [Opening a GitHub Account and & Setting Up Git](#opening)
-* 
+* [Opening a GitHub Account and & Setting Up Git](#Opening a GitHub Account and & Setting Up Git)
+* [Teams & Repositories](#teams & repositories)
 
 
 ## Introduction
@@ -32,4 +32,4 @@ If another reasonably knowledgeable and capable person cannot (1) use your code 
 5. Remember to assign your full name (First Last) and ECE email address correctly in any GIT software you use. When you commit a code to a repository these credentials are used to show who committed the code.
 
 
-
+## Teams & Repositories
