@@ -58,7 +58,7 @@ The recommended behavior for how to share SPIRAL projects with teams is as follo
 
 ## Individual Collaborators
 
-Individual collaborators (either internal or external) can also be added to a project. If you intend to add a lot of internal collaborators, you might as well create a new team. **Instructions on how to add individual collaborators (either internal or external) can be found [here](https://help.github.com/categories/managing-repository-collaborators/).**
+Individual collaborators (either internal or external) can also be added to a project. If you intend to add a lot of internal collaborators, you might as well create a new [team](#team). **Instructions on how to add individual collaborators (either internal or external) can be found [here](https://help.github.com/categories/managing-repository-collaborators/).**
 
 ## Making a Repository Public
 
