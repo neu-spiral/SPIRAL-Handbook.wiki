@@ -7,7 +7,7 @@
 
 ## Welcome!
 
-This wiki is aimed to be your one-stop shop for all information you might need to thrive at SPIRAL. Please use it early and use it often. If something in this wiki is wrong, feel free to fix it. If something that a SPIRAL member should know is not here, feel free to add it. Above all, do *not* be afraid of breaking something: when in doubt, edit away.
+This wiki is aimed to be your one-stop shop for all information you might need to thrive at SPIRAL. Please use it early and use it often. If something in this wiki is wrong, feel free to fix it. If something that a SPIRAL member should know is not here, feel free to add it. Above all, do *not* be afraid of breaking something: when in doubt, edit!
 
 ## Main Topics
 
@@ -16,7 +16,7 @@ This wiki is aimed to be your one-stop shop for all information you might need t
 * [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki)
 
 
-## Lab Specific Topics
+## Lab-Specific Topics
 
 * [**AC:** Augmented Cognition Lab](AC)
 * [**BSP:** Biomedical Signal Processing Lab](BSP)
