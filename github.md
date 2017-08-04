@@ -36,14 +36,30 @@ If another reasonably knowledgeable and capable person cannot (1) use your code 
 ## Repositories
 
 
-Follow [these instructions](https://help.github.com/articles/creating-a-new-repository/) to create a new repository. Make sure that you assign it to the `neu-spiral` organization and to set it to `private`. If you do not import it to `neu-spiral`, it may automatically become public.
+**Follow [these instructions](https://help.github.com/articles/creating-a-new-repository/) to create a new git repository**. Make sure that you assign it to the `neu-spiral` organization and to set it to `private`. If you do not import it to `neu-spiral`, it may automatically become public.
 
-Repositories from bitbucket, gitlab, or elsewhere, can be seamlessly transferred to github. Instructions on how to import a repository from, e.g., bitbucket, are [here](https://help.github.com/articles/importing-a-repository-with-github-importer/). Make sure that you import the project to `neu-spiral`, as opposed to your personal account, and that you make the repository private. Once a repository has been imported, it is very easy to change any local copies (e.g., on your laptop or on discovery) to make them point to github rather than bitbucket. Instructions on how to make local repo copy point to github rather than bitbucket are here.
+Repositories from bitbucket, gitlab, or elsewhere, can be seamlessly transferred to github. **Instructions on how to import a repository from, e.g., bitbucket, are [here](https://help.github.com/articles/importing-a-repository-with-github-importer/)**. Make sure that you import the project to `neu-spiral`, as opposed to your personal account, and that you make the repository private. Once a repository has been imported, it is very easy to change any local copies (e.g., on your laptop or on discovery) to make them point to GitHub rather than, e.g., bitbucket. **Instructions on how to make local repo copy point to github rather than bitbucket are [here](https://help.github.com/articles/changing-a-remote-s-url/).**
 
 Once you have created a repository you may want to [invite team members](#teams) to collaborate with you, or invite [external collaborators](#individual-collaborators). Finally, once a project is good to be shared with the outside world, you may want to [make it public](#making-a-repository-public).
 
 ## Teams
 
+The `neu-spiral` organization has a hierarchical structure, and all its members are organized in teams. Everyone belongs to the `spiral` team. You should also belong to your lab/group team. If you are participating in a project, you may also belong to the team that is responsible for maintaining this project. You may want to create a new team; **instructions on how to create a team can be found [here](https://help.github.com/articles/creating-a-team/).**
+
+Once you create a repository, it is by default only viewable and editable by you. You may want to make it available to one or more teams. **Instructions on how to give access to a team to your repository can be found [here](https://help.github.com/articles/managing-team-access-to-an-organization-repository/).** 
+
+The recommended behavior for how to share SPIRAL projects with teams is as follows:
+
+* If your repository belongs to a project, give *write* permissions to the entire team of that project.   
+* In addition, give *read* permissions to any SPIRAL groups may in any way related or affiliated with the project.
+* In addition, give appropriate (read or write) permissions to any external collaborators. 
+
+**Example**: Suppose that you created new repository named ASSIST, containing the code for the NSF NSF-funded project ASSIST. This project includes SPIRAL members from the CSL, ML, and DNAL labs, and a few external collaborators. The repository for  should then be shared with *write* permissions with the entire ASSIST team. It should also be shared with *read* permissions withe CSL, ML, and DNAL teams. Finally, external collaborators should be [invited as individual collaborators](#individual-collaborators). 
+
 ## Individual Collaborators
 
+Individual collaborators (either internal or external) can also be added to a project. If you intend to add a lot of internal collaborators, you might as well create a new team. **Instructions on how to add individual collaborators (either internal or external) can be found [here](https://help.github.com/categories/managing-repository-collaborators/).**
+
 ## Making a Repository Public
+
+Once you have published a paper, you may want to make the code you used for this paper public. **Instructions on how to make a repository public can be found [here](https://help.github.com/articles/making-a-private-repository-public/)**. Before doing so, make sure that it is released under the right [software license](https://help.github.com/articles/licensing-a-repository/), and that your code is well-documented; in particular, your repository should contain a [`README.md` file](https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github/), written in [markdown language](https://guides.github.com/features/mastering-markdown/).
