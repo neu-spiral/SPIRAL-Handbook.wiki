@@ -54,7 +54,7 @@ The recommended behavior for how to share SPIRAL projects with teams is as follo
 * In addition, give *read* permissions to any SPIRAL groups may in any way related or affiliated with the project.
 * In addition, give appropriate (read or write) permissions to any external collaborators. 
 
-**Example**: Suppose that you created new repository named ASSIST, containing the code for the NSF NSF-funded project ASSIST. This project includes SPIRAL members from the CSL, ML, and DNAL labs, and a few external collaborators. The repository for  should then be shared with *write* permissions with the entire ASSIST team. It should also be shared with *read* permissions withe CSL, ML, and DNAL teams. Finally, external collaborators should be [invited as individual collaborators](#individual-collaborators). 
+**Example**: Suppose that you created new repository named ASSIST, containing the code for the NSF-funded project ASSIST. This project includes SPIRAL members from the CSL, ML, and DNAL labs, and a few external collaborators. The repository for  should then be shared with *write* permissions with the entire ASSIST team. It should also be shared with *read* permissions withe CSL, ML, and DNAL teams. Finally, external collaborators should be [invited as individual collaborators](#individual-collaborators). 
 
 ## Individual Collaborators
 
