@@ -8,6 +8,12 @@ Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up
 In your Google Calendar (gCal) settings, allow incoming invitations to appear automatically in the calendar view.
 Click on GEAR (top-right), select SETTINGS, in GENERAL select “Yes” for “Automatically add invitations…”
 
+### Adding a calendar
+- Open Google Calendar. 
+- On the left side, click Other calendars.
+- Select *Add a friend's calendar*
+- Enter the address of the calendar.
+
 ### Spiral Unavailability Calendar ([SUC](mailto:0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com)): 
 We rely on BUC entries (in Google Calendar) to quickly determine if a team member is expected to be around or not. Please make sure that BUC accurately reflects your planned time-off and recurring absence due to classes, TA duty, etc.
 For planned time off, enter an all-day event that spans the dates you will be out. 
