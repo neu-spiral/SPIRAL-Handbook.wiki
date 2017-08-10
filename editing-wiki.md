@@ -9,23 +9,26 @@ If something is missing from this wiki, please add it! If something in this wiki
 
 This wiki is written in [markdown](https://guides.github.com/features/mastering-markdown/) language, the same language use to generate most of the documentation in GitHub, including `README.md` files. You can use the following tutorials to familiarize yourself with markdown and wiki functionalities.
 
+* [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Markdown Tutorial](https://guides.github.com/features/mastering-markdown/)
 * [GitHub Wikis](https://help.github.com/articles/about-github-wikis/)
+* [Writing on Github](https://help.github.com/categories/writing-on-github/)
+
 
 ## General Editing Rules
 
 * **When in doubt, edit!** This wiki is, in itself, a git repository, so any mistake you make can be instantly and easily corrected.
 * You can edit everything by clicking on the various `edit` buttons
 * `GitHub` will display a summary of markdown rules on the top of the page. This contains most of the markdown syntax you will ever need to create a page
-* Try to maintain a uniform look and feel across pages, including 
-  * Use headers (syntax: `#`,`##`,`###`) for title pages, sections, subsections, etc.
-  * Add a list of references to sections in the page at the beginning of the page.
-  * Use bulleted lists (syntax: `*`) when you wish to represent listed items
-  * Use code blocks when you want to write code like:
+* Try to maintain a uniform look and feel across pages. For example:
+  * Use [headers](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers) for title pages, sections, subsections, etc.
+  * Add a [list](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#lists) of [references](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links) to sections in the page at the beginning of the page.
+  * Use [lists](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#lists) when you wish to represent listed items.
+  * Use [code blocks](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code) when you want to write code like:
       ```python
           for key in d:
               d[key] += 1 
-              print d[key]
+              print 'Dictionary value after incrementing by one is:',d[key]
       ```  
 
 > **Tip** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
