@@ -120,7 +120,8 @@ Please ask coauthors how they like their name spelled.
 Deniz prefers: Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
 
 Please use the following affiliation and emails with appropriate usernames for CSL coauthors:
-		Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
-		`{username1, username, erdogmus}@ece.neu.edu`
+		
+> Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
+> `{username1, username, erdogmus}@ece.neu.edu`
 
 
