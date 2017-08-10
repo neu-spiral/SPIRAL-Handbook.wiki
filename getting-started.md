@@ -20,7 +20,7 @@ This is a check-list with things new SPIRAL members need to get themselves start
  
 - **Get ECE email account** [here](https://www2.coe.neu.edu/account/register.cgi). Try to get your family name as username (if available). Add your ECE email as altenative email to your gmail ([how-to](email-cal#alternate-emails)).  
 - **Get VPN client** [here](https://vpn.northeastern.edu/global-protect/login.esp)
-- Send email to Fred DellaPorta (help@coe.neu.edu, cc erdogmus@ece.neu.edu) and ask for **access to SPIRAL server**. 
+- [**Get access to SPIRAL server**](computing-resources#s-drive). 
 - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for **ShareLatex License**. After Fred confirms your ShareLatex license, register at www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
 - Go to **https://rooms.ece.neu.edu** and login with your ECE/COE account credentials (this registers you as a user). Then send an email to Fred DellaPorta (help@ece.neu.edu) and ask for permission to make reservations through this portal.
 - **[Get GitHub account](https://github.com/join)** using your ECE email (if you already have one, add your ECE email to your account). Ask your advisor to add you on SPIRAL team on GitHub and any other appropriate teams. More info on git &
