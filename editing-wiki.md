@@ -22,7 +22,7 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
   * Add a list of references to sections in the page at the beginning of the page.
   * Use bulleted lists (syntax: `*`) when you wish to represent listed items
   * Use code blocks when you want to write code like:
-      ```(python)
+      ```python
           for key in d:
               d[key] += 1 
       ```  
