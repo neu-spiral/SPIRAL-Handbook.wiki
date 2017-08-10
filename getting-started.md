@@ -10,7 +10,9 @@ This is a check-list with things new SPIRAL members need to get themselves start
 
 - **For TF-306:** Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/EXEC) (if needed, supervisor: Stephen Keane). Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". More info about TF Resources can be found [here](computing-resources#tf)
 - **For ISEC:** TBA
-- Protip: [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to open the doors with your phone.
+
+> **Pro-tip!** [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to 
+> open the doors with your phone.
 
 ## Google Services
    - A lot of services used in SPIRAL depends on google infrastructure. If you don't have one already, **[create a gmail account](www.gmail.com)**. 
@@ -26,6 +28,10 @@ This is a check-list with things new SPIRAL members need to get themselves start
 - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for **ShareLatex License**. After Fred confirms your ShareLatex license, register at www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
 - Go to **https://rooms.ece.neu.edu** and login with your ECE/COE account credentials (this registers you as a user). Then send an email to Fred DellaPorta (help@ece.neu.edu) and ask for permission to make reservations through this portal.
 - **[Get GitHub account](https://github.com/join)** using your ECE email (if you already have one, add your ECE email to your account). Ask your advisor to add you on SPIRAL team on GitHub and any other appropriate teams. More info on git &
- GitHub [here](github). (Protip: [request an academic discount](https://education.github.com/discount_requests/new) to have unlimited private repos for free)
+ GitHub [here](github). 
+
+> **Pro-tip!** [request an academic discount](https://education.github.com/discount_requests/new) to 
+> have unlimited private repos for free
+
 - Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki)
 - (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/)  
