@@ -3,7 +3,7 @@
 
 
 
-# Basic paper writing and formatting advice
+## Basic paper writing and formatting advice
 
 * Read `B:\CSL\_Resources\ScholarlyWriting`
 * Have something interesting to say; say it; stop.
@@ -12,7 +12,7 @@
 * Always put (physically) meaningful axis labels and descriptive titles on figures.
 * CSL presentations/posters must use these templates: B:\CSL\_Resources\Templates
 
-# First author checklist for all written products
+## First author checklist for all written products
 
 * Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
 * Initiate a product package in `B:\CSL\WorkingOn`
@@ -21,7 +21,7 @@
 * Email submitted version to coauthors (ShareLatexZIP + PDF) immediately after submission.
 * Provide timely updates to coauthors about all status changes; update package in `B/CSL`.
 
-# Product Package
+## Product Package
 
 All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `B:\CSL\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
 
@@ -36,7 +36,7 @@ All code and data will be made available on the internet. Our goal is reproducib
 
 > **Tip.** If code/data for package are identical to existing package coded with S or DT, may put a `readme.txt` pointing to source.
 
-## Package Naming Convention
+## Package Naming Conventions
 
 Each product must have a unique identifier according to the following convention: 
 
@@ -54,7 +54,50 @@ Here, **Author =** Family name of first author; **Title =** A short descriptive 
 |**D =** Ph.D. Dissertation  | **M =** Media files           | **S =** Software | |
  
 
+## Archiving packages in `B:\CSL`
 
+The first author is responsible for updating package folders in `B/CSL` and moving them through `/WorkingOn` to `/Submitted` to other appropriate folders as status changes occur. Each package in `B/CSL` follows this trajectory in time:
 
+* Initiate in `\WorkingOn` (use `_venueTBD_yearTBD` if these parts are unknown at the time)
+* When submitted move to `\Submitted` (now _venue should be known; leave `_yearTBD` if this is still uncertain)
+  * If accepted, leave in `\Submitted` but prepend `___Accepted___` to the folder name (temporary indicator) 
+  * If rejected move to `\Year\Rejected`
+* When published move to appropriate subfolder `\Year` (and insert `_year` value as appropriate in package name)
+
+Data acquired for projects (from experiments we conduct or from collaborators) must be archived as a product coded with DT, including descriptive documentation (paper, code for acquisition etc, as appropriate). Other product packages that make use of a raw DT package, need not copy the raw data files into their data subfolders, however they should include any processed data generated in process under their data folder, citing the raw DT package as the source as appropriate. This will: 
+1) achieve archival raw data organization to enable reproducible research and data reusability, 
+2) avoid duplicate copies of raw data.
+
+## Acknowledgment Text for Products
+
+Please use the following generic acknowledgement sentences as appropriate for your particular product. Most of the time, these should be sufficient, but just to make sure, the first author should confirm with all coauthors. Others may want to acknowledge additional grants.
+
+### Brain-interfaces (possibly including some SHARP papers)
+
+Our work is supported by NSF (IIS-1149570, CNS-1544895), NIDLRR (90RE5017-02-01), and NIH (R01DC009834). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+
+### Retina (on a case by case basis, we may cite other grants, please ask Deniz)
+
+Our work is supported by NSF (SCH-1622536) and NIH (R01EY019474). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+
+### SHARP (on a case by case basis, we may cite other grants, please ask Deniz)
+Our work is supported by IARPA (2014-13121700007). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+
+### Protein (on a case by case basis, we may cite other grants, please ask Deniz)
+Our work is supported by NSF (MSB-1158340). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+
+### LabError (on a case by case basis, we may cite other grants, please ask Deniz)
+Our work is supported by NSF (IIS-1118061, IIS-1149570). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+Additional sentence if Todd Leen is co-author: “Todd Leen was supported by NSF grant IIS-1258633.” Todd’s affiliation is Georgetown University.
+
+## Additional notes regarding the title/author segments of publications.
+
+Please ask coauthors how they like their name spelled.
+
+Deniz prefers: Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
+
+Please use the following affiliation and emails with appropriate usernames for CSL coauthors:
+		Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
+		`{username1, username, erdogmus}@ece.neu.edu`
 
 
