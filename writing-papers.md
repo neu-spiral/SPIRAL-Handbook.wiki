@@ -1,5 +1,15 @@
 # Writing Papers
 
+* [Basic Paper Writing and Formatting Advice](#Basic-Paper-Writing-and-Formatting-Advice)
+* [First Author Checklist for All Written Products](#First-Author-Checklist-for-All-written-products)
+* [Product Package](#Product-Package)
+* [Package Naming Conventions](#Package-Naming-Conventions)
+* [Archiving Packages](#archiving-packages)
+* [Acknowledgment Text](#Acknowledgment-Text)
+* [Additional Notes](#Additional-Notes)
+
+--
+
 You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules and tips.
 
 
@@ -13,7 +23,7 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 * Always put (physically) meaningful axis labels and descriptive titles on figures.
 * CSL presentations/posters must use these templates: `B:\CSL\_Resources\Templates`
 
-## First author checklist for all written products
+## First Author Checklist for All Written Products
 
 * Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
 * Initiate a product package in `B:\CSL\WorkingOn`
@@ -60,8 +70,8 @@ Here:
 |**D =** Ph.D. Dissertation  | **M =** Media files           | **S =** Software | |
  
 
-## Archiving packages in `B:\CSL`
-
+## Archiving Packages
+ 
 The first author is responsible for updating package folders in `B/CSL` and moving them through `/WorkingOn` to `/Submitted` to other appropriate folders as status changes occur. Each package in `B/CSL` follows this trajectory in time:
 
 * Initiate in `\WorkingOn` (use `_venueTBD_yearTBD` if these parts are unknown at the time)
@@ -74,7 +84,7 @@ Data acquired for projects (from experiments we conduct or from collaborators) m
 1) achieve archival raw data organization to enable reproducible research and data reusability, 
 2) avoid duplicate copies of raw data.
 
-## Acknowledgment Text for Products
+## Acknowledgment Text 
 
 Please use the following generic acknowledgement sentences as appropriate for your particular product. Most of the time, these should be sufficient, but just to make sure, the first author should confirm with all coauthors. Others may want to acknowledge additional grants.
 
@@ -97,7 +107,7 @@ Our work is supported by NSF (IIS-1118061, IIS-1149570). Relevant code and data 
 
 Additional sentence if Todd Leen is co-author: “Todd Leen was supported by NSF grant IIS-1258633.” Todd’s affiliation is Georgetown University.
 
-## Additional notes regarding the title/author segments of publications.
+## Additional Notes 
 
 Please ask coauthors how they like their name spelled.
 
