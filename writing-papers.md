@@ -1,16 +1,17 @@
 # Writing Papers
 
+You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules and tips.
 
 
-
-## Basic paper writing and formatting advice
+## Basic Paper Writing and Formatting Advice
 
 * Read `B:\CSL\_Resources\ScholarlyWriting`
+* Use [LaTex](latex)
 * Have something interesting to say; say it; stop.
 * Use consistent and rigorous notation in equations. Use a crisp language.
 * Do not ever use default Matlab figure settings for lines and fonts.
 * Always put (physically) meaningful axis labels and descriptive titles on figures.
-* CSL presentations/posters must use these templates: B:\CSL\_Resources\Templates
+* CSL presentations/posters must use these templates: `B:\CSL\_Resources\Templates`
 
 ## First author checklist for all written products
 
@@ -88,6 +89,7 @@ Our work is supported by NSF (MSB-1158340). Relevant code and data will be disse
 
 ### LabError (on a case by case basis, we may cite other grants, please ask Deniz)
 Our work is supported by NSF (IIS-1118061, IIS-1149570). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+
 Additional sentence if Todd Leen is co-author: “Todd Leen was supported by NSF grant IIS-1258633.” Todd’s affiliation is Georgetown University.
 
 ## Additional notes regarding the title/author segments of publications.
