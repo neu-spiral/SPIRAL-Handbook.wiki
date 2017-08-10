@@ -5,6 +5,8 @@
 
 If something is missing from this wiki, please add it! If something in this wiki is wrong, please fix it! This wiki is meant to help people exactly like you, so you are the best judge or what should or should not be here, on whether it is useful.
 
+You can edit everything by clicking on the various `edit` buttons. GitHub will immediately display an editor, including a summary of markdown rules on the very top of the page. This contains most of the markdown syntax you will ever need while editing this wiki.
+
 ## Markdown and Tutorials
 
 This wiki is written in [markdown](https://guides.github.com/features/mastering-markdown/) language, the same language use to generate most of the documentation in GitHub, including `README.md` files. You can use the following tutorials to familiarize yourself with markdown and wiki functionalities.
@@ -18,8 +20,7 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
 ## General Editing Rules
 
 * **When in doubt, edit!** This wiki is, in itself, a git repository, so any mistake you make can be instantly and easily corrected.
-* You can edit everything by clicking on the various `edit` buttons
-* `GitHub` will display a summary of markdown rules on the top of the page. This contains most of the markdown syntax you will ever need to create a page
+* 
 * Try to maintain a uniform look and feel across pages. For example:
   * Use [headers](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers) for title pages, sections, subsections, etc.
   * Add a [list](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#lists) of [references](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links) to sections in the page at the beginning of the page.
@@ -30,6 +31,7 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
               d[key] += 1 
               print 'Dictionary value after incrementing by one is:',d[key]
       ```  
+  * If you edit the [home](home) page, particularly links in [Main Topics](home#main-topics), [Lab-Specific Topics](home#lab-specific-topics), make sure to reflect these changes also in the [sidebar](sidebar): this is **does not** happen automatically.
 
 > **Tip.** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
 > or any page on this wiki, and inspect its markdown code.
