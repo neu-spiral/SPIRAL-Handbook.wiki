@@ -1,6 +1,8 @@
 # Getting Started
 
-This is the go-to page for new members of SPIRAL. This list will help you to get around all the numerous small things you need to do 
+
+
+This is a check-list with things new SPIRAL members need to get themselves started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
 
 ## Access to buildings
 
