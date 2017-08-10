@@ -3,6 +3,7 @@ This is the go-to page for new members of SPIRAL. This list will help you to get
 - [ ] Access to buildings
     - **For TF-306:** Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/EXEC) (if needed, supervisor: Stephen Keane). Send an email to erdogmus@ece.neu.edu indicating your Name & NUID number, with subject line "Lab Access Request". More info about TF Resources can be found [here](tf-res)
    - **For ISEC:** TBA
+   - Protip: [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to open the doors with your phone.
 - [ ] Google Services
    - A lot of services used in SPIRAL depends on google infrastructure. If you don't have one already, **[create a gmail account](www.gmail.com)**. 
    - **Add [SPIRAL Shared Calendar](1vvbri85ggih87rvght07ubmko@group.calendar.google.com), [SPIRAL Unavailability Calendar](0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com)** to your calendar.
