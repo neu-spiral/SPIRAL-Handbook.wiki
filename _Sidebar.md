@@ -4,8 +4,8 @@
 
 * [Getting Started](getting-started)
 * [Github and Code Repositories](github)
-* [TF Resources](tf-res)
-* [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki)
+* [Computing Resources](computing-resources)
+* [Writing Papers](writing-papers)
 * [Editing this Wiki](editing-wiki)
 
 ### Lab-Specific Topics
