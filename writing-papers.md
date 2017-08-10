@@ -87,9 +87,11 @@ Data acquired for projects (from experiments we conduct or from collaborators) m
 
 Please use the following generic acknowledgement sentences as appropriate for your particular product. Most of the time, these should be sufficient, but just to make sure, the first author should confirm with all coauthors. Others may want to acknowledge additional grants.
 
-### Brain-interfaces (possibly including some SHARP papers)
+* **Brain-interfaces** (possibly including some SHARP papers)
 
-Our work is supported by NSF (IIS-1149570, CNS-1544895), NIDLRR (90RE5017-02-01), and NIH (R01DC009834). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+> Our work is supported by NSF (IIS-1149570, CNS-1544895), NIDLRR (90RE5017-02-01), and NIH (R01DC009834). 
+> Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in 
+> collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
 
 ### Retina (on a case by case basis, we may cite other grants, please ask Deniz)
 
