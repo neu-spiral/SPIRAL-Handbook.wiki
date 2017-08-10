@@ -13,5 +13,6 @@ This is the go-to page for new members of SPIRAL. This list will help you to get
     - **Get VPN client** [here](https://vpn.northeastern.edu/global-protect/login.esp)
     - Send email to Fred DellaPorta (help@coe.neu.edu, cc erdogmus@ece.neu.edu) and ask for **access to SPIRAL server**. 
     - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for **ShareLatex License**. After Fred confirms your ShareLatex license, register at www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
-    - **[Get GitHub account](https://github.com/join)** using your ECE email (if you already have one, add your ECE email to your account). Ask your advisor to add you on SPIRAL team on GitHub and any other appropriate teams. (Protip: [request an adademic discount](https://education.github.com/discount_requests/new) to have unlimited private repos for free)
+    - **[Get GitHub account](https://github.com/join)** using your ECE email (if you already have one, add your ECE email to your account). Ask your advisor to add you on SPIRAL team on GitHub and any other appropriate teams. More info on git &
+ GitHub [here](github).(Protip: [request an adademic discount](https://education.github.com/discount_requests/new) to have unlimited private repos for free)
     - (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/)  
