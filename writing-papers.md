@@ -44,7 +44,12 @@ Each product must have a unique identifier according to the following convention
     X_Author_Title_Venue_Year
 
 This applies to packages in `B`, ShareLatex projects, folders in `G`, etc…	
-Here, **Author =** Family name of first author; **Title =** A short descriptive title; **Venue =** Conference/journal/book/University acronym; **Year =** Publication year; **X =** Indicator for type of document from table:
+Here: 
+* **Author =** Family name of first author
+* **Title =** A short descriptive title
+* **Venue =** Conference/journal/book/University acronym
+* **Year =** Publication year
+* **X =** Indicator for type of document from the following table:
 
 | | | | |
 |----------------------|---------------------------|------------------------|------------------|
