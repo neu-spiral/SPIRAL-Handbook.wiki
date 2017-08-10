@@ -38,9 +38,23 @@ All code and data will be made available on the internet. Our goal is reproducib
 
 ## Package Naming Convention
 
-Each product must have a unique identifier according to the following convention, which applies to packages in `B`, ShareLatex projects, folders in `G`, etc…
+Each product must have a unique identifier according to the following convention: 
 
     X_Author_Title_Venue_Year
 
-	
-Here, Author = Family name of first author; Title = A short descriptive title; Venue = Conference/journal/book/University acronym; Year = Publication year; X = Indicator for type of document from table:
+This applies to packages in `B`, ShareLatex projects, folders in `G`, etc…	
+Here, **Author =** Family name of first author; **Title =** A short descriptive title; **Venue =** Conference/journal/book/University acronym; **Year =** Publication year; **X =** Indicator for type of document from table:
+
+| | | | |
+|----------------------|---------------------------|------------------------|------------------|
+|**A =** Abstract      | **DT =** archive-worthy DaTa  | **N =** discussion/lab Notes| **T = M.Sc.** Thesis|
+|**B =** Book              | **G =** Grant proposal        | **P =** Presentation or Poster | **TR =** Technical Report |
+|**BC = ** Book Chapter     | **ID =** Invention Disclosure | ** PR =** PRoposal | **O =** Other product type(s) |
+|**C = ** Conference paper  | **J =** Journal paper         | ** PT = ** PaTent | |
+|**D = ** Ph.D. Dissertation  | **M =** Media files           | ** S = ** Software | |
+ 
+
+
+
+
+
