@@ -93,22 +93,27 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 > Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in 
 > collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
 
-### Retina (on a case by case basis, we may cite other grants, please ask Deniz)
+* **Retina *(on a case by case basis, we may cite other grants, please ask Deniz)
 
-Our work is supported by NSF (SCH-1622536) and NIH (R01EY019474). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+> Our work is supported by NSF (SCH-1622536) and NIH (R01EY019474). Relevant code and data will be disseminated  via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
 
-### SHARP (on a case by case basis, we may cite other grants, please ask Deniz)
-Our work is supported by IARPA (2014-13121700007). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+* **SHARP** (on a case by case basis, we may cite other grants, please ask Deniz)
 
-### Protein (on a case by case basis, we may cite other grants, please ask Deniz)
-Our work is supported by NSF (MSB-1158340). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+> Our work is supported by IARPA (2014-13121700007). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
 
-### LabError (on a case by case basis, we may cite other grants, please ask Deniz)
-Our work is supported by NSF (IIS-1118061, IIS-1149570). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+* **Protein** (on a case by case basis, we may cite other grants, please ask Deniz)
 
-Additional sentence if Todd Leen is co-author: “Todd Leen was supported by NSF grant IIS-1258633.” Todd’s affiliation is Georgetown University.
+> Our work is supported by NSF (MSB-1158340). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
 
-## Additional Notes 
+* **LabError** (on a case by case basis, we may cite other grants, please ask Deniz)
+
+> Our work is supported by NSF (IIS-1118061, IIS-1149570). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+
+Additional sentence if Todd Leen is co-author: 
+
+> Todd Leen was supported by NSF grant IIS-1258633.” Todd’s affiliation is Georgetown University.
+
+## Additional Notes
 
 Please ask coauthors how they like their name spelled.
 
