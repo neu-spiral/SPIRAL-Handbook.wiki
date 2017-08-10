@@ -31,6 +31,6 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
               print 'Dictionary value after incrementing by one is:',d[key]
       ```  
 
-> **Tip** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
+> **Tip.** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
 > or any page on this wiki, and inspect its markdown code.
 
