@@ -25,6 +25,7 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
       ```python
           for key in d:
               d[key] += 1 
+              print d[key]
       ```  
 
 > **Tip** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
