@@ -8,7 +8,6 @@
 * [Acknowledgment Text](#Acknowledgment-Text)
 * [Additional Notes](#Additional-Notes)
 
----
 
 You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules and tips.
 
