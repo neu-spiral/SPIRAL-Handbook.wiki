@@ -51,7 +51,7 @@ Here, **Author =** Family name of first author; **Title =** A short descriptive 
 |**B =** Book              | **G =** Grant proposal        | **P =** Presentation or Poster | **TR =** Technical Report |
 |**BC =** Book Chapter     | **ID =** Invention Disclosure | ** PR =** PRoposal | **O =** Other product type(s) |
 |**C =** Conference paper  | **J =** Journal paper         | ** PT = ** PaTent | |
-|**D = * Ph.D. Dissertation  | **M =** Media files           | ** S = ** Software | |
+|**D =** Ph.D. Dissertation  | **M =** Media files           | ** S = ** Software | |
  
 
 
