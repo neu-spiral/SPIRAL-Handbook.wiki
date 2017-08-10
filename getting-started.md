@@ -2,16 +2,19 @@
 
 This is the go-to page for new members of SPIRAL. This list will help you to get around all the numerous small things you need to do 
 
-- [ ] Access to buildings
+## Access to buildings
+
     - **For TF-306:** Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/EXEC) (if needed, supervisor: Stephen Keane). Send an email to erdogmus@ece.neu.edu indicating your Name & NUID number, with subject line "Lab Access Request". More info about TF Resources can be found [here](tf-res)
    - **For ISEC:** TBA
    - Protip: [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to open the doors with your phone.
-- [ ] Google Services
+
+## Google Services
    - A lot of services used in SPIRAL depends on google infrastructure. If you don't have one already, **[create a gmail account](www.gmail.com)**. 
    - **Add [SPIRAL Activities Calendar](1vvbri85ggih87rvght07ubmko@group.calendar.google.com), [SPIRAL Unavailability Calendar](0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com)** to your calendar.
    - **Add [SPIRAL shared folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)** to your Google Drive.
    - **Enroll in [Email lists](email-lists)**
-- [ ] NEU/COE IT services
+
+## NEU/COE IT services
     - **Get ECE email account** [here](https://www2.coe.neu.edu/account/register.cgi). Try to get your family name as username (if available) 
     - **Get VPN client** [here](https://vpn.northeastern.edu/global-protect/login.esp)
     - Send email to Fred DellaPorta (help@coe.neu.edu, cc erdogmus@ece.neu.edu) and ask for **access to SPIRAL server**. 
