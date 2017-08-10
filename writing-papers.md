@@ -93,7 +93,7 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 > Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in 
 > collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
 
-* **Retina *(on a case by case basis, we may cite other grants, please ask Deniz)
+* **Retina** (on a case by case basis, we may cite other grants, please ask Deniz)
 
 > Our work is supported by NSF (SCH-1622536) and NIH (R01EY019474). Relevant code and data will be disseminated  via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
 
