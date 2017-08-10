@@ -47,6 +47,7 @@ Click on GEAR (top-right), select SETTINGS, in GENERAL select “Yes” for “A
 
 ### Spiral Unavailability Calendar (SUC):
 [Calendar address](mailto:0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com) 
+
 We rely on BUC entries (in Google Calendar) to quickly determine if a team member is expected to be around or not. Please make sure that BUC accurately reflects your planned time-off and recurring absence due to classes, TA duty, etc.
 For planned time off, enter an all-day event that spans the dates you will be out. 
 For recurring absence, enter weekly recurring events indicating the times you will be out. 
@@ -55,6 +56,7 @@ A short reason indicator in the title next to your name is optional but very use
 
 ### SPIRAL Activities Calendar (SAC)
 [Calendar address](mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com)
+
 SPIRAL Activities Calendar is the place where SPIRAL-wide events like seminars and lab meetings live. 
 
 ### Event Creation Procedures
