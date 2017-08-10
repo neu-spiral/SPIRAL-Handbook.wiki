@@ -1,5 +1,5 @@
-# ML
-This page is for Jennifer's ML group. 
+# ML: Machine Learning Lab
+This page is for ML group led by Jennifer Dy. 
 ## ML mailing list
 [Mail list](https://groups.google.com/forum/#!forum/ml-neu)
 ## ML & Bio Calendar
