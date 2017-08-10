@@ -15,10 +15,11 @@ This is the go-to page for new members of SPIRAL. This list will help you to get
    - **Enroll in [Email lists](email-lists)**
 
 ## NEU/COE IT services
-    - **Get ECE email account** [here](https://www2.coe.neu.edu/account/register.cgi). Try to get your family name as username (if available) 
-    - **Get VPN client** [here](https://vpn.northeastern.edu/global-protect/login.esp)
-    - Send email to Fred DellaPorta (help@coe.neu.edu, cc erdogmus@ece.neu.edu) and ask for **access to SPIRAL server**. 
-    - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for **ShareLatex License**. After Fred confirms your ShareLatex license, register at www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
-    - **[Get GitHub account](https://github.com/join)** using your ECE email (if you already have one, add your ECE email to your account). Ask your advisor to add you on SPIRAL team on GitHub and any other appropriate teams. More info on git &
+ 
+- **Get ECE email account** [here](https://www2.coe.neu.edu/account/register.cgi). Try to get your family name as username (if available) 
+- **Get VPN client** [here](https://vpn.northeastern.edu/global-protect/login.esp)
+- Send email to Fred DellaPorta (help@coe.neu.edu, cc erdogmus@ece.neu.edu) and ask for **access to SPIRAL server**. 
+- Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for **ShareLatex License**. After Fred confirms your ShareLatex license, register at www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
+- **[Get GitHub account](https://github.com/join)** using your ECE email (if you already have one, add your ECE email to your account). Ask your advisor to add you on SPIRAL team on GitHub and any other appropriate teams. More info on git &
  GitHub [here](github). (Protip: [request an academic discount](https://education.github.com/discount_requests/new) to have unlimited private repos for free)
-    - (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/)  
+- (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/)  
