@@ -1,12 +1,12 @@
 # Writing Papers
 
 * [Basic Paper Writing and Formatting Advice](#basic-paper-writing-and-formatting-advice)
-* [First Author Checklist for All Written Products](#First-Author-Checklist-for-All-written-products)
-* [Product Package](#Product-Package)
-* [Package Naming Conventions](#Package-Naming-Conventions)
+* [First Author Checklist for All Written Products](#first-author-checklist-for-all-written-products)
+* [Product Package](#product-package)
+* [Package Naming Conventions](#package-naming-conventions)
 * [Archiving Packages](#archiving-packages)
-* [Acknowledgment Text](#Acknowledgment-Text)
-* [Additional Notes](#Additional-Notes)
+* [Acknowledgment Text](#acknowledgment-text)
+* [Additional Notes](#additional-notes)
 
 
 You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules and tips.
