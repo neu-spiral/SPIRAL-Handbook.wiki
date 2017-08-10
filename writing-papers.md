@@ -1,6 +1,6 @@
 # Writing Papers
 
-* [Basic Paper Writing and Formatting Advice](#Basic-Paper-Writing-and-Formatting-Advice)
+* [Basic Paper Writing and Formatting Advice](#basic-paper-writing-and-formatting-Advice)
 * [First Author Checklist for All Written Products](#First-Author-Checklist-for-All-written-products)
 * [Product Package](#Product-Package)
 * [Package Naming Conventions](#Package-Naming-Conventions)
