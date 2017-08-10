@@ -1,0 +1,37 @@
+# Writing Papers
+
+
+
+
+# Basic paper writing and formatting advice
+
+* Read `B:\CSL\_Resources\ScholarlyWriting`
+* Have something interesting to say; say it; stop.
+* Use consistent and rigorous notation in equations. Use a crisp language.
+* Do not ever use default Matlab figure settings for lines and fonts.
+* Always put (physically) meaningful axis labels and descriptive titles on figures.
+* CSL presentations/posters must use these templates: B:\CSL\_Resources\Templates
+
+# First author checklist for all written products
+
+* Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
+* Initiate a product package in `B:\CSL\WorkingOn`
+* Include acknowledgements to specific grants (below). Confirm with your advisor and other coauthors.
+* Move the complete package to `B:\CSL\Submitted` by the time of submission. Submit with approval of coauthors.
+* Email submitted version to coauthors (ShareLatexZIP + PDF) immediately after submission.
+* Provide timely updates to coauthors about all status changes; update package in `B/CSL`.
+
+# Product Package
+
+All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `B:\CSL\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
+
+
+* `\code` contains all software (with `\documentation`).
+* `\data` contains all data (with descriptive text and nicely organized for ease of use).*
+* `\figsource` contains sources of figures/images in a quality/editable format (e.g. `*.fig`, `*.png`, `*eps`).
+* `\misc` contains other relevant items such as internal notes, relevant media files, etc.
+* `\paper` contains Latex/Word sources. ZIP containing the Sharelatex project is acceptable.
+* `\presentation` contains all presentation/poster materials.
+* **PDF** file of the latest version of the paper.
+
+> **Tip.** If code/data for package are identical to existing package coded with S or DT, may put a `readme.txt` pointing to source.
