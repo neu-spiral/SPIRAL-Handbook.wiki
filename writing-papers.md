@@ -117,7 +117,9 @@ Additional sentence if Todd Leen is co-author:
 
 Please ask coauthors how they like their name spelled.
 
-Deniz prefers: Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
+Deniz prefers:
+
+> Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
 
 Please use the following affiliation and emails with appropriate usernames for CSL coauthors:
 		
