@@ -35,3 +35,12 @@ All code and data will be made available on the internet. Our goal is reproducib
 * **PDF** file of the latest version of the paper.
 
 > **Tip.** If code/data for package are identical to existing package coded with S or DT, may put a `readme.txt` pointing to source.
+
+## Package Naming Convention
+
+Each product must have a unique identifier according to the following convention, which applies to packages in `B`, ShareLatex projects, folders in `G`, etc…
+
+<p style="bold" align="center">  X_Author_Title_Venue_Year  </p>
+
+	
+Here, Author = Family name of first author; Title = A short descriptive title; Venue = Conference/journal/book/University acronym; Year = Publication year; X = Indicator for type of document from table:
