@@ -23,3 +23,16 @@ Go to Finder>Go>”Connect to Server” and enter Server Address “smb://129.10
 The Discovery Cluster is a cluster of machines managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. This document gives an overview of how to obtain an account on the cluster and run jobs on it.
 
 Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki).
+
+## Swing (Managed by Jaume)
+Swing is a number crunching machine managed by Bspiral. Send an email to cogsyslab@ece.neu.edu and ask for access to Swing. To access it you will need an account and a ssh client program in your computer.
+- Account: In order to create an account send an email to swing-users@googlegroups.com and provide your desired username. The admin will create an account for you and set up a temporary password. Users should change their password from the terminal with the command "passwd". Passwords should have at least 7 characters and have both letters (upper and lower case) and numbers.
+- SSH Client: You can access swing with your favorite ssh client at swing.ece.neu.edu.
+
+Swing access is not restrained to fixed execution scheduling. This gives users freedom to access the server at will, but it can create situations in which the server is overloaded. For this reason, there are some rules that the users should follow:
+- When executing long term programs, log off your external session from the server. Use the command "screen" to execute programs in detached mode.
+- Close all processes when they are finished. The command "top -u username" tells which are the processes being run and their load on the system.
+- Swing is a computing server, not storage! HD space is small and sometimes there are issues with free space. Delete all files you do not need anymore.
+- Use the smallest sufficient number of cores for your work. Swing has multiple cores that can run in parallel but when there are many users accessing them everything slows down.
+- Make sure your program does not use too much RAM.
+- If you want to run a program that really needs a lot of resources, ask the admin for a time slot when this process does not disrupt other people's work.
