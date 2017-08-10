@@ -1,6 +1,8 @@
 # Getting Started
 
-
+* [Access to Buildings](#access-to-buildings)
+* [Google Services](#google-services)
+* [NEU & COE IT Services](#neu-&-coe-it-services)
 
 This is a check-list with things new SPIRAL members need to get themselves started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
 
@@ -16,7 +18,7 @@ This is a check-list with things new SPIRAL members need to get themselves start
    - **Add [SPIRAL shared folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)** to your Google Drive.
    - **Enroll in [Email lists](email-cal#email-lists)**
 
-## NEU/COE IT services
+## NEU & COE IT Services
  
 - **Get ECE email account** [here](https://www2.coe.neu.edu/account/register.cgi). Try to get your family name as username (if available). Add your ECE email as altenative email to your gmail ([how-to](email-cal#alternate-emails)).  
 - **Get VPN client** [here](https://vpn.northeastern.edu/global-protect/login.esp)
