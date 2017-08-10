@@ -16,7 +16,7 @@ You can use links below or the sidebar on the right to navigate this wiki.
 
 * [Getting Started](getting-started)
 * [Github and Code Repositories](github)
-* [Computing Resources](compute-resources)
+* [Computing Resources](computing-resources)
 * [Writing Papers](writing-papers)
 * [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki)
 * [Editing this Wiki](editing-wiki)
