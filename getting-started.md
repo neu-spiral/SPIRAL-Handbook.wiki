@@ -8,7 +8,7 @@ This is the go-to page for new members of SPIRAL. This list will help you to get
    - Protip: [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to open the doors with your phone.
 - [ ] Google Services
    - A lot of services used in SPIRAL depends on google infrastructure. If you don't have one already, **[create a gmail account](www.gmail.com)**. 
-   - **Add [SPIRAL Shared Calendar](1vvbri85ggih87rvght07ubmko@group.calendar.google.com), [SPIRAL Unavailability Calendar](0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com)** to your calendar.
+   - **Add [SPIRAL Activities Calendar](1vvbri85ggih87rvght07ubmko@group.calendar.google.com), [SPIRAL Unavailability Calendar](0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com)** to your calendar.
    - **Add [SPIRAL shared folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)** to your Google Drive.
    - **Enroll in [Email lists](email-lists)**
 - [ ] NEU/COE IT services
