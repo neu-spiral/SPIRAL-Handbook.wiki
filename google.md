@@ -21,10 +21,10 @@ SPIRAL Activities Calendar is the place where SPIRAL-wide events like seminars a
 ### Event Creation Procedures
 If you own/create/maintain an event, please follow these steps to get it on everyone’s gCal.
 - Create the event in an appropriate (lab) calendar.
-- Give a title that is descriptive for ALL participants, not just yourself.
+- Give a title that is descriptive for **all** participants, not just yourself.
 - Invite each relevant individual using ECE emails or a suitable GoogleGroup to the event as guests.
-- Make sure to ENABLE “Guests can modify event”.
-- Include VIDEO and REMINDER EMAILS as appropriate.
+- Make sure to **enable** “Guests can modify event”.
+- Include **video** and **reminder emails** as appropriate.
 - Adding video to all events will not hurt, so always adding one is fine.
 - We always use the video link in the gCal event entry; do not initiate other/parallel hangouts!
 - Please use reminders sparingly to reduce email traffic.
