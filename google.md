@@ -16,7 +16,7 @@ Mention your name in the title of the event; no need for a detailed description.
 A short reason indicator in the title next to your name is optional but very useful (e.g. Deniz-vacation or Deniz-class)
 
 ### SPIRAL Activities Calendar
-SPIRAL Activities Calendar )[SAC(mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com)]) is the place where SPIRAL-wide events like seminars and lab meetings live. 
+SPIRAL Activities Calendar ([SAC](mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com)) is the place where SPIRAL-wide events like seminars and lab meetings live. 
 
 ### Event Creation Procedures
 If you own/create/maintain an event, please follow these steps to get it on everyone’s gCal.
