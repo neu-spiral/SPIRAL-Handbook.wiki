@@ -31,7 +31,7 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
               d[key] += 1 
               print 'Dictionary value after incrementing by one is:',d[key]
       ```  
-  * If you edit the [home](home) page, particularly links in [Main Topics](home#main-topics), [Lab-Specific Topics](home#lab-specific-topics), make sure to reflect these changes also in the [sidebar](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/_Sidebar/edit): this is **does not** happen automatically.
+  * If you edit the [home](home) page, particularly links in [Main Topics](home#main-topics), [Lab-Specific Topics](home#lab-specific-topics), make sure to reflect these changes also in the [sidebar](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/_Sidebar/_edit): this is **does not** happen automatically.
 
 > **Tip.** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
 > or any page on this wiki, and inspect its markdown code.
