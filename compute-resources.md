@@ -1,4 +1,6 @@
-# TF Resources
+# Compute Resources
+
+## TF
 This page is for utilizing TF lab resources.
 
 ## Printers
