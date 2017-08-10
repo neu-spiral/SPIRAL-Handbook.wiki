@@ -9,7 +9,7 @@
 * [Additional Notes](#additional-notes)
 
 
-You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules and tips.
+You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips.
 
 
 ## Basic Paper Writing and Formatting Advice
