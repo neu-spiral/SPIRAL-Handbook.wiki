@@ -1,0 +1,16 @@
+This is the go-to page for new members of SPIRAL. This list will help you to get around all the numerous small things you need to do 
+
+- [ ] Access to buildings
+    - **For TF-306:** Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/EXEC) (if needed, supervisor: Stephen Keane). Send an email to erdogmus@ece.neu.edu indicating your Name & NUID number, with subject line "Lab Access Request". More info about TF Resources can be found [here](tf-res)
+   - **For ISEC:** TBA
+- [ ] Google Services
+   - A lot of services used in SPIRAL depends on google infrastructure. If you don't have one already, **[create a gmail account](www.gmail.com)**. 
+   - **Add [SPIRAL Shared Calendar](1vvbri85ggih87rvght07ubmko@group.calendar.google.com), [SPIRAL Unavailability Calendar](0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com)** to your calendar.
+   - **Add [SPIRAL shared folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)** to your Google Drive.
+- [ ] NEU/COE IT services
+    - **Get ECE email account** [here](https://www2.coe.neu.edu/account/register.cgi). Try to get your family name as username (if available) 
+    - **Get VPN client** [here](https://vpn.northeastern.edu/global-protect/login.esp)
+    - Send email to Fred DellaPorta (help@coe.neu.edu, cc erdogmus@ece.neu.edu) and ask for **access to SPIRAL server**. 
+    - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for **ShareLatex License**. After Fred confirms your ShareLatex license, register at www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
+    - **[Get GitHub account](https://github.com/join)** using your ECE email (if you already have one, add your ECE email to your account). Ask your instructor to add you on SPIRAL team on GitHub and any other appropriate teams. (Protip: [request an adademic discount](https://education.github.com/discount_requests/new) to have unlimited private repos for free)
+    - (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/)  
