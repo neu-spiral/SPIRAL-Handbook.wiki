@@ -1,4 +1,4 @@
-#Getting Started
+# Getting Started
 
 This is the go-to page for new members of SPIRAL. This list will help you to get around all the numerous small things you need to do 
 
