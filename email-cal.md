@@ -7,7 +7,7 @@ This section is for procedures involving email and calendars
 ## Email Lists
 
 Make sure your ECE email is defined as an alternate for your work Google account (**not** your NEU-HUSKY account!).
-> Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up.*
+> Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up.
 
 Please use your ECE email address to subscribe to appropriate google-groups below (check your lab specific page for additional groups):
 
