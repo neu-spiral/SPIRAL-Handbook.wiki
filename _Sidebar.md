@@ -3,9 +3,9 @@
 ### Main Topics
 
 * [Getting Started](getting-started)
-* [Github and Code Repositories](github)
 * [Emails & Calendars](email-cal)
 * [Computing Resources](computing-resources)
+* [Github and Code Repositories](github)
 * [Writing Papers](writing-papers)
 * [Editing this Wiki](editing-wiki)
 
