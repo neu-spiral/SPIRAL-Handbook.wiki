@@ -8,7 +8,11 @@ This is a check-list with things new SPIRAL members need to get themselves start
 
 ## Access to buildings
 
-- **For TF-306:** Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/EXEC) (if needed, supervisor: Stephen Keane). Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". More info about TF Resources can be found [here](computing-resources#tf)
+- **For TF-306:** 
+  - Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/EXEC) (if needed, supervisor: Stephen Keane). 
+  - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
+  - More info about TF Computing Resources can be found [here](computing-resources#tf)
+
 - **For ISEC:** TBA
 
 > **Pro-tip!** [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to 
@@ -34,4 +38,12 @@ This is a check-list with things new SPIRAL members need to get themselves start
 > have unlimited private *personal* repos for free. 
 
 - Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki)
-- (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/)  
+- (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/) 
+
+## Training 
+
+Confirm with your advisor which of the following training courses you need to complete.
+
+### Human Subject Protection and Research Integrity Training:
+ 
+Complete (this training class)[http://phrp.nihtraining.com/users/login.php] (~3 hours) and send certificate pdf to your advisor. 
