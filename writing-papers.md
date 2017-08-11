@@ -9,31 +9,31 @@
 * [Additional Notes](#additional-notes)
 
 
-You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips.
+You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips. In the text below, `S` refers to the [S Drive](computing-resources#s-drive) and `G` refers to the [Google drive](computing-resources#google-drive). Instead of `CSL`, use your group's respective directory instead.
 
 
 ## Basic Paper Writing and Formatting Advice
 
-* Read `B:\CSL\_Resources\ScholarlyWriting`
+* Read `S:\CSL\_Resources\ScholarlyWriting`
 * Use [LaTex](latex)
 * Have something interesting to say; say it; stop.
 * Use consistent and rigorous notation in equations. Use a crisp language.
 * Do not ever use default Matlab figure settings for lines and fonts.
 * Always put (physically) meaningful axis labels and descriptive titles on figures.
-* CSL presentations/posters must use these templates: `B:\CSL\_Resources\Templates`
+* CSL presentations/posters must use these templates: `S:\CSL\_Resources\Templates`
 
 ## First Author Checklist for All Written Products
 
 * Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
-* Initiate a product package in `B:\CSL\WorkingOn`
+* Initiate a product package in `S:\CSL\WorkingOn`
 * Include acknowledgements to specific grants (below). Confirm with your advisor and other coauthors.
-* Move the complete package to `B:\CSL\Submitted` by the time of submission. Submit with approval of coauthors.
+* Move the complete package to `S:\CSL\Submitted` by the time of submission. Submit with approval of coauthors.
 * Email submitted version to coauthors (ShareLatexZIP + PDF) immediately after submission.
-* Provide timely updates to coauthors about all status changes; update package in `B/CSL`.
+* Provide timely updates to coauthors about all status changes; update package in `S:\CSL`.
 
 ## Product Package
 
-All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `B:\CSL\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
+All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `S:\CSL\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
 
 
 * `\code` contains all software (with `\documentation`).
@@ -52,7 +52,7 @@ Each product must have a unique identifier according to the following convention
 
     X_Author_Title_Venue_Year
 
-This applies to packages in `B`, ShareLatex projects, folders in `G`, etc…	
+This applies to packages in `S`, ShareLatex projects, folders in `G`, etc…	
 Here: 
 * **Author =** Family name of first author
 * **Title =** A short descriptive title
@@ -71,7 +71,7 @@ Here:
 
 ## Archiving Packages
  
-The first author is responsible for updating package folders in `B/CSL` and moving them through `/WorkingOn` to `/Submitted` to other appropriate folders as status changes occur. Each package in `B/CSL` follows this trajectory in time:
+The first author is responsible for updating package folders in `S/CSL` and moving them through `/WorkingOn` to `/Submitted` to other appropriate folders as status changes occur. Each package in `S/CSL` follows this trajectory in time:
 
 * Initiate in `\WorkingOn` (use `_venueTBD_yearTBD` if these parts are unknown at the time)
 * When submitted move to `\Submitted` (now _venue should be known; leave `_yearTBD` if this is still uncertain)
