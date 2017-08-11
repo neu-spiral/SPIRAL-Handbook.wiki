@@ -16,6 +16,7 @@ You can use links below or the sidebar on the right to navigate this wiki.
 
 * [Getting Started](getting-started)
 * [Github and Code Repositories](github)
+* [Emails & Calendars](email-cal)
 * [Computing Resources](computing-resources)
 * [Writing Papers](writing-papers)
 * [Editing this Wiki](editing-wiki)
