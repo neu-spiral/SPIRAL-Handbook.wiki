@@ -20,7 +20,7 @@ Go to Finder>Go>”Connect to Server” and enter Server Address “smb://129.10
 
 ## Discovery Cluster
 
-The Discovery Cluster is a cluster of machines managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. This document gives an overview of how to obtain an account on the cluster and run jobs on it.
+The Discovery Cluster is a cluster of >300 machines and >20K CPUs managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. The cluster is available to the broader Northeastern community; beyond common hardware, several SPIRAL faculty maintain dedicated hardware at the cluster.
 
 Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki).
 
