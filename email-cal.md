@@ -43,7 +43,7 @@ Please use your ECE email address to subscribe to appropriate google-groups belo
 
 ## Calendars 
 
-You need to subscribe to several google calendars to stay up to date with SPIRAL events. He list of calendars you need to subscribe to is below:
+You need to subscribe to several google calendars to stay up to date with SPIRAL events. The list of calendars you need to subscribe to is below:
 
 | Calendar | Calendar Adress| 
 |:---|:-:| 
