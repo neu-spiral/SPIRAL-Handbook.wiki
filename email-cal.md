@@ -3,7 +3,7 @@
 * [Linking your Google Account to your ECE Email Address](#linking-your-google-account-to-your-ece-email-address)
 * [Email Lists](#email-lists)
 * [Calendars](#calendars)
-* [Subscribing To and Using Calendars](#subscribing-to-and-using-calendars)
+* [Subscribing to Calendars](#subscribing-to-calendars)
 
 This section is for procedures involving email, email lists, and calendars
 
@@ -64,7 +64,7 @@ We rely on SUC entries  to quickly determine if a team member is expected to be 
 SPIRAL Activities Calendar is the place where SPIRAL-wide events like seminars and lab meetings are reported. 
 
 
-## Subscribing to and Using Calendars
+## Subscribing to Calendars
 
 ### Adding a calendar
 - Open Google [Calendar](https://www.google.com/calendar). 
