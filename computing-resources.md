@@ -7,7 +7,7 @@
 | 10.30.7.194 | HP LaserJet 9040dn |TF| Printing room (across Pod 11) |
 
 ## S Drive
-S Drive the shared storage space for SPIRAL. To get access, send email to Fred DellaPorta (help@coe.neu.edu, cc erdogmus@ece.neu.edu) and ask for access to SPIRAL server.
+S Drive the shared storage space for SPIRAL. To get access, send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for access to SPIRAL server.
 
 If you are connecting from outside the campus, use the [NEU-VPN](https://vpn.northeastern.edu/global-protect/login.esp) service. Then use your COE credentials and one of the following cases:
 ### Windows:
