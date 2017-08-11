@@ -46,4 +46,4 @@ Confirm with your advisor which of the following training courses you need to co
 
 ### Human Subject Protection and Research Integrity Training:
  
-Complete (this training class)[http://phrp.nihtraining.com/users/login.php] (~3 hours) and send certificate pdf to your advisor. 
+Complete[this training class)[http://phrp.nihtraining.com/users/login.php] (~3 hours) and send certificate pdf to your advisor. 
