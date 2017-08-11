@@ -36,7 +36,8 @@ This is a check-list with things new SPIRAL members need to get started. It shou
  GitHub [here](github). 
 
 > **Pro-tip!** [request an academic discount](https://education.github.com/discount_requests/new) to 
-> have unlimited private *personal* repos for free. 
+> have unlimited private *personal* repos for free. Membership to `neu-spiral` already gives you unlimited private
+> organization repos.
 
 - Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki)
 - (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/) 
