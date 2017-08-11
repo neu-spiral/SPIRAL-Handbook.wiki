@@ -1,4 +1,6 @@
-# SPIRAL Handbook <img src="https://raw.githubusercontent.com/neu-spiral/Discovery-Cluster/master/PrimaryLogo_S_gR.png" alt="NEU" width="250">
+<img src="https://raw.githubusercontent.com/neu-spiral/Discovery-Cluster/master/PrimaryLogo_S_gR.png" alt="NEU" width="450">
+
+# SPIRAL Handbook  
 
 * [Welcome!](#welcome!)
 * [Main Topics](#main-topics)
