@@ -5,7 +5,7 @@
 * [Google Services](#google-services)
 * [Training](#training)
 
-This is a check-list with things new SPIRAL members need to get themselves started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
+This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
 
 ## Access to buildings
 
