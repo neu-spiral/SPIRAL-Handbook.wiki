@@ -9,7 +9,7 @@
 * [Additional Notes](#additional-notes)
 
 
-You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips. In the text below, `S` refers to the [S Drive](computing-resources#s-drive) and `G` refers to the [Google drive](computing-resources#google-drive). Instead of `CSL`, use your group's respective directory instead.
+You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips. In the text below, `S` refers to the [S Drive](computing-resources#s-drive) and `G` refers to the [Google Drive](computing-resources#google-drive). Instead of `CSL`, use your group's respective directory instead.
 
 
 ## Basic Paper Writing and Formatting Advice
