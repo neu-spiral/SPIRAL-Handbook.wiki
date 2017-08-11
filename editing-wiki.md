@@ -30,8 +30,9 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
               d[key] += 1 
               print 'Dictionary value after incrementing by one is:',d[key]
       ```  
-  * If you edit the [home](home) page, particularly links in [Main Topics](home#main-topics), [Lab-Specific Topics](home#lab-specific-topics), make sure to reflect these changes also in the [sidebar](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/_Sidebar/_edit): this is **does not** happen automatically.
-  * Be concise, but write proper English sentences, with proper punctuation, syntax, etc.
+* If you edit the [home](home) page, particularly links in [Main Topics](home#main-topics), [Lab-Specific Topics](home#lab-specific-topics), make sure to reflect these changes also in the [sidebar](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/_Sidebar/_edit): this is **does not** happen automatically.
+*  If something deserves to be mentioned in multiple pages, give it a home, and then point to it from other pages via [links](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links). Avoid duplication. For example, the [S Drive](computing-resources#s-drive) is mentioned in multiple pages [Getting Started](getting-started), [Writing Papers](writing-papers), but it is described in detail only in [Computing-resources](computing-resources). 
+* Finally, be concise, but write proper English sentences, with proper punctuation, syntax, etc.
 
 > **Tip.** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
 > or any page on this wiki, and inspect its markdown code.
