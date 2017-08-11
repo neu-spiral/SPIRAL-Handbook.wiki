@@ -1,5 +1,12 @@
 # Computing Resources
 
+* [Printers](#printers)
+* [S Drive](#s-drive)
+* [Google Drive](#google-drive)
+* [Discovery Cluster](#discovery-cluster)
+* [Swing](#swing)
+
+
 ## Printers
 | IP          | Model              |Building| Location                      |
 | ------------|:------------------:|---| :-----------------------------|
@@ -28,8 +35,8 @@ The Discovery Cluster is a cluster of >300 machines and >20K CPUs managed by the
 
 Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki).
 
-## Swing (Managed by Jaume)
-Swing is a number crunching machine managed by Bspiral. Send an email to cogsyslab@ece.neu.edu and ask for access to Swing. To access it you will need an account and a ssh client program in your computer.
+## Swing 
+Swing is a number crunching machine managed by Bspiral (managed by Jaume). Send an email to cogsyslab@ece.neu.edu and ask for access to Swing. To access it you will need an account and a ssh client program in your computer.
 - Account: In order to create an account send an email to swing-users@googlegroups.com and provide your desired username. The admin will create an account for you and set up a temporary password. Users should change their password from the terminal with the command "passwd". Passwords should have at least 7 characters and have both letters (upper and lower case) and numbers.
 - SSH Client: You can access swing with your favorite ssh client at swing.ece.neu.edu.
 
