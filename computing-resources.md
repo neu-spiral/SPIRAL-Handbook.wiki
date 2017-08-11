@@ -20,7 +20,7 @@ Go to Finder>Go>”Connect to Server” and enter Server Address “smb://129.10
 
 ## Google Drive
 
-Add the **[SPIRAL shared folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)** to your [Google Drive](https://drive.google.com).
+Add the  SPIRAL shared [Google Drive folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)to your [Google Drive](https://drive.google.com).
 
 ## Discovery Cluster
 
