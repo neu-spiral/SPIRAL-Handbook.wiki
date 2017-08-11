@@ -40,8 +40,7 @@ You need to subscribe to several google calendars to stay up to date with SPIRAL
 | Calendar | Calendar Adress| 
 |:---|:-:| 
 |Spiral Unavailability Calendar (SUC)|[mailto:0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com](mailto:0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com)| 
-|Spiral Activities Calendar (SAC)| [mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com](mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com)
-|
+|Spiral Activities Calendar (SAC)| [mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com](mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com)|
 
 ### Spiral Unavailability Calendar
 
