@@ -18,6 +18,10 @@ If you are root on your own Linux desktop, you can use "smbmount" to mount the b
 ### Mac: 
 Go to Finder>Go>”Connect to Server” and enter Server Address “smb://129.10.32.90/spiral” and click “+”. Click on Connect and make sure to set credentials to Connect As “your_coe_username” with your_coe_password.
 
+## Google Drive
+
+Add the **[SPIRAL shared folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)** to your [Google Drive](https://drive.google.com).
+
 ## Discovery Cluster
 
 The Discovery Cluster is a cluster of >300 machines and >20K CPUs managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. The cluster is available to the broader Northeastern community; beyond common hardware, several SPIRAL faculty maintain dedicated hardware at the cluster.
