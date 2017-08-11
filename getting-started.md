@@ -1,8 +1,8 @@
 # Getting Started
 
 * [Access to Buildings](#access-to-buildings)
-* [NEU & COE IT Services](#neu-and-coe-it-services)
 * [Google Services](#google-services)
+* [NEU & COE IT Services](#neu-and-coe-it-services)
 * [Training](#training)
 
 This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
@@ -10,7 +10,6 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 ## Access to buildings
 
 - **For TF-306:** 
-  - Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/EXEC) (if needed, supervisor: Stephen Keane). 
   - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
   - More info about TF Computing Resources can be found [here](computing-resources#tf)
 
@@ -20,9 +19,15 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 > open the doors with your phone.
 
 
+## Google Services
+   - A lot of services used in SPIRAL depends on google infrastructure. If you don't have one already, **[create a gmail account](http://www.gmail.com)**. 
+   - Add SPIRAL's **[calendars](email-cal#calendars)** to your [google calendar](https://calendar.google.com/).
+   - Add the **[SPIRAL shared folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)** to your [Google Drive](https://drive.google.com).
+   - Enroll in all **SPIRAL [email lists](email-cal#email-lists)** that apply to you.
+
 ## NEU and COE IT Services
  
-- **Get an ECE email account** [here](https://www2.coe.neu.edu/account/register.cgi). Try to get your family name as username (if available). Add your ECE email as altenative email to your gmail ([how-to](email-cal#alternate-emails)).  
+- **Get an ECE email account** [here](https://www2.coe.neu.edu/account/register.cgi). Try to get your family name as username (if available). Add your ECE email as altenative email to your gmail ([how-to](email-cal#linking-your-google-account-to-your-ece-email-address)).  
 - **Get VPN client** [here](https://vpn.northeastern.edu/global-protect/login.esp)
 - [**Get access to SPIRAL server**](computing-resources#s-drive). 
 - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for **ShareLatex License**. After Fred confirms your ShareLatex license, register at www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
@@ -35,12 +40,6 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 
 - Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki)
 - (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/) 
-
-## Google Services
-   - A lot of services used in SPIRAL depends on google infrastructure. If you don't have one already, **[create a gmail account](http://www.gmail.com)**. 
-   - Add SPIRAL's **[calendars](email-cal#calendars)** to your [google calendar](https://calendar.google.com/).
-   - Add the **[SPIRAL shared folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing)** to your [Google Drive](https://drive.google.com).
-   - Enroll in all **SPIRAL [email lists](email-cal#email-lists)** that apply to you.
 
 
 ## Training 
