@@ -1,37 +1,37 @@
 # Email & Calendars
 This section is for procedures involving email and calendars
 
-### Alternate Emails:
-Make sure your ECE email is defined as an alternate for your work Google account (not your NEU-HUSKY account!).
-Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up.
+
+
 
 ## Email Lists
 
+Make sure your ECE email is defined as an alternate for your work Google account (**not** your NEU-HUSKY account!).
+> Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up.*
+
 Please use your ECE email address to subscribe to appropriate google-groups below (check your lab specific page for additional groups):
 
-### Groups required by everyone
-[SPIRAL](https://groups.google.com/forum/#!forum/spiral) 
+|Membership  | Group Name  | Link |
+|--|--|--|
+|Everyone | NEU-SPIRAL| [https://groups.google.com/forum/#!forum/neu_spiral](https://groups.google.com/forum/#!forum/neu_spiral)|
+|CSL| CSL | [https://groups.google.com/forum/#!forum/cognitivesystemslaboratory](https://groups.google.com/forum/#!forum/cognitivesystemslaboratory)|
+|ML|ML-neu|[https://groups.google.com/forum/#!forum/ml-neu](https://groups.google.com/forum/#!forum/ml-neu)|
+|Projects| ASSISTteam|[https://groups.google.com/forum/#!forum/assistteam](https://groups.google.com/forum/#!forum/assistteam)|
+||HANDsystems| [https://groups.google.com/forum/#!forum/handsystems](https://groups.google.com/forum/#!forum/handsystems)|
+|	|iROPteam	|	https://groups.google.com/forum/#!forum/iropteam|
+||		LABERRORteam|	https://groups.google.com/forum/#!forum/laberrorteam|
+|| LEGS	|		https://groups.google.com/forum/#!forum/legs|
+||PROTEINteam		|https://groups.google.com/forum/#!forum/proteinteam|
+||		RSVPkeyboard	|	https://groups.google.com/forum/#!forum/rsvpkeyboard|
+||		RSVPteam	|	https://groups.google.com/forum/#!forum/rsvpteam|
+||SHARPteam|		https://groups.google.com/forum/#!forum/sharpteam|
+|Optional|	BSPIRALseminar| https://groups.google.com/forum/#!forum/bspiralseminar|
+|		|IAS&Bspiral	|	https://groups.google.com/forum/#!forum/iasbspiral|
+|		|Predictive	|	https://groups.google.com/forum/#!forum/predictive-coding-discussion-group|
+|		|BAAS	|		https://groups.google.com/forum/#!forum/bostonaffectivescientists
+|Alumni	| CSLalumni| [https://groups.google.com/forum/#!forum/cslalumni](https://groups.google.com/forum/#!forum/cslalumni)|
+|TF|		TF-R306		|tf@coe.neu.edu	(neu-spiral GoogleGroup is already member of this mail list.)|
 
-### Lab groups
-- [CSL](https://groups.google.com/forum/#!forum/cognitivesystemslaboratory)
-    - [CSLalumni](https://groups.google.com/forum/#!forum/cslalumni)
-- [ML](https://groups.google.com/forum/#!forum/ml-neu)
-
-### Team groups
-- [ASSISTteam](https://groups.google.com/forum/#!forum/assistteam)
-- [HANDsystems](https://groups.google.com/forum/#!forum/handsystems)
-- [iROPteam](https://groups.google.com/forum/#!forum/iropteam)
-- [LABERRORteam](https://groups.google.com/forum/#!forum/laberrorteam)
-- [LEGS](https://groups.google.com/forum/#!forum/legs)
-- [PROTEINteam](https://groups.google.com/forum/#!forum/proteinteam)
-- [RSVPkeyboard](https://groups.google.com/forum/#!forum/rsvpkeyboard)
-- [RSVPteam](https://groups.google.com/forum/#!forum/rsvpteam)
-- [SHARPteam](https://groups.google.com/forum/#!forum/sharpteam)
-
-### Optional
-- [IAS&Bspiral](https://groups.google.com/forum/#!forum/iasbspiral)
-- [Predictive Coding](https://groups.google.com/forum/#!forum/predictive-coding-discussion-group)
-- [BAAS](https://groups.google.com/forum/#!forum/bostonaffectivescientists)
 
 ## Calendars 
 
