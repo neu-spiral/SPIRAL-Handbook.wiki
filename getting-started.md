@@ -44,6 +44,6 @@ This is a check-list with things new SPIRAL members need to get themselves start
 
 Confirm with your advisor which of the following training courses you need to complete.
 
-### Human Subject Protection and Research Integrity Training:
+### Human Subject Protection and Research Integrity Training
  
 Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 hours) and send certificate pdf to your advisor. 
