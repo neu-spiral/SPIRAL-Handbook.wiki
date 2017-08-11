@@ -3,7 +3,7 @@
 * [Markdown and Tutorials](#markdown-and-tutorials)
 * [General Editing Rules](#general-editing-rules)
 
-If something is missing from this wiki, please add it! If something in this wiki is wrong, please fix it!  Remember that this wiki is meant to help people exactly like you, so you are the best judge or what should or should not be here, on whether it is useful.
+If something is missing from this wiki, please add it! If something in this wiki is wrong, please fix it!  Remember that this wiki is meant to help people exactly like you, so you are the best judge or what should of should not be here, on whether it is useful.
 
 Any member of the `neu-spiral` organization can edit this wiki. You can edit everything by clicking on the various `edit` buttons. GitHub will immediately display an editor, including a summary of markdown rules on the very top of the page. This contains most of the markdown syntax you will ever need while editing this wiki.
 
