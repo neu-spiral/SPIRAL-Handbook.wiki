@@ -47,12 +47,12 @@ You need to subscribe to several google calendars to stay up to date with SPIRAL
 
 | Calendar | Calendar Adress| 
 |:---|:-:| 
-|Spiral Unavailability Calendar (SUC)|[mailto:0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com](mailto:0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com)| 
-|Spiral Activities Calendar (SAC)| [mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com](mailto:1vvbri85ggih87rvght07ubmko@group.calendar.google.com)|
+|Spiral Unavailability Calendar (SUC)| 0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com| 
+|Spiral Activities Calendar (SAC)| 1vvbri85ggih87rvght07ubmko@group.calendar.google.com|
 
 ### Spiral Unavailability Calendar
 
-We rely on SUC entries  to quickly determine if a team member is expected to be around or not. Please make sure that BUC accurately reflects your planned time-off and recurring absence due to classes, TA duty, etc.
+We rely on SUC entries  to quickly determine if a team member is expected to be around or not. Please make sure that SUC accurately reflects your planned time-off and recurring absence due to classes, TA duty, etc.
 * For planned time off, enter an all-day event that spans the dates you will be out. 
 * For recurring absence, enter weekly recurring events indicating the times you will be out. 
 * Mention your name in the title of the event; no need for a detailed description.
