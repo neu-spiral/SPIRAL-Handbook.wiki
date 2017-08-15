@@ -24,7 +24,7 @@ This is a check-list with things new SPIRAL members need to get started. It shou
    - A lot of services used in SPIRAL depends on google infrastructure. If you don't have one already, [create a gmail account](http://www.gmail.com). 
    - Add SPIRAL's [calendars](email-cal#calendars) to your [google calendar](https://calendar.google.com/).
    - Add  [SPIRAL's shared folder](computing-resources#google-drive) to your [Google Drive](https://drive.google.com).
-   - Enroll in all SPIRAL [email lists](email-cal#email-lists) that apply to you.
+   - Enroll in all SPIRAL [email lists](email-cal#email-lists) that apply to you (and [set your display name](email-cal##setting-display-name)).
 
 ## NEU and COE IT Services
  
