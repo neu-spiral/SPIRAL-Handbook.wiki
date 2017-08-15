@@ -40,7 +40,8 @@ Please use your ECE email address to subscribe to appropriate google-groups belo
 |Alumni	| CSLalumni| [https://groups.google.com/forum/#!forum/cslalumni](https://groups.google.com/forum/#!forum/cslalumni)|
 |TF|		TF-R306		|tf@coe.neu.edu	(neu-spiral GoogleGroup is already member of this mail list.)|
 
-Please make sure to use your display name as your full name. 
+## Setting display name 
+Please make sure to use your display name as your full name for groups. 
 - After subscribing to groups, go to [My Groups page](https://groups.google.com/forum/#!myforums). 
 - On the right side, for each group, you will see that you can edit your display name.
 - Set your display name as your user name. 
