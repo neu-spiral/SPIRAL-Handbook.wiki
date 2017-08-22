@@ -5,7 +5,6 @@ Github and Code Repositories
 * [Opening a GitHub Account and & Setting Up Git](#opening-a-gitHub-account-and-setting-up-git)
 * [Repositories](#repositories)
 * [Teams](#teams)
-* [Making a Repository Public](#making-a-repository-public)
 
 ## Introduction
 All code generated at SPIRAL should be at a quality level that allows for worldwide dissemination. As a member of SPIRAL, you will not be writing code for yourself; you will be working as part of a team. Consequently, it is expected that you follow the coding practices and standards of the group. You must learn quickly from others and teach others if you have something useful and interesting to contribute. All project codes must be maintained in a version controlled repository. Our aim is to collectively grow our project specific code collections and generic tool libraries, for the purpose of producing reproducible scientific results. 
@@ -36,11 +35,25 @@ If another reasonably knowledgeable and capable person cannot (1) use your code 
 ## Repositories
 
 
+### New & Imported Repositories
 **Follow [these instructions](https://help.github.com/articles/creating-a-new-repository/) to create a new git repository**. Make sure that you assign it to the `neu-spiral` organization and to set it to `private`. If you do not import it to `neu-spiral`, it may automatically become public.
 
 Repositories from bitbucket, gitlab, or elsewhere, can be seamlessly transferred to github. **Instructions on how to import a repository from, e.g., bitbucket, are [here](https://help.github.com/articles/importing-a-repository-with-github-importer/)**. Make sure that you import the project to `neu-spiral`, as opposed to your personal account, and that you make the repository private. Once a repository has been imported, it is very easy to change any local copies (e.g., on your laptop or on discovery) to make them point to GitHub rather than, e.g., bitbucket. **Instructions on how to make local repo copy point to github rather than bitbucket are [here](https://help.github.com/articles/changing-a-remote-s-url/).**
 
 Once you have created a repository you may want to [invite team members](#teams) to collaborate with you, or invite [external collaborators](#individual-collaborators). Finally, once a project is good to be shared with the outside world, you may want to [make it public](#making-a-repository-public).
+
+### Repository Ownership
+
+Always create repositories under the `neu-spiral` organization. It is imperative that you do so, to ensure that (a) SPIRAL maintains access to your code in perpetuity, and (b) your repositories remain private.
+
+
+### Access to Repositories
+
+Depending on which teams you belong to, you may have access to multiple repositories. You should be able to see them immediately when you log in to GitHub-you can also use the search function.
+
+### Making a Repository Public
+
+Once you have published a paper, you may want to make the code you used for this paper public. **Instructions on how to make a repository public can be found [here](https://help.github.com/articles/making-a-private-repository-public/)**. Before doing so, make sure that it is released under the right [software license](https://help.github.com/articles/licensing-a-repository/), and that your code is well-documented; in particular, your repository should contain a [`README.md` file](https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github/), written in [markdown language](https://guides.github.com/features/mastering-markdown/).
 
 ## Teams
 
@@ -60,6 +73,41 @@ The recommended behavior for how to share SPIRAL projects with teams is as follo
 
 Individual collaborators (either internal or external) can also be added to a project. If you intend to add a lot of internal collaborators, you might as well create a new [team](#teams). **Instructions on how to add individual collaborators (either internal or external) can be found [here](https://help.github.com/categories/managing-repository-collaborators/).**
 
-## Making a Repository Public
+## General Guidelines
 
-Once you have published a paper, you may want to make the code you used for this paper public. **Instructions on how to make a repository public can be found [here](https://help.github.com/articles/making-a-private-repository-public/)**. Before doing so, make sure that it is released under the right [software license](https://help.github.com/articles/licensing-a-repository/), and that your code is well-documented; in particular, your repository should contain a [`README.md` file](https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github/), written in [markdown language](https://guides.github.com/features/mastering-markdown/).
+### Code Sharing
+
+Each project, based on its needs, will use other repositories as sub-modules. Our aim is to generate a growing collection of shared repositories where useful code libraries exist. There are several benefits to spending the energy for this seemingly cumbersome, but extremely useful effort:
+
+ a. Standardization and sharing of general purpose libraries minimize coding time and effort by group members. At steady state, everyone in the lab benefits significantly from not only the time-saving nature of being able to access readily available libraries, but also from the coding styles used by previous group members.
+ b. Formation of well-coordinated, carefully prepared, and rigorously tested libraries will allow us to share these products with the broader scientific community, which will impact positively our citations and reputation. Furthermore, when seeking for your next job, you will be in a position to provide code samples from these published and publicly available libraries.
+
+For these reasons, if a piece of code you are writing for your project has the potential to be of broader utility, talk to other people and consider writing your code/class/function to be included in the shared repositories consisting of useful libraries. Use others’ codes, and contribute to the shared pool. Study others’ codes and learn from their good practices (and if applicable, notice and fix their mistakes and poor implementations).
+
+### Code Documentation
+
+Every logical unit of code in your modular program must be extremely clearly commented with a detailed documentation attached to it. The repositories allow for version control of automatically generated documentation and Matlab (and other languages) have tools for automatic publishing of documentation from comments embedded in the header of each function. Every code and its documentation will be reviewed by others (peer-review) in a process handled by the project admins, before being admitted to for general use by others in the project/group/lab/world.
+
+### Repository Organization
+
+Each project might have subprojects that may or may not share code with each other. Since creating a separate repository for each little variation within a major project creates makes organization and access harder, we would like to keep repositories named after major concepts and subprojects will be organized as subdirectories in the repository, as appropriate. In each subproject, there will be code or several codes (in separate sub-sub-directories) in development. These codes should all be developed and pushed to the `neu-spiral` organization for the main project and for each code, when an operational (complete) version is available, it should be copied (pushed) to a separate directory with a version number and should be copied over to the project code directory under CSLftp. Project codes should strive to use shared libraries and available code in other projects as much as possible – do not reinvent the wheel. Project leaders are ultimately responsible for repository organization, however, coordination between project leaders to provide a uniform look across repositories, especially at the higher scales of the organizational hierarchy, will make it easy to navigate between several repositories for members that are involved in more than one project (which is everyone).
+
+### Push Code That Works and Push Frequently
+
+Never push a code/module/function/script with errors to any repository. When you push a code it is assumed that you have a working version of the code. A code with errors is not a working version! In this statement, a code may refer to a logical functional unit within your overall framework, so code verification must be applied in a multiscale fashion. Do not wait to push until the entire project code is “working”. Push as intermediate modules are verified and work as they are supposed to. You can adjust the scale at which you define “working code”, but a 2-line function that does a simple task is working if it is written properly and behaves as desired given its own test, regardless of whether or not the rest of the project code is ready and operational. At least one push per day and probably one or more pushes per hour are appropriate. The purpose is the develop code in a shared environment. You need to share your code with team members by pushing – don’t keep it all to yourself. Speaking of tests, each function/class/code unit should have a test associated with it. Future revisions for this code unit must pass the original test proposed by the first author. The test should aim to confirm that the replacement is (1) backward compatible, (2) generates identical results on several operational conditions. For shared libraries, the test results for replacement code must be submitted as part of the code report that will be reviewed by reviewers to be determined by the admins of the repository. Only admins can push to libraries. We will describe these issues later in more detail.
+
+### Commit/Push with Comments
+
+Write a clear and reasonably detailed explanation of what has changed from the previous version when you commit. One should be able to follow the changes just by looking at the commit messages. You can find good examples on how to write commit messages by searching about it in Google. Also recall that you should write comments embedded in the code for later publication as an html document. Make sure that as you commit changes to the code, changes to the comments are also made and committed simultaneously.
+
+### Document All Code
+
+Follow documentation protocols required for extensive code documentation as emphasized before. Each code should be accompanied by a reviewed and published documentation (also stored in GitHub with GIT version control in markdown or other suitable format). This documentation is not a user manual, rather, it is a detailed record of how this particular code came about starting from a theoretical construct and following step-by-step methodological procedures used to obtain the particular lines of code written. Major working versions of codes pushed to SPIRAL repositories should be copied to a separate directory with an identifying version number, should have reviewed and approved documentations, as specified by the CSL technical reporting rules, and should be copied in their entirety to the relevant Project\Code\Versions directory for archiving, dissemination, and easy access. When such a version is generated, a technical report that wraps around the code documentation should also be prepared.
+
+### Write High Quality Code Worthy of Dissemination to the World
+
+Don’t be lazy… write good code! If you think you write good code, ask 2 other people to review your code – especially senior ones in the group. With some small probability you are correct in your self-assessment. Write your code as modularly as possible. Use variable names that are descriptive; there are at least two ways: (i) use long/descriptive variable names, (ii) use variable names that mimic equations and math notation that appear in some technical report and code documentation. This way users and future developers can understand and trace your code faster. **YOU ARE NOT WRITING CODE ONLY FOR YOURSELF!** Your codes must be valuable contributions to the group and to the world (see dissemination scales mentioned earlier). Poorly written code will be rejected and you can be certain that you will be asked to rewrite the entire thing (and by a tight deadline). Therefore, do it right from the beginning. Try to keep project/data specific details separate from generic tools and functions, so that it is easy to use existing libraries or easy for you to contribute to libraries with new tools. Use object oriented programming (even in Matlab) as much as possible (note that you can still write bad code with object oriented strategy – stay modular, keep objects, functions, classes, etc. simple… one logical item for one conceptual task). See existing code repositories to learn from (or to improve and fix if you spot errors and inefficiencies). All shared code must be backward compatible – make your revisions on existing codes carefully! When writing functions, think about future modifications and make it easy for the authors of revised versions to remain backward compatible.
+
+
+
+
