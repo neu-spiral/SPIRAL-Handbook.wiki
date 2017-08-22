@@ -3,7 +3,6 @@
 * [Welcome!](#welcome!)
 * [Main Topics](#main-topics)
 * [Lab-Specific Topics](#lab-specific-topics)
-* [Additional Resources](#additional-resources)
 
 ## Welcome!
 
@@ -19,8 +18,8 @@ You can use links below or the sidebar on the right to navigate this wiki.
 * [Computing Resources](computing-resources)
 * [Github and Code Repositories](github)
 * [Writing Papers](writing-papers)
-* [Editing this Wiki](editing-wiki)
 * [Academic Resources](academic-resources)
+* [Editing this Wiki](editing-wiki)
 
 ## Lab-Specific Topics
 
