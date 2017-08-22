@@ -9,6 +9,7 @@
 * [Computing Resources](computing-resources)
 * [Github and Code Repositories](github)
 * [Writing Papers](writing-papers)
+* [Academic Resources](academic-resources)
 * [Editing this Wiki](editing-wiki)
 
 ### Lab-Specific Topics
@@ -19,4 +20,3 @@
 * [**DNAL:** Data, Networks, and Algorithms Lab](DNAL)
 * [**ML:** Machine Learning Lab](ML)
 
-### Additional Resources
