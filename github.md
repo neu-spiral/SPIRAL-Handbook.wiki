@@ -4,8 +4,20 @@ Github and Code Repositories
 * [Introduction](#introduction)
 * [Opening a GitHub Account and & Setting Up Git](#opening-a-gitHub-account-and-setting-up-git)
 * [Repositories](#repositories)
+  * [New & Imported Repositories](#new--imported-repositories)
+  * [Repository Ownership](#repository-ownership)
+  * [Access to Repositories](#access-to-repositories)
+  * [Making a Repository Public](#making-a-repository-public)
 * [Teams](#teams)
+  * [Individual Collaborators](#individual-collaborators)
 * [General Guidelines](#general-guidelines)
+  * [Code Sharing](#code-sharing)
+  * [Code Documentation](#code-documentation)
+  * [Repository Organization](#repository-organization)
+  * [Push Code That Works and Push Frequently](#push-code-that-works-and-push-frequently)
+  * [Commit/Push With Comments](#commitpush-with-comments)
+  * [Document All Code](#document-all-code)
+  * [Write High-Quality Code Worthy of Dissemination to the World](#write-high-quality-code-worthy-of-dissemination-to-the-world)
 
 ## Introduction
 All code generated at SPIRAL should be at a quality level that allows for worldwide dissemination. As a member of SPIRAL, you will not be writing code for yourself; you will be working as part of a team. Consequently, it is expected that you follow the coding practices and standards of the group. You must learn quickly from others and teach others if you have something useful and interesting to contribute. All project codes must be maintained in a version controlled repository. Our aim is to collectively grow our project specific code collections and generic tool libraries, for the purpose of producing reproducible scientific results. 
