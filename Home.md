@@ -20,6 +20,7 @@ You can use links below or the sidebar on the right to navigate this wiki.
 * [Github and Code Repositories](github)
 * [Writing Papers](writing-papers)
 * [Editing this Wiki](editing-wiki)
+* [Academic Resources](academic-resources)
 
 ## Lab-Specific Topics
 
@@ -29,4 +30,3 @@ You can use links below or the sidebar on the right to navigate this wiki.
 * [**DNAL:** Data, Networks, and Algorithms Lab](DNAL)
 * [**ML:** Machine Learning Lab](ML)
 
-## Additional Resources
