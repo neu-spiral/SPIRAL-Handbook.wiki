@@ -1,13 +1,19 @@
 # Academic Resources
 
-## LaTeX
+* [LaTeX & Writing](#latex--writing)
+* [Advice to Graduate Students](#advice-to-graduate-students)
+* [Northeastern Resources](#northeastern-resources)
+
+## LaTeX & Writing
 
 * [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
+* [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
+
 
 ## Advice to Graduate Students
 
-* [Writing a Paper](http://ica1www.epfl.ch/PS_files/paper.htm) by Jean-Yves Le Boudec.
-* A [comprehensive list](http://users.cms.caltech.edu/~adamw/advising.html) compiled by Adam Wierman.
+* [Writing a Paper](http://ica1www.epfl.ch/PS_files/paper.htm) by [Jean-Yves Le Boudec](https://people.epfl.ch/jean-yves.leboudec).
+* A [comprehensive list](http://users.cms.caltech.edu/~adamw/advising.html) compiled by [Adam Wierman](www.cs.caltech.edu/~adamw).
 
 ## Northeastern Resources
 
