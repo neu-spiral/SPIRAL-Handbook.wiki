@@ -8,3 +8,8 @@
 
 * [Writing a Paper](http://ica1www.epfl.ch/PS_files/paper.htm) by Jean-Yves Le Boudec.
 * A [comprehensive list](http://users.cms.caltech.edu/~adamw/advising.html) compiled by Adam Wierman.
+
+## Northeastern Resources
+
+* [ECE Graduate Student Resources](http://www.ece.neu.edu/ece/graduate-studies/current-grad-students), including the Graduate Program Guide, annual review forms, etc.
+* [NEU library](library.northeastern.edu) If you are trying to access an online article and cannot despite being on campus, sometimes going through the library's search function is successful. 
