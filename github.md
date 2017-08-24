@@ -2,7 +2,7 @@ Github and Code Repositories
 ============================
 
 * [Introduction](#introduction)
-* [Opening a GitHub Account and & Setting Up Git](#opening-a-gitHub-account-and-setting-up-git)
+* [Opening a GitHub Account & Setting Up Git](#opening-a-github-account-and-setting-up-git)
 * [Repositories](#repositories)
   * [New & Imported Repositories](#new--imported-repositories)
   * [Repository Ownership](#repository-ownership)
