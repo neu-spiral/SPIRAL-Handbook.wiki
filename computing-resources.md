@@ -5,7 +5,7 @@
 * [Google Drive](#google-drive)
 * [Discovery Cluster](#discovery-cluster)
 * [Swing](#swing)
-
+* [Multi-Factor Authentication for VPN](#multi-factor-authentication)
 
 ## Printers
 | IP          | Model              |Building| Location                      |
@@ -47,3 +47,15 @@ Swing access is not restrained to fixed execution scheduling. This gives users f
 - Use the smallest sufficient number of cores for your work. Swing has multiple cores that can run in parallel but when there are many users accessing them everything slows down.
 - Make sure your program does not use too much RAM.
 - If you want to run a program that really needs a lot of resources, ask the admin for a time slot when this process does not disrupt other people's work.
+
+## Multi-factor Authentication
+Beginning on Monday, September 25, all users of the VPN will be required to authenticate their accounts with Multi-Factor Authentication (MFA). Here are the steps to enable it:   
+1. Click [here](https://neuidmsso.neu.edu/duo/devsvc)
+2. Log in to your Northeastern account with your University credentials
+3. Select “Enable” on the registration page
+4. Select the “Start Setup” button
+5. Choose your device type (mobile phones are recommended)
+6. Enter your phone number OR download the app to your device
+7. Select your phone type (e.g. iPhone, Android, Windows, etc.)
+8. Install Duo Mobile from the Apple App Store or Google Play Store
+9. Open the Duo app & Scan the barcode listed
