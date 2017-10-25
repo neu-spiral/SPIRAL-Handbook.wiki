@@ -19,4 +19,4 @@
 ## Northeastern Resources
 
 * [ECE Graduate Student Resources](http://www.ece.neu.edu/ece/graduate-studies/current-grad-students), including the Graduate Program Guide, annual review forms, etc.
-* [NEU library](library.northeastern.edu). If you are trying to access an online article and cannot despite being on campus, sometimes going through the library's search function is successful. 
+* [NEU library](https://library.northeastern.edu/). If you are trying to access an online article and cannot despite being on campus, sometimes going through the library's search function is successful. 
