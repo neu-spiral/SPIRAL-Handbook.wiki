@@ -23,9 +23,10 @@ You can use links below or the sidebar on the right to navigate this wiki.
 
 ## Lab-Specific Topics
 
-* [**AC:** Augmented Cognition Lab](AC)
+* [**AC:** Augmented Cognition Lab](ACLab)
 * [**BSP:** Biomedical Signal Processing Lab](BSP)
 * [**CSL:** Cognitive Systems Lab](CSL)
 * [**DNAL:** Data, Networks, and Algorithms Lab](DNAL)
-* [**ML:** Machine Learning Lab](ML)
+* [**IPL:** Information Processing Lab](IPL)
+* [**ML:** Machine Learning Lab](MLlab)
 
