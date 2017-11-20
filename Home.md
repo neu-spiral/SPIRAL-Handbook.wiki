@@ -28,5 +28,5 @@ You can use links below or the sidebar on the right to navigate this wiki.
 * [**CSL:** Cognitive Systems Lab](CSL)
 * [**DNAL:** Data, Networks, and Algorithms Lab](DNAL)
 * [**IPL:** Information Processing Lab](IPL)
-* [**MLlab:** Machine Learning Lab](MLlab)
+* [**MLlab:** Machine Learning Lab](ML)
 
