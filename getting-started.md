@@ -58,3 +58,10 @@ Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 
 ### Environmental Health and Safety Training
 
 Everyone located at ISEC should complete [this training class](https://www.northeastern.edu/ehs/training/online-training/).
+
+## Read These Books
+
+You will spend a lot of time writing manuscripts while at SPIRAL. To be successful at this, read these books as soon as you can:
+
+* [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
+* [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
