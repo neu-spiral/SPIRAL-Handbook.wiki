@@ -14,7 +14,7 @@ This is a check-list with things new SPIRAL members need to get started. It shou
   - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
   - More info about TF Computing Resources can be found [here](computing-resources#tf)
 
-- **For ISEC:** TBA
+- **For ISEC:** 
   - Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/) (if needed, supervisor: Stephen Keane).
   - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
   - More info about TF Computing Resources can be found [here](computing-resources#isec)
