@@ -12,12 +12,12 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 - **For TF-306:** 
   - Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/) (if needed, supervisor: Stephen Keane).
   - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
-  - More info about TF Computing Resources can be found [here](computing-resources#tf)
+  - Info about TF Printers can be found [here](computing-resources#printers)
 
 - **For ISEC:** 
   - Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/) (if needed, supervisor: Stephen Keane).
   - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
-  - More info about TF Computing Resources can be found [here](computing-resources#isec)
+  - Info about ISEC printers can be found [here](computing-resources#printers)
 
 > **Pro-tip!** [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to 
 > open the doors with your phone.
