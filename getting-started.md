@@ -51,3 +51,7 @@ Confirm with your advisor which of the following training courses you need to co
 ### Human Subject Protection and Research Integrity Training
  
 Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 hours) and send certificate pdf to your advisor. 
+
+### Environmental Health and Safety Training
+
+Everyone located at ISEC should complete [this training class](https://www.northeastern.edu/ehs/training/online-training/).
