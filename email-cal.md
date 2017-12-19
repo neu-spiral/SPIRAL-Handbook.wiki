@@ -53,19 +53,8 @@ You need to subscribe to several google calendars to stay up to date with SPIRAL
 
 | Calendar | Calendar Adress| 
 |:---|:-:| 
-|Spiral Activities Calendar (SAC)| 1vvbri85ggih87rvght07ubmko@group.calendar.google.com|
 |Spiral Unavailability Calendar (SUC)| 0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com| 
-|ML&Bio Group Calendar| ajtbuphu2kqaihctg94bdgebnk@group.calendar.google.com|
 |HostSPIRAL: Host SPIRAL Events Here| neuspiral@gmail.com|
-|HostCSL: Host CSL Events Here| cogsyslab@gmail.com|
-
-
-### SPIRAL Activities Calendar (SAC)
-
-SPIRAL Activities Calendar is the place where SPIRAL-wide events like seminars and reading group meetings are reported. The events in this calendar should be of interest to almost everyone in SPIRAL. 
-* Add event, do not invite SPIRAL members as guests; invite external people.
-* Keep this calendar ON in your personal gcalendar view since the few events in here are the only copy.
-
 
 ### Spiral Unavailability Calendar
 
@@ -76,27 +65,11 @@ We rely on SUC entries  to quickly determine if a team member is expected to be 
 * A short reason indicator in the title next to your name is optional but very useful (e.g. Deniz-vacation or Deniz-class)
 * If you are attending an event that already exists in SUC (e.g. a recurring class), add your name in the title of this existing event to prevent duplication of the event.
 
-
-### ML&Bio Group Calendar
-
-This calendar is used by Dy & Brooks and their groups in a manner similar to SAC. The events in this calendar should be of interest to almost everyone in SPIRAL.
-* Add event, do not invite SPIRAL members as guests; invite external people.
-* Keep this calendar ON in your personal gcalendar view since the few events in here are the only copy.
-
-
 ### HostSPIRAL: Host SPIRAL Events Here
 
 This calendar is a repository of events across all labs participating in SPIRAL. It is used to host (own) almost all events of relevance to SPIRAL to which guests will be invited. It will appear cluttered, but is useful to see and recover events not hosted in or lost from individual calendars.
 * Add event, invite all guests from Spiral and outside.
 * Keep this calendar OFF in your personal gcalendar view, only accessing it when you need to create or recover an event hosted in this shared calendar for joint management.
-
-
-### HostCSL: Host CSL Events Here
-
-This calendar is a repository of events across CSL. It is used to host (own) almost all events of relevance to CSL to which guests will be invited. It will appear cluttered, but is useful to see and recover events not hosted in or lost from individual calendars.
-* Add event, invite all guests from CSL and outside.
-* Keep this calendar OFF in your personal gcalendar view, only accessing it when you need to create or recover an event hosted in this shared calendar for joint management.
-
 
 ## Subscribing to Calendars
 
