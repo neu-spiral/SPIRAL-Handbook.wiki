@@ -49,7 +49,7 @@ If another reasonably knowledgeable and capable person cannot (1) use your code 
 
 
 ### New & Imported Repositories
-**Follow [these instructions](https://help.github.com/articles/creating-a-new-repository/) to create a new git repository**. Make sure that you assign it to the `neu-spiral` organization and to set it to `private`. If you do not import it to `neu-spiral`, it may automatically become public.
+**Follow [these instructions](https://help.github.com/articles/creating-a-new-repository/) to create a new git repository**. Make sure that you assign it to the `neu-spiral` organization and to set it to **private**. If you do not import it to `neu-spiral`, it may automatically become public.
 
 Repositories from bitbucket, gitlab, or elsewhere, can be seamlessly transferred to github. **Instructions on how to import a repository from, e.g., bitbucket, are [here](https://help.github.com/articles/importing-a-repository-with-github-importer/)**. Make sure that you import the project to `neu-spiral`, as opposed to your personal account, and that you make the repository private. Once a repository has been imported, it is very easy to change any local copies (e.g., on your laptop or on discovery) to make them point to GitHub rather than, e.g., bitbucket. **Instructions on how to make local repo copy point to github rather than bitbucket are [here](https://help.github.com/articles/changing-a-remote-s-url/).**
 
@@ -57,7 +57,7 @@ Once you have created a repository you may want to [invite team members](#teams)
 
 ### Repository Ownership
 
-Always create repositories under the `neu-spiral` organization. It is imperative that you do so, to ensure that (a) SPIRAL maintains access to your code in perpetuity, and (b) your repositories remain private.
+Always create repositories under the `neu-spiral` organization. It is imperative that you do so, to ensure that (a) SPIRAL maintains access to your code in perpetuity, and (b) your repositories remain **private**.
 
 
 ### Access to Repositories
