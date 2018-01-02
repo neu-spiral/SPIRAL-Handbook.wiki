@@ -7,7 +7,7 @@
 
 This section is for procedures involving email, email lists, and calendars
 
-Designate a Google account for SPIRAL business and use it for all Google services mentioned in this handbook. Several former members made the futile attempt to maintain work and personal GMAIL addresses, but know in advance that this is very hard; you need to be disciplined and not introduce the personal GMAIL into other people's address books (which is impossible). If you want to do this, have two separate GMAIL addresses, but exercise self-discipline to never send an email from those to SPIRAL members; and use alternate emails (see below) for your work Google account). Warning: this is likely impossible to achieve, so just have one Google account for everything ;)...
+Designate a Google account for SPIRAL business and use it for all Google services mentioned in this handbook. Several former members made the futile attempt to maintain work and personal GMAIL addresses, but know in advance that this is very hard; you need to be disciplined and not introduce the personal GMAIL into other people's address books (which is impossible). If you want to do this, have two separate GMAIL addresses, but exercise self-discipline to never send an email from those to SPIRAL members; and use alternate emails (see below) for your work Google account). Warning: this is likely impossible to achieve, so just have one Google account for everything ;) ...
 
 
 ## Linking your Google Account to your ECE Email Address
