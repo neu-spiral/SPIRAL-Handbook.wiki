@@ -76,9 +76,9 @@ SUC is very useful to quickly determine if a SPIRAL member is out due to recurri
 
 ### Automatically add invitations
 In your Google Calendar (gCal) settings, allow incoming invitations to appear automatically in the calendar view.
-* Click on the gear/settings symbol (top-right)
-* Select SETTINGS
-* In GENERAL select “Yes” for “Automatically add invitations…”
+- Click on the gear/settings symbol (top-right)
+- Select SETTINGS
+- In GENERAL select “Yes” for “Automatically add invitations…”
 
 ### Creating New Events in SEC
 - Create the event in an appropriate (lab) calendar.
