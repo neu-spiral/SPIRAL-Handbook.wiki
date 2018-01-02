@@ -11,8 +11,9 @@ This section is for procedures involving email, email lists, and calendars
 ## Linking your Google Account to your ECE Email Address
 
 Make sure your ECE email is defined as an alternate for your work Google account (**not** your NEU-HUSKY account!).
-> Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up.
+> Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up. Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account so future issues are prevented before they arise. 
 
+Do **NOT** use the @husky.neu.edu email and its associated Google account for any SPIRAL business; do not introduce that email address to circulation. Husky-google-accounts are severely restricted by ITS and they cause a lot of trouble with google services and sharing, preventing effective collaboration within SPIRAL.
 
 ## Email Lists
 
@@ -53,23 +54,21 @@ You need to subscribe to several google calendars to stay up to date with SPIRAL
 
 | Calendar | Calendar Adress| 
 |:---|:-:| 
-|Spiral Unavailability Calendar (SUC)| 0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com| 
-|HostSPIRAL: Host SPIRAL Events Here| neuspiral@gmail.com|
+|SEC: Spiral Events Calendar| neuspiral@gmail.com|
+|SUC: Spiral Unavailability Calendar| 0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com| 
+
+### SEC: Spiral Events Calendar
+This calendar is a repository of events across all labs participating in SPIRAL. It is used to host (own) almost all events of relevance to SPIRAL to which guests will be invited as appropriate. It will appear cluttered, but will be useful to see and recover events not hosted in or lost from individual calendars.
+* Add event to SEC, invite all guests from Spiral and outside (use google groups maximally in guest lists).
+* Keep OFF in your personal gcalendar view, access to create/recover an event.
 
 ### Spiral Unavailability Calendar
+SUC is very useful to quickly determine if a SPIRAL member is out due to recurring or one-time business (e.g. classes, vacation, sickness, errands). Please use SUC to indicate planned time-off, recurring or otherwise.
+* For planned time off (e.g. vacation, conference travel), enter an all-day event that spans the dates you will be out.
+* For recurring absence, enter weekly recurring events indicating the times you will be out.
+* A short reason indicator in the title next to your name is optional but very useful (e.g. Deniz-vacation)
+* If attending an event that already exists (e.g. a recurring class), add your name in the title; do not duplicate.
 
-We rely on SUC entries  to quickly determine if a team member is expected to be around or not. It is also useful for meeting planning purposes. Please make sure that SUC accurately reflects your planned time-off and recurring absence due to classes, TA duty, etc.
-* For planned time off, enter an all-day event that spans the dates you will be out. 
-* For recurring absence, enter weekly recurring events indicating the times you will be out. 
-* Mention your name in the title of the event; no need for a detailed description.
-* A short reason indicator in the title next to your name is optional but very useful (e.g. Deniz-vacation or Deniz-class)
-* If you are attending an event that already exists in SUC (e.g. a recurring class), add your name in the title of this existing event to prevent duplication of the event.
-
-### HostSPIRAL: Host SPIRAL Events Here
-
-This calendar is a repository of events across all labs participating in SPIRAL. It is used to host (own) almost all events of relevance to SPIRAL to which guests will be invited. It will appear cluttered, but is useful to see and recover events not hosted in or lost from individual calendars.
-* Add event, invite all guests from Spiral and outside.
-* Keep this calendar OFF in your personal gcalendar view, only accessing it when you need to create or recover an event hosted in this shared calendar for joint management.
 
 ## Subscribing to Calendars
 
@@ -87,14 +86,12 @@ In your Google Calendar (gCal) settings, allow incoming invitations to appear au
 * In GENERAL select “Yes” for “Automatically add invitations…”
 
 
-### Creating New Events
-Decide which calendar above fits best to host the event. Follow these steps to get it on everyone’s calendars.
+### Creating New Events in SEC
 * Create the event in an appropriate (lab) calendar.
-* Give a title that is descriptive for **all** participants, not just yourself.
-* Invite each relevant individual using ECE emails or a suitable GoogleGroup to the event as guests.
-* Make sure to **enable** “Guests can modify event”.
-* Include **video** and **reminder emails**. Always add video, add reminder emails if there are external guests...
+* Give a short title descriptive for **all** participants.
+* Invite relevant individuals/googlegroups as guests.
+* Always **enable** “Guests can modify event”.
+* Always include **video** and **reminder emails**.
 * SPIRAL always uses the video link in the gCal event entry; do not initiate other/parallel hangouts!
-* Please use reminders sparingly to reduce email traffic.
 * Include and maintain further details, such as location, file attachments, and event details as accurately.
 * To reduce email traffic, do not send emails to participants if you make minor modifications to an event entry.
