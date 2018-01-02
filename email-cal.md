@@ -7,19 +7,17 @@
 
 This section is for procedures involving email, email lists, and calendars
 
-Designate a Google account for SPIRAL business and use it for all Google services mentioned in this handbook. Several former members made the futile attempt to maintain work and personal GMAIL addresses, but know in advance that this is very hard; you need to be disciplined and not introduce the personal GMAIL into other people's address books (which is impossible). If you want to do this, have two separate GMAIL addresses, but exercise self-discipline to never send an email from those to SPIRAL members; and use alternate emails (see below) for your work Google account). Warning: this is likely impossible to achieve, so just have one Google account for everything ;) ...
+Please designate a Google account for SPIRAL business and use it for all Google services mentioned in this handbook.
+- Several former members attempted to maintain two separate gmail addresses for work and personal communications; this is a futile attempt and will cause a lot of headache for you; just use your existing/single Google account for SPIRAL. Use alternate emails (see below).
+- If you do not already have a Google account, please create one for this purpose; SPIRAL relies on many coordinated Google services.
+- Do **NOT** use the @husky.neu.edu email address and the associated Google account for any SPIRAL business. These are restricted Google accounts that cause too much trouble for everyone; just forward emails from @husky to your preferred email address and never introduce the @husky email address to circulation.
 
 
 ## Linking your Google Account to your ECE Email Address
-
 Make sure your ECE email is defined as an alternate for your work Google account (**not** your NEU-HUSKY account!).
-> Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up. Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account so future issues are prevented before they arise. 
-
-Do **NOT** use the @husky.neu.edu email and its associated Google account for any SPIRAL business; do not introduce that email address to circulation. Husky-google-accounts are severely restricted by ITS and they cause a lot of trouble with google services and sharing, preventing effective collaboration within SPIRAL.
+> Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up. Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
 
 ## Email Lists
-
-
 Please use your ECE email address to subscribe to appropriate google-groups below (check your lab specific page for additional groups):
 
 |Membership  | Group Name  | Link |
