@@ -63,6 +63,7 @@ This calendar is a repository of events across all labs participating in SPIRAL.
 
 ### Spiral Unavailability Calendar
 SUC is very useful to quickly determine if a SPIRAL member is out due to recurring or one-time business (e.g. classes, vacation, sickness, errands). Please use SUC to indicate planned time-off, recurring or otherwise.
+- Create classes you take in SUC, then invite yourself as a guest so it appears in your personal calendar. If you are taking a class that already exists in SUC, simply add yourself to the guest list.
 - For planned time off (e.g. vacation, conference travel), enter an all-day event that spans the dates you will be out.
 - For recurring absence, enter weekly recurring events indicating the times you will be out.
 - A short reason indicator in the title next to your name is optional but very useful (e.g. Deniz-vacation)
