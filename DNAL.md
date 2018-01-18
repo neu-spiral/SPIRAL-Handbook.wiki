@@ -1,7 +1,7 @@
 # Data, Networks, and Algorithms Lab
 
 * [Discovery Cluster Partitions](discovery-cluster-Partitions)
-* [Mailing Lists](#mailing lists)
+* [Mailing Lists](#mailing-lists)
 
 ## Discovery Cluster Partitions
 
