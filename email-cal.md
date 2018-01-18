@@ -2,10 +2,15 @@
 
 * [Linking your Google Account to your ECE Email Address](#linking-your-google-account-to-your-ece-email-address)
 * [Email Lists](#email-lists)
+  *  [Setting your display name](#setting-your-display-name)
 * [Calendars](#calendars)
-* [Subscribing to Calendars](#subscribing-to-calendars)
+  * [Spiral Events Calendar](#spiral-events-calendar)
+  * [Spiral Unavailability Calendar](#spiral-unavailability-calendar)
+  * [Adding a Calendar](#adding-a-calendar)
+  * [Creating New Events in SEC](#creating-new-events-in-sec)
 
-This section is for procedures involving email, email lists, and calendars
+
+This section is for procedures involving email, email lists, and calendars.
 
 Please designate a Google account for SPIRAL business and use it for all Google services mentioned in this handbook.
 - Several former members attempted to maintain two separate gmail addresses for work and personal communications; this is a futile attempt and will cause a lot of headache for you; just use your existing/single Google account for SPIRAL. Use alternate emails (see below).
@@ -41,7 +46,8 @@ Please use your ECE email address to subscribe to appropriate google-groups belo
 |Alumni	| CSLalumni| [https://groups.google.com/forum/#!forum/cslalumni](https://groups.google.com/forum/#!forum/cslalumni)|
 |TF|		TF-R306		|tf@coe.neu.edu	(neu-spiral GoogleGroup is already member of this mail list.)|
 
-## Setting your display name
+### Setting Your Display Name
+
 Please make sure to use your display name as your full name for groups. 
 - After subscribing to groups, go to [My Groups page](https://groups.google.com/forum/#!myforums). 
 - On the right side, for each group, you will see that you can edit your display name.
@@ -56,7 +62,7 @@ SPIRAL uses two shared calendars to coordinate events across the group.
 |SEC: Spiral Events Calendar| neuspiral@gmail.com|
 |SUC: Spiral Unavailability Calendar| 0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com| 
 
-### SEC: Spiral Events Calendar
+### Spiral Events Calendar
 This calendar is a repository of events across all labs participating in SPIRAL. It is used to host (own) almost all events of relevance to SPIRAL to which guests will be invited as appropriate. It will appear cluttered, but will be useful to see and recover events not hosted in or lost from individual calendars.
 - Add event to SEC, invite all guests from Spiral and outside (use google groups maximally in guest lists).
 - Keep OFF in your personal gcalendar view, access to create/recover an event.
@@ -69,13 +75,13 @@ SUC is very useful to quickly determine if a SPIRAL member is out due to recurri
 - A short reason indicator in the title next to your name is optional but very useful (e.g. Deniz-vacation)
 - If attending an event that already exists (e.g. a recurring class), add your name in the title; do not duplicate.
 
-### Adding a calendar
+### Adding A Calendar
 - Open Google [Calendar](https://www.google.com/calendar). 
 - On the left side, click *Other calendars*.
 - Select *Add a friend's calendar*
 - Enter the address of the calendar.
 
-### Automatically add invitations
+### Automatically Add Invitations
 In your Google Calendar (gCal) settings, allow incoming invitations to appear automatically in the calendar view.
 - Click on the gear/settings symbol (top-right)
 - Select SETTINGS
