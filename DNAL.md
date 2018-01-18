@@ -9,5 +9,5 @@ DNAL has restricted access to partitions `ioannidis` and `ioannidis2` on the Dis
 
 ## Mailing Lists
 
-Beyond the usual SPIRAL mailing lists, DNAL students should also subscribe to:
+Beyond the usual SPIRAL [mailing lists](#email-cal), DNAL students should also subscribe to:
  * [IoT-Students](https://lists.coe.neu.edu/cgi-bin/mailman/listinfo/iot-students) 
