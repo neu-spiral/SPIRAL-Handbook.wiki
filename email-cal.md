@@ -75,7 +75,7 @@ SUC is very useful to quickly determine if a SPIRAL member is out due to recurri
 - A short reason indicator in the title next to your name is optional but very useful (e.g. Deniz-vacation)
 - If attending an event that already exists (e.g. a recurring class), add your name in the title; do not duplicate.
 
-### Adding A Calendar
+### Adding a Calendar
 - Open Google [Calendar](https://www.google.com/calendar). 
 - On the left side, click *Other calendars*.
 - Select *Add a friend's calendar*
