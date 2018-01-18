@@ -59,7 +59,7 @@ Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 
 
 Everyone located at ISEC should complete [this training class](https://www.northeastern.edu/ehs/training/online-training/).
 
-## Read These Books
+### Read These Books
 
 You will spend a lot of time writing manuscripts while at SPIRAL. To be successful at this, read these books as soon as you can:
 
