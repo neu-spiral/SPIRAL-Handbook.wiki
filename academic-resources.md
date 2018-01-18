@@ -15,7 +15,7 @@ This page contains several links to resources that Spiral members may find usefu
 ## Advice to Graduate Students
 
 
-* A [comprehensive list](http://users.cms.caltech.edu/~adamw/advising.html) compiled by [Adam Wierman](www.cs.caltech.edu/~adamw).
+* A [comprehensive list](http://users.cms.caltech.edu/~adamw/advising.html) compiled by [Adam Wierman](http://www.cs.caltech.edu/~adamw).
 * Another [comprehensive list](http://people.csail.mit.edu/fredo/student.html) compiled by [Frédo Durand](http://people.csail.mit.edu/fredo/).
 * [Writing a Paper](http://ica1www.epfl.ch/PS_files/paper.htm) by [Jean-Yves Le Boudec](https://people.epfl.ch/jean-yves.leboudec).
 
