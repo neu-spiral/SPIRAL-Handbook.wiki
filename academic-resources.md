@@ -4,6 +4,8 @@
 * [Advice to Graduate Students](#advice-to-graduate-students)
 * [Northeastern Resources](#northeastern-resources)
 
+This page contains several links to resources that Spiral members may find useful.
+
 ## LaTeX & Writing
 
 * [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
