@@ -118,7 +118,9 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 
 > We would like to acknowledge support for this project from the NSF grant IIS-1546428.
 
+* **RCM**
 
+> This project was supported by NIH grant R01CA199673 from NCI. This project was also supported in part by MSKCC's Cancer Center core support NIH grant P30CA008748 from NCI.
 
 Additional sentence if Todd Leen is co-author: 
 
