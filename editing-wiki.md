@@ -7,6 +7,10 @@ If something is missing from this wiki, please add it! If something in this wiki
 
 Any member of the `neu-spiral` organization can edit this wiki. You can edit everything by clicking on the various `edit` buttons. GitHub will immediately display an editor, including a summary of markdown rules on the very top of the page. This contains most of the markdown syntax you will ever need while editing this wiki.
 
+
+> **Tip.** To quickly see an example of how to create headers, lists, references, code blocks, block-quotes, etc., just click on `edit` on the top right
+> of this wiki page, and inspect its markdown code.
+
 ## Markdown and Tutorials
 
 This wiki is written in [markdown](https://guides.github.com/features/mastering-markdown/) language, the same language use to generate most of the documentation in GitHub, including `README.md` files. You can use the following tutorials to familiarize yourself with markdown and wiki functionalities.
@@ -34,6 +38,4 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
 *  If something deserves to be mentioned in multiple pages, give it a home, and then point to it from other pages via [links](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links). Avoid duplication. For example, the [S Drive](computing-resources#s-drive) is mentioned in multiple pages [Getting Started](getting-started), [Writing Papers](writing-papers), but it is described in detail only in [Computing Resources](computing-resources). 
 * Finally, be concise, but write proper English sentences, with proper punctuation, syntax, etc.
 
-> **Tip.** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
-> or any page on this wiki, and inspect its markdown code.
 
