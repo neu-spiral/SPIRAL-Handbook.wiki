@@ -8,9 +8,14 @@ This page contains several links to resources that Spiral members may find usefu
 
 ## LaTeX & Writing
 
+Please read the following two books:
 * [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
 * [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
 
+Here are a few additional resources on LaTeX:
+* [Bibtex Basics](https://www.sharelatex.com/learn/Bibliography_management_with_bibtex)
+* [Sharelatex](https://www.sharelatex.com) is the preferred platform for collaborative latex writing.
+* [Overleaf](https://overleaf.com) is an alternative.
 
 ## Advice to Graduate Students
 
