@@ -114,6 +114,12 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 
 > Our work is supported by NSF (IIS-1118061, IIS-1149570). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
 
+* **NICE** 
+
+> We would like to acknowledge support for this project from the NSF grant IIS-1546428.
+
+
+
 Additional sentence if Todd Leen is co-author: 
 
 > Todd Leen was supported by NSF grant IIS-1258633.” Todd’s affiliation is Georgetown University.
