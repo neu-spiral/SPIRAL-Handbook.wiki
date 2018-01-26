@@ -88,7 +88,7 @@ In your Google Calendar (gCal) settings, allow incoming invitations to appear au
 - In GENERAL select “Yes” for “Automatically add invitations…”
 
 Allowing invitations to alternate email addresses will allow event invitations sent to your ece address to show up in your personal calendar.
-- Make sure to [set your ece email as alternate email](##linking-your-google-account-to-your-ece-email-address)
+- Make sure to [set your ece email as alternate email](#linking-your-google-account-to-your-ece-email-address)
 - In calendar, click 3 dots next to your personal calendar (the one with your name).
 - Under general notifications, make sure `Allow responding to invitations forwarded through alternative email addresses` is checked.  
 
