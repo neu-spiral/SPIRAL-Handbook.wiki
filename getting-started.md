@@ -4,6 +4,7 @@
 * [Google Services](#google-services)
 * [NEU & COE IT Services](#neu-and-coe-it-services)
 * [Training](#training)
+* [Read These Books](#read-these-books)
 
 This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
 
@@ -51,22 +52,14 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 
 Confirm with your advisor which of the following training courses you need to complete.
 
-### Human Subject Protection and Research Integrity Training
- 
-Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 hours) and send certificate pdf to your advisor. 
-
-### NSF Responsible Conduct of Research
-
-Complete [NSF's RCR training class](http://www.northeastern.edu/research/responsible-conduct-of-research/nsf-rcr-policy/).
-
-### Environmental Health and Safety Training
-
-Everyone located at ISEC should complete [this training class](https://www.northeastern.edu/ehs/training/online-training/).
+* **Human Subject Protection and Research Integrity Training**. Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 hours) and send certificate pdf to your advisor. 
+* **NSF Responsible Conduct of Research.** Complete [NSF's RCR training class](http://www.northeastern.edu/research/responsible-conduct-of-research/nsf-rcr-policy/). See also [this](http://www.northeastern.edu/research/responsible-conduct-of-research/rcr-training-plan/),  A passing grade of 80% must be achieved on the quizzes taken at the end of these modules. Notification of successful completion of on-line training will be provided by e-mail to the student, post-doc fellow, or faculty, and to the Office of Research Compliance.
+* **Environmental Health and Safety Training**. Everyone located at ISEC should complete [this training class](https://www.northeastern.edu/ehs/training/online-training/).
 
 
 
 
-### Read These Books
+## Read These Books
 
 You will spend a lot of time writing manuscripts while at SPIRAL. To be successful at this, read these books as soon as you can:
 
