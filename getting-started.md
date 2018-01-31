@@ -55,9 +55,16 @@ Confirm with your advisor which of the following training courses you need to co
  
 Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 hours) and send certificate pdf to your advisor. 
 
+### NSF Responsible Conduct of Research
+
+Complete [NSF's RCR training class](http://www.northeastern.edu/research/responsible-conduct-of-research/nsf-rcr-policy/).
+
 ### Environmental Health and Safety Training
 
 Everyone located at ISEC should complete [this training class](https://www.northeastern.edu/ehs/training/online-training/).
+
+
+
 
 ### Read These Books
 
