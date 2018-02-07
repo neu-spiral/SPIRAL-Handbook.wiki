@@ -16,6 +16,7 @@ Here are a few additional resources on LaTeX:
 * [BibTex Basics](https://www.sharelatex.com/learn/Bibliography_management_with_bibtex)
 * [Sharelatex](https://www.sharelatex.com) is the preferred platform for collaborative latex writing.
 * [Overleaf](https://overleaf.com) is an alternative.
+* [LatexIt](http://latexit.com) is a nice program for generating latex equations for PowerPoint presentations or posters.
 
 ## Advice to Graduate Students
 
