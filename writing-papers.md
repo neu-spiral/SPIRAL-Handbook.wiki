@@ -88,54 +88,36 @@ Data acquired for projects (from experiments we conduct or from collaborators) m
 Please use the following generic acknowledgement sentences as appropriate for your particular product. Most of the time, these should be sufficient, but just to make sure, the first author should confirm with all coauthors. Others may want to acknowledge additional grants.
 
 * **ASSIST/iROP**
-
 > Our work is supported by NIH (R01EY019474, P30EY10572), NSF (SCH-1622542 at MGH; SCH-1622536 at Northeastern; 
 > SCH-1622679 at OHSU), and by unrestricted departmental funding from Research to Prevent Blindness (OHSU).
 
 * **Brain-interfaces** (possibly including some SHARP papers)
-
-> Our work is supported by NSF (IIS-1149570, CNS-1544895), NIDLRR (90RE5017-02-01), and NIH (R01DC009834). 
-> Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in 
-> collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
-
-* **Retina** (on a case by case basis, we may cite other grants, please ask Deniz)
-
-> Our work is supported by NSF (SCH-1622536) and NIH (R01EY019474). Relevant code and data will be disseminated  via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+> Our work is supported by NSF (IIS-1149570, CNS-1544895, IIS-1715858), DHHS (90RE5017-02-01), and NIH (R01DC009834). 
 
 * **SHARP** (on a case by case basis, we may cite other grants, please ask Deniz)
-
-> Our work is supported by IARPA (2014-13121700007). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
-
-* **Protein** (on a case by case basis, we may cite other grants, please ask Deniz)
-
-> Our work is supported by NSF (MSB-1158340). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+> Our work is supported by IARPA (2014-13121700007).
 
 * **LabError** (on a case by case basis, we may cite other grants, please ask Deniz)
-
-> Our work is supported by NSF (IIS-1118061, IIS-1149570). Relevant code and data will be disseminated via Northeastern University Digital Repository Service, in collection NEU/COE/ECE/CSL (permalink: http://hdl.handle.net/2047/D20199232).
+> Our work is supported by NSF (IIS-1118061, IIS-1149570).
+> Additional sentence if Todd Leen is co-author: 
+> Todd Leen was supported by NSF grant IIS-1258633.”
 
 * **NICE** 
-
 > We would like to acknowledge support for this project from the NSF grant IIS-1546428.
 
 * **RCM**
-
 > This project was supported by NIH grant R01CA199673 from NCI. This project was also supported in part by MSKCC's Cancer Center core support NIH grant P30CA008748 from NCI.
 
-Additional sentence if Todd Leen is co-author: 
-
-> Todd Leen was supported by NSF grant IIS-1258633.” Todd’s affiliation is Georgetown University.
 
 ## Additional Notes
 
 Please ask coauthors how they like their name spelled.
 
 Deniz prefers:
-
 > Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
 
 Please use the following affiliation and emails with appropriate usernames for CSL coauthors:
-		
+	
 > Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
 > `{username1, username, erdogmus}@ece.neu.edu`
 
