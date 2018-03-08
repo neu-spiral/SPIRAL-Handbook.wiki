@@ -1,4 +1,4 @@
-# Email & Calendars
+# Email & Slack & Calendars
 
 * [Linking your Google Account to your ECE Email Address](#linking-your-google-account-to-your-ece-email-address)
 * [Email Lists](#email-lists)
