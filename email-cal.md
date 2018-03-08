@@ -3,6 +3,7 @@
 * [Linking your Google Account to your ECE Email Address](#linking-your-google-account-to-your-ece-email-address)
 * [Email Lists](#email-lists)
   *  [Setting your display name](#setting-your-display-name)
+* [Slack](#slack)
 * [Calendars](#calendars)
   * [Spiral Events Calendar](#spiral-events-calendar)
   * [Spiral Unavailability Calendar](#spiral-unavailability-calendar)
@@ -54,6 +55,9 @@ Please make sure to use your display name as your full name for groups.
 - On the right side, for each group, you will see that you can edit your display name.
 - Set your display name as your user name. 
 - (Optional) Select *link my google plus profile*, so it also displays your g+ picture next to your name.
+
+## Slack
+We have a slack group for SPIRAL, you can join sign up with `@ece.neu.edu`, `@neu.edu`, or `@northeastern.edu` email address [here](https://neu-spiral.slack.com/join/signup)
 
 ## Calendars 
 SPIRAL uses two shared calendars to coordinate events across the group.
