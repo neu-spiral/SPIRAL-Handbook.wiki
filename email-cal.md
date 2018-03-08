@@ -57,7 +57,7 @@ Please make sure to use your display name as your full name for groups.
 - (Optional) Select *link my google plus profile*, so it also displays your g+ picture next to your name.
 
 ## Slack
-We have a slack group for SPIRAL, you can join sign up with `@ece.neu.edu`, `@neu.edu`, or `@northeastern.edu` email address [here](https://neu-spiral.slack.com/join/signup)
+We have a slack group for SPIRAL, you can sign up with your `@ece.neu.edu`, `@neu.edu`, or `@northeastern.edu` email address [here](https://neu-spiral.slack.com/join/signup)
 
 ## Calendars 
 SPIRAL uses two shared calendars to coordinate events across the group.
