@@ -30,4 +30,4 @@ Here are a few additional resources on LaTeX:
 * [ECE Graduate Student Resources](http://www.ece.neu.edu/ece/graduate-studies/current-grad-students), including the Graduate Program Guide, annual review forms, etc.
 * [NEU library](https://library.northeastern.edu/). If you are trying to access an online article and cannot despite being on campus, sometimes going through the library's search function is successful. 
 * Student Associations:
-  * [Northeastern ECE PhD Students Association](https://web.northeastern.edu/nepsa/)
+  * [Northeastern ECE PhD Students Association (NEPSA)](https://web.northeastern.edu/nepsa/)
