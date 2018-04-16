@@ -6,6 +6,7 @@
 * [Package Naming Conventions](#package-naming-conventions)
 * [Archiving Packages](#archiving-packages)
 * [Acknowledgment Text](#acknowledgment-text)
+* [Rebuttals](#rebuttals)
 * [Additional Notes](#additional-notes)
 
 
@@ -108,6 +109,16 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 * **RCM**
 > This project was supported by NIH grant R01CA199673 from NCI. This project was also supported in part by MSKCC's Cancer Center core support NIH grant P30CA008748 from NCI.
 
+## Rebuttals
+
+Please follow the following steps when you receive comments from reviewers, and need to produce a rebuttal.
+
+1. Once the reviews are in, create a Google doc with the reviewer feedback. Write in between the comments your thoughts on how to address these. If you don't know how to address something, write that down.
+2. Share the document with your team. You may need to have a conference call after you do so. Please take the lead in scheduling the call.
+3. Use the collective responses to draft a final rebuttal on Google docs. Share it with your team and iterate. Adhere to instructions by the TPC chairs, including limits.
+4. Upload to site. 
+
+The rebuttal period is usually short, so these need to happen rather quickly.
 
 ## Additional Notes
 
@@ -121,11 +132,6 @@ Please use the following affiliation and emails with appropriate usernames for C
 > Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
 > `{username1, username, erdogmus}@ece.neu.edu`
 
-## What to do for a paper rebuttal:
-1. Once the reviews are in, create a Google doc with the reviewer feedback. Write in between the comments your thoughts on how to address these. If you don't know how to address something, write that down.
-2. Share the document with your team. You may need to have a conference call after you do so. Please take the lead in scheduling the call.
-3. Use the collective responses to draft a final rebuttal on Google docs. Share it with your team and iterate. Adhere to instructions by the TPC chairs, including limits.
-4. Upload to site. 
-The rebuttal period is usually short, so these need to happen rather quickly.
+
 
 
