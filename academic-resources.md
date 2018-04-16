@@ -33,4 +33,4 @@ Here are a few additional resources on LaTeX:
   * [Northeastern ECE PhD Students Association (NEPSA)](https://web.northeastern.edu/nepsa/)
   * [Iranian Students Association (ISAN)](http://neu.orgsync.com/show_profile/27984-iranian-student-association-of-northeastern-university/)
   * [Chinese Students & Scholars Association (NUCSSA)](http://nucssa.org/website/)
-  * [Turkish Students Association (NUTSA)](http://neu.orgsync.com/show_profile/42804-northeastern-university-turkish-student-association)
+  * [Turkish Graduate Students Association (NUTGSA)](https://orgsync.com/47523/chapter)
