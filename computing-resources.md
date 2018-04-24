@@ -25,6 +25,27 @@ If you are root on your own Linux desktop, you can use "smbmount" to mount the b
 ### Mac: 
 Go to Finder>Go>”Connect to Server” and enter Server Address “smb://129.10.32.90/spiral” and click “+”. Click on Connect and make sure to set credentials to Connect As “your_coe_username” with your_coe_password.
 
+Creating a private folder in the B drive: You need an SSH client to do this.
+0) Install the SSH client using ssh3.exe found in B:\CSL\_Resources\Software\WinApps
+1) Connect to "gateway.coe.neu.edu" using your COE account (with the command terminal)
+2) Type in "ssh -p 27 bspiral"	- you are now connected to bspiral.coe.neu.edu which hosts B
+3) Type in "cd /bspiral"	- you are now in the root B folder
+4) Type in "pwd" to see current path or "ls -al" to see directory listing
+Then, to make your USER folder personal with private access:
+1) Type cd "Users"
+2) Type in "ls -al" to see existing directories with permissions
+	The blue text on the right end of each line is the directory name.
+3) Type in "chmod -R 700 FolderName (where FolderName = Your LastName and you create this folder yourself)
+d = directory 
+7=111 for RWX access to owner 
+0=000 for RWX access to bspiral 
+0=000 for RWX access to world
+Example: “chmod -R 700 erdogmus” yields
+Permission  Owner     Group               FolderName
+drwx--S--- 4 erdogmus bspiral blahblah BLUE{erdogmus}
+which is a personal directory with Read-Write-eXecute access given to user/owner erdogmus (owner) and nobody else.
+This process requires that you create the folder yourself so that you are the owner and can change its settings. You can create the folder via SSH or via your OS. Do not make your USER folder hidden from others (e.g., in Linux). Do not manipulate shared folders using Linux OS (Windows users face problems).
+
 ## Google Drive
 
 Add the SPIRAL shared [Google Drive folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing) to your [Google Drive](https://drive.google.com).
