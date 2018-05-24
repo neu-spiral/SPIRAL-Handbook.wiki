@@ -6,6 +6,7 @@
 * [Package Naming Conventions](#package-naming-conventions)
 * [Archiving Packages](#archiving-packages)
 * [Acknowledgment Text](#acknowledgment-text)
+* [Double-Blind Submissions](#double-blind-submissions)
 * [Rebuttals](#rebuttals)
 * [Additional Notes](#additional-notes)
 
@@ -27,8 +28,9 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 
 * Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
 * Initiate a product package in `S:\CSL\WorkingOn`
-* Include acknowledgements to specific grants (below). Confirm with your advisor and other coauthors.
-* Move the complete package to `S:\CSL\Submitted` by the time of submission. Submit with approval of coauthors.
+* For camera ready versions/single-blind submissions, include acknowledgements to specific grants (below). Confirm with your advisor and other coauthors.
+* Move the complete package to `S:\CSL\Submitted` by the time of submission. 
+* Check author instructions, ensure formatting & [double-blind](#double-blind-submissions) issues (if any) are addressed. Submit with approval of coauthors.
 * Email submitted version to coauthors (ShareLatexZIP + PDF) immediately after submission.
 * Provide timely updates to coauthors about all status changes; update package in `S:\CSL`.
 
@@ -109,6 +111,16 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 * **RCM**
 > This project was supported by NIH grant R01CA199673 from NCI. This project was also supported in part by MSKCC's Cancer Center core support NIH grant P30CA008748 from NCI.
 
+## Double Blind Submissions
+
+Several conferences require *double-blind* anonymization. This often involves, but may not be limited to:
+  * Removing the author names from the paper header.
+  * Citing your prior work in the third person (i.e., re-phrasing sentences like "In [12], we show...", to "In [12], Smith et al. show").
+  * Submitting files that do not contain author names in the title. **WARNING** If you named any files based on the [package naming conventions](#package-naming-conventions), you need to rename them prior to submission.
+  * Removing acknowledgments.
+
+Different conferences have different policies regarding anonymization, make sure you read submission instructions carefully before submitting.
+
 ## Rebuttals
 
 Please follow the following steps when you receive comments from reviewers, and need to produce a rebuttal.
@@ -119,6 +131,8 @@ Please follow the following steps when you receive comments from reviewers, and 
 4. Upload to site. 
 
 The rebuttal period is usually short, so these need to happen rather quickly.
+
+
 
 ## Additional Notes
 
