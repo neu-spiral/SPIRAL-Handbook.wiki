@@ -37,7 +37,7 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 * Find the right template for the venue. Make sure that the template is designed for the year of submission, since formats may change in time. 
 * Read the Call for Papers (CfP) and instructions for authors thoroughly. Make note of each deadline in your calendar.
 * Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
-* Initiate a product package in `S:\CSL\WorkingOn` (read [product-packages](#product-packages)). 
+* Initiate a product package in `S:\CSL\WorkingOn` (read [product-package](#product-package)). 
 * Check the review policy of the venue (read [double-blind-submissions](#double-blind-submissions)). For camera ready versions / single-blind submissions, include acknowledgements to specific grants (check [acknowledgment-text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
 * Some venues require you to register your abstract in advance of the full submission. In such cases, create your submission and upload the abstract as soon as possible.
 * Submit something (as much as you currently wrote)  early, familiarize yourself with the system early: you do not want to have to figure out how the submission system works a couple of minutes before the deadline. Sometimes submissions also require information from your coauthors (conflicts, etc.), keywords,  that you may need to solicit. So it is good to get these out of the way. 
