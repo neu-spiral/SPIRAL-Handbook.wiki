@@ -38,10 +38,12 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 * Read the Call for Papers (CfP) and instructions for authors thoroughly. Make note of each deadline in your calendar.
 * Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
 * Initiate a product package in `S:\CSL\WorkingOn` (read [product-package](#product-package)). 
-* Check the review policy of the venue (read [double blind submissions](#double-blind-submissions)). For camera ready versions / single-blind submissions, include acknowledgements to specific grants (check [acknowledgment text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
-* Please ask coauthors how they like their name spelled. For example, Deniz prefers:
+* Check the review policy of the venue (read [double blind submissions](#double-blind-submissions)). 
+* For camera ready versions / single-blind submissions: 
+1. Include acknowledgements to specific grants (check [acknowledgment text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
+2. Please ask coauthors how they like their name spelled. For example, Deniz prefers:
 > Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
-* Please use the following affiliation and emails with appropriate usernames for CSL coauthors:	
+3. Please use the following affiliation and emails with appropriate usernames for CSL coauthors:	
 > Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
 > `{username1, username, erdogmus}@ece.neu.edu`
 * Some venues require you to register your abstract in advance of the full submission. In such cases, create your submission and upload the abstract as soon as possible.
