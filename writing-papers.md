@@ -12,16 +12,6 @@
 
 You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips. In the text below, `S` refers to the [S Drive](computing-resources#s-drive) and `G` refers to the [Google Drive](computing-resources#google-drive). Instead of `CSL`, use your group's respective directory instead.
 
-## Basic Paper Writing and Formatting Advice
-
-* Read `S:\CSL\_Resources\ScholarlyWriting`
-* Use [LaTeX](academic-resources#latex--writing)
-* Have something interesting to say; say it; stop.
-* Use consistent and rigorous notation in equations. Use a crisp language.
-* Do not ever use default Matlab figure settings for lines and fonts.
-* Always put (physically) meaningful axis labels and descriptive titles on figures.
-* CSL presentations/posters must use these templates: `S:\CSL\_Resources\Templates`
-
 ## First Author Checklist for All Written Products
 
 * Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
@@ -32,7 +22,74 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 * Email submitted version to coauthors (ShareLatexZIP + PDF) immediately after submission.
 * Provide timely updates to coauthors about all status changes; update package in `S:\CSL`.
 
-## Product Package
+## Basic Paper Writing and Formatting Advice
+
+* Read `S:\CSL\_Resources\ScholarlyWriting`
+* Use [LaTeX](academic-resources#latex--writing)
+* Have something interesting to say; say it; stop.
+* Use consistent and rigorous notation in equations. Use a crisp language.
+* Do not ever use default Matlab figure settings for lines and fonts.
+* Always put (physically) meaningful axis labels and descriptive titles on figures.
+* CSL presentations/posters must use these templates: `S:\CSL\_Resources\Templates`
+
+## Submission Procedure
+
+* Find the right template for the venue. Make sure that the template is designed for the year of submission, since formats may change in time. 
+* Read the Call for Papers (CfP) and instructions for authors thoroughly. Make note of each deadline in your calendar.
+* Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
+* Initiate a product package in `S:\CSL\WorkingOn` (read [product-packages](#product-packages)). 
+* Check the review policy of the venue (read [double-blind-submissions](#double-blind-submissions)). For camera ready versions / single-blind submissions, include acknowledgements to specific grants (check [acknowledgment-text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
+* Some venues require you to register your abstract in advance of the full submission. In such cases, create your submission and upload the abstract as soon as possible.
+* Submit something (as much as you currently wrote)  early, familiarize yourself with the system early: you do not want to have to figure out how the submission system works a couple of minutes before the deadline. Sometimes submissions also require information from your coauthors (conflicts, etc.), keywords,  that you may need to solicit. So it is good to get these out of the way. 
+* Some conferences require shorter papers. Start by writing comprehensively, save your work when you have a full draft, and then start chopping stuff. At this point, keep in mind that there is always a more concise way to explain when you know what you want to say.
+* Please ask coauthors how they like their name spelled. For example, Deniz prefers:
+> Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
+* Please use the following affiliation and emails with appropriate usernames for CSL coauthors:	
+> Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
+> `{username1, username, erdogmus}@ece.neu.edu`
+
+### Double Blind Submissions
+
+Several conferences require *double-blind* anonymization. This often involves, but may not be limited to:
+  * Removing the author names from the paper header.
+  * Citing your prior work in the third person (i.e., re-phrasing sentences like "In [12], we show...", to "In [12], Smith et al. show").
+  * Submitting files that do not contain author names in the title. **WARNING** If you named any files based on the [package naming conventions](#package-naming-conventions), you need to rename them prior to submission.
+  * Removing acknowledgments.
+
+Different conferences have different policies regarding anonymization, make sure you read submission instructions carefully before submitting.
+
+## After the Submission
+
+### Rebuttals
+
+Please follow the following steps when you receive comments from reviewers, and need to produce a rebuttal.
+
+1. Once the reviews are in, create a Google doc with the reviewer feedback. Write in between the comments your thoughts on how to address these. If you don't know how to address something, write that down.
+2. Share the document with your team. You may need to have a conference call after you do so. Please take the lead in scheduling the call.
+3. Use the collective responses to draft a final rebuttal on Google docs. Share it with your team and iterate. Adhere to instructions by the TPC chairs, including limits.
+4. Upload to site. 
+
+The rebuttal period is usually short, so these need to happen rather quickly.
+
+### Camera-Ready
+
+Congratulations, your paper got accepted! More details will be provided later.
+
+## Archiving Your Work
+ 
+The first author is responsible for updating package folders in `S/CSL` and moving them through `/WorkingOn` to `/Submitted` to other appropriate folders as status changes occur. Each package in `S/CSL` follows this trajectory in time:
+
+* Initiate in `\WorkingOn` (use `_venueTBD_yearTBD` if these parts are unknown at the time)
+* When submitted move to `\Submitted` (now _venue should be known; leave `_yearTBD` if this is still uncertain)
+  * If accepted, leave in `\Submitted` but prepend `___Accepted___` to the folder name (temporary indicator) 
+  * If rejected move to `\Year\Rejected`
+* When published move to appropriate subfolder `\Year` (and insert `_year` value as appropriate in package name)
+
+Data acquired for projects (from experiments we conduct or from collaborators) must be archived as a product coded with DT, including descriptive documentation (paper, code for acquisition etc, as appropriate). Other product packages that make use of a raw DT package, need not copy the raw data files into their data subfolders, however they should include any processed data generated in process under their data folder, citing the raw DT package as the source as appropriate. This will: 
+1) achieve archival raw data organization to enable reproducible research and data reusability, 
+2) avoid duplicate copies of raw data.
+
+### Product Package
 
 All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `S:\CSL\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
 
@@ -47,7 +104,7 @@ All code and data will be made available on the internet. Our goal is reproducib
 
 > **Tip.** If code/data for package are identical to existing package coded with S or DT, may put a `readme.txt` pointing to source.
 
-## Package Naming Conventions
+### Package Naming Conventions
 
 Each product must have a unique identifier according to the following convention: 
 
@@ -69,21 +126,6 @@ Here:
 |**C =** Conference paper  | **J =** Journal paper         | **PT =** PaTent | |
 |**D =** Ph.D. Dissertation  | **M =** Media files           | **S =** Software | |
  
-
-## Archiving Packages
- 
-The first author is responsible for updating package folders in `S/CSL` and moving them through `/WorkingOn` to `/Submitted` to other appropriate folders as status changes occur. Each package in `S/CSL` follows this trajectory in time:
-
-* Initiate in `\WorkingOn` (use `_venueTBD_yearTBD` if these parts are unknown at the time)
-* When submitted move to `\Submitted` (now _venue should be known; leave `_yearTBD` if this is still uncertain)
-  * If accepted, leave in `\Submitted` but prepend `___Accepted___` to the folder name (temporary indicator) 
-  * If rejected move to `\Year\Rejected`
-* When published move to appropriate subfolder `\Year` (and insert `_year` value as appropriate in package name)
-
-Data acquired for projects (from experiments we conduct or from collaborators) must be archived as a product coded with DT, including descriptive documentation (paper, code for acquisition etc, as appropriate). Other product packages that make use of a raw DT package, need not copy the raw data files into their data subfolders, however they should include any processed data generated in process under their data folder, citing the raw DT package as the source as appropriate. This will: 
-1) achieve archival raw data organization to enable reproducible research and data reusability, 
-2) avoid duplicate copies of raw data.
-
 ## Acknowledgment Text 
 
 Please use the following generic acknowledgement sentences as appropriate for your particular product. Most of the time, these should be sufficient, but just to make sure, the first author should confirm with all coauthors. Others may want to acknowledge additional grants.
@@ -108,42 +150,3 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 
 * **RCM**
 > This project was supported by NIH grant R01CA199673 from NCI. This project was also supported in part by MSKCC's Cancer Center core support NIH grant P30CA008748 from NCI.
-
-## Double Blind Submissions
-
-Several conferences require *double-blind* anonymization. This often involves, but may not be limited to:
-  * Removing the author names from the paper header.
-  * Citing your prior work in the third person (i.e., re-phrasing sentences like "In [12], we show...", to "In [12], Smith et al. show").
-  * Submitting files that do not contain author names in the title. **WARNING** If you named any files based on the [package naming conventions](#package-naming-conventions), you need to rename them prior to submission.
-  * Removing acknowledgments.
-
-Different conferences have different policies regarding anonymization, make sure you read submission instructions carefully before submitting.
-
-## Rebuttals
-
-Please follow the following steps when you receive comments from reviewers, and need to produce a rebuttal.
-
-1. Once the reviews are in, create a Google doc with the reviewer feedback. Write in between the comments your thoughts on how to address these. If you don't know how to address something, write that down.
-2. Share the document with your team. You may need to have a conference call after you do so. Please take the lead in scheduling the call.
-3. Use the collective responses to draft a final rebuttal on Google docs. Share it with your team and iterate. Adhere to instructions by the TPC chairs, including limits.
-4. Upload to site. 
-
-The rebuttal period is usually short, so these need to happen rather quickly.
-
-
-
-## Additional Notes
-
-Please ask coauthors how they like their name spelled.
-
-Deniz prefers:
-> Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
-
-Please use the following affiliation and emails with appropriate usernames for CSL coauthors:
-	
-> Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
-> `{username1, username, erdogmus}@ece.neu.edu`
-
-
-
-
