@@ -1,18 +1,16 @@
 # Writing Papers
 
-* [Basic Paper Writing and Formatting Advice](#basic-paper-writing-and-formatting-advice)
 * [First Author Checklist for All Written Products](#first-author-checklist-for-all-written-products)
-* [Product Package](#product-package)
-* [Package Naming Conventions](#package-naming-conventions)
-* [Archiving Packages](#archiving-packages)
-* [Acknowledgment Text](#acknowledgment-text)
+* [Basic Paper Writing and Formatting Advice](#basic-paper-writing-and-formatting-advice)
+* [Submission Procedure](#submission-procedure)
 * [Double-Blind Submissions](#double-blind-submissions)
 * [Rebuttals](#rebuttals)
-* [Additional Notes](#additional-notes)
-
+* [Archiving Your Work](#archiving-your-work)
+* [Product Package](#product-package)
+* [Package Naming Conventions](#package-naming-conventions)
+* [Acknowledgment Text](#acknowledgment-text)
 
 You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips. In the text below, `S` refers to the [S Drive](computing-resources#s-drive) and `G` refers to the [Google Drive](computing-resources#google-drive). Instead of `CSL`, use your group's respective directory instead.
-
 
 ## Basic Paper Writing and Formatting Advice
 
