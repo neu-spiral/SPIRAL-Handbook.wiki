@@ -66,6 +66,7 @@ SPIRAL uses two shared calendars to coordinate events across the group.
 |:---|:-:| 
 |SEC: Spiral Events Calendar| neuspiral@gmail.com|
 |SUC: Spiral Unavailability Calendar| 0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com| 
+|SSC: Spiral Seminar Calendar| cb5li85qm7hljnq24fs0tklmhs@group.calendar.google.com| 
 
 ### Spiral Events Calendar
 This calendar is a repository of events across all labs participating in SPIRAL. It is used to host (own) almost all events of relevance to SPIRAL to which guests will be invited as appropriate. It will appear cluttered, but will be useful to see and recover events not hosted in or lost from individual calendars.
@@ -79,6 +80,17 @@ SUC is very useful to quickly determine if a SPIRAL member is out due to recurri
 - For recurring absence, enter weekly recurring events indicating the times you will be out.
 - A short reason indicator in the title next to your name is optional but very useful (e.g. Deniz-vacation)
 - If attending an event that already exists (e.g. a recurring class), add your name in the title; do not duplicate.
+
+### Spiral Seminar Calendar
+
+Events such as seminar series, proposal/defense presentations, and other events that are needed to be publicized on the SPIRAL page should be created on SSC calendar. The SPIRAL website is set to automatically grab SSC and display these events. Therefore, for an event to appear automatically on the SPIRAL webpage, it needs to be created in SSC. 
+The procedure to add an event in SSC is as follows:
+
+1) Create the event in SSC (event appears on the SPIRAL webpage)
+2) Add the following guests:
+   neuspiral@gmail.com (event appears in SEC)
+   neu_spiral@googlegroups.com (event appears in personal calendars of SPIRAL members)
+
 
 ### Adding a Calendar
 - Open Google [Calendar](https://www.google.com/calendar). 
