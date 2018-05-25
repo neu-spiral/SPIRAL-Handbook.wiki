@@ -83,11 +83,15 @@ SUC is very useful to quickly determine if a SPIRAL member is out due to recurri
 
 ### Spiral Seminar Calendar
 
-Events such as seminar series, proposal/defense presentations, and other events that are needed to be publicized on the SPIRAL page should be created on SSC calendar. The SPIRAL website is set to automatically grab SSC and display these events. Therefore, for an event to appear automatically on the SPIRAL webpage, it needs to be created in SSC. 
+Events such as seminar series, proposal/defense presentations, and other events that are needed to be publicized on the SPIRAL page should be created on SSC calendar. The SPIRAL website is set to automatically display the events from SSC. Therefore, for an event to appear automatically on the SPIRAL webpage, it needs to be created in SSC. 
+
 The procedure to add an event in SSC is as follows:
+
 
 1) Create the event in SSC (event appears on the SPIRAL webpage)
 2) Add the following guests:
+
+
    neuspiral@gmail.com (event appears in SEC)
    neu_spiral@googlegroups.com (event appears in personal calendars of SPIRAL members)
 
