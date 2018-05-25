@@ -87,12 +87,12 @@ Events such as seminar series, proposal/defense presentations, and other events 
 
 The procedure to add an event in SSC is as follows:
 
-
 1) Create the event in SSC (event appears on the SPIRAL webpage)
 2) Add the following guests:
 
 
    neuspiral@gmail.com (event appears in SEC)
+
    neu_spiral@googlegroups.com (event appears in personal calendars of SPIRAL members)
 
 
