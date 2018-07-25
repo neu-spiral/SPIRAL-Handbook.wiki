@@ -10,6 +10,7 @@
 * [Archiving Your Work](#archiving-your-work)
   *  [Product Package](#product-package)
   *  [Package Naming Conventions](#package-naming-conventions)
+  *  [Producing PDF/A Versions](#producing-pdf--a--versions)
 * [Acknowledgment Text](#acknowledgment-text)
 
 You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips. In the text below, `S` refers to the [S Drive](computing-resources#s-drive) and `G` refers to the [Google Drive](computing-resources#google-drive). Instead of `CSL`, use your group's respective directory instead.
@@ -129,6 +130,10 @@ Here:
 |**BC =** Book Chapter     | **ID =** Invention Disclosure | **PR =** PRoposal | **O =** Other product type(s) |
 |**C =** Conference paper  | **J =** Journal paper         | **PT =** PaTent | |
 |**D =** Ph.D. Dissertation  | **M =** Media files           | **S =** Software | |
+
+### Producing PDF/A Versions
+
+Certain publication repositories, like the [NSF Public Access Repository](https://nsfpar.research.gov/), require submitting [PDF/A](https://en.wikipedia.org/wiki/PDF/A) versions of papers. The default output of `pdflatex` is **not** PDF/A compliant. Instructions on how to produce PDF/A version of your paper with `pdflatex` can be found [here](https://www.mathstat.dal.ca/~selinger/pdfa/).
  
 ## Acknowledgment Text 
 
