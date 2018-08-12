@@ -16,7 +16,7 @@
 ## S Drive
 S Drive is a shared storage space for SPIRAL. To get access, send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for access to SPIRAL server.
 
-If you are connecting from outside the campus, use the [NEU-VPN](https://vpn.northeastern.edu/global-protect/login.esp) service. Then use your COE credentials and one of the following cases:
+If you are connecting from outside the campus, use the [NEU-VPN](#virtual-private-network) service. Then use your COE credentials and one of the following cases:
 ### Windows:
 My Computer > Tools > Map Network Drive. Server: \\\\129.10.32.90\spiral. Authenticate with your COE/ECE username and password. {Strongly Suggested: Map as S drive.} In the login credential entry window, for username use WINCOE\your_coe_username so that the domain is set properly for your remote connection attempt. For CLI gurus:  ```net use s: \\129.10.32.90\spiral /u:WINCOE\user pass```
 ### Linux:
@@ -71,7 +71,7 @@ Swing access is not restrained to fixed execution scheduling. This gives users f
 
 ## Virtual Private Network
 
-A Virtual Private Network (VPN) provides Northeastern students, faculty, staff with end-to-end secure remote access between a computer or device in a remote location and certain on-campus resources. This includes, e.g., accessing GUIs on compute nodes on the Discovery cluster, or sshing to COE servers from overseas. Instructions on how to set up a VPN connection can be found [here](https://its.northeastern.edu/services/vpn/).
+A Virtual Private Network (VPN) provides Northeastern students, faculty, staff with end-to-end secure remote access between a computer or device in a remote location and certain on-campus resources. This includes, e.g., accessing the [S Drive](#s-drive), accessing GUIs on compute nodes on the [Discovery cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki), or sshing to COE servers from overseas. Instructions on how to set up a VPN connection can be found [here](https://its.northeastern.edu/services/vpn/).
   
 All users of the VPN are required to authenticate their accounts with Multi-Factor Authentication (MFA). Here are the instructions on how to enable Multi-Factor Authentication (see [here](https://its.northeastern.edu/services/vpn/) for more details):   
 1. Click [here](https://neuidmsso.neu.edu/duo/devsvc)
