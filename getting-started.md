@@ -47,9 +47,9 @@ com/neu-spiral/Discovery-Cluster/wiki).
 
 ## GitHub
 
-- Get a [GitHub account](https://github.com/join) using your ECE email (if you already have one, add your ECE email to your github account). Membership to `neu-spiral` gives you unlimited private
-organization repositories, and ensures that code you contribute is accessible by members of your lab. Ask your advisor to add you on the  `neu-spiral` organization on GitHub, as well as on the SPIRAL and any other appropriate teams. More info on git &
- GitHub [here](github).
+- Get a [GitHub account](https://github.com/join) using your ECE email (if you already have one, add your ECE email to your github account).  Ask your advisor to add you on the  `neu-spiral` organization on GitHub, as well as on the SPIRAL and any other appropriate teams. More info on git &
+ GitHub [here](github). Membership to `neu-spiral` gives you unlimited private
+organization repositories, and ensures that code you contribute is accessible by members of your lab.
 > **Pro-tip!** [Request an academic discount](https://education.github.com/discount_requests/new) to 
 > have unlimited private *personal* repos for free.  That said, please use the `neu-spiral` organization for all work-related projects.
 
