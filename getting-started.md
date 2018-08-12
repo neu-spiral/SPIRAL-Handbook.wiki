@@ -23,7 +23,7 @@ This is a check-list with things new SPIRAL members need to get started. It shou
   - Info about ISEC printers can be found [here](computing-resources#printers)
 
 > **Pro-tip!** [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to 
-> open the doors with your phone.
+> open doors with your phone.
 
 
 ## Google Services
