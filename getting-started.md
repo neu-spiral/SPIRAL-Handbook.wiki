@@ -3,6 +3,7 @@
 * [Access to Buildings](#access-to-buildings)
 * [Google Services](#google-services)
 * [NEU & COE IT Services](#neu-and-coe-it-services)
+* [Github](#github)
 * [Training](#training)
 * [Lab-Specific Topics](getting-started#lab-specific-topics)
 * [Further Reading](#further-reading)
@@ -34,20 +35,23 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 ## NEU and COE IT Services
  
 - Get an ECE email account [here](https://www2.coe.neu.edu/account/register.cgi). **This is not optional! Do not rely on using your @husky email address as a work email address!** Try to get your family name as username (if available). Follow [these instructions](email-cal) to link your ECE email as altenative email to your gmail, and to subscribe to SPIRAL mailing lists and calendars.  
-- Get access to the SPIRAL server, a.k.a the [S Drive](computing-resources#s-drive). 
+- Get access to the SPIRAL disk drive, a.k.a the [S Drive](computing-resources#s-drive). 
 - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for [ShareLatex](www.sharelatex.org) license. After Fred confirms your ShareLatex license, register at http://www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
 - Go to https://rooms.ece.neu.edu and login with your ECE/COE account credentials (this registers you as a user). Then send an email to Fred DellaPorta (help@ece.neu.edu) and ask for permission to make reservations through this portal.
 - Apply for an account on the [Discovery Cluster](https://github
 com/neu-spiral/Discovery-Cluster/wiki).
-- Get a [GitHub account](https://github.com/join) using your ECE email (if you already have one, add your ECE email to your account). Ask your advisor to add you on the  `neu-spiral` organization on GitHub, as well as on the SPIRAL and any other appropriate teams. More info on git &
- GitHub [here](github).
-> **Pro-tip!** [request an academic discount](https://education.github.com/discount_requests/new) to 
-> have unlimited private *personal* repos for free. Membership to `neu-spiral` already gives you unlimited private
-> organization repos. 
 - Certain COE and NU services are accessible off-campus only using a VPN.  You may want to install the appropriate software (the VPN requires multiple factor authentication), especially if you are traveling overseas; instructions can be found [here](computing-resources#virtual-private-network).
 
 - (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). 
 
+
+## GitHub
+
+- Get a [GitHub account](https://github.com/join) using your ECE email (if you already have one, add your ECE email to your github account). Membership to `neu-spiral` gives you unlimited private
+organization repositories, and ensures that code you contribute is accessible by members of your lab. Ask your advisor to add you on the  `neu-spiral` organization on GitHub, as well as on the SPIRAL and any other appropriate teams. More info on git &
+ GitHub [here](github).
+> **Pro-tip!** [Request an academic discount](https://education.github.com/discount_requests/new) to 
+> have unlimited private *personal* repos for free.  That said, please use the `neu-spiral` organization for all work-related projects.
 
 ## Training 
 
