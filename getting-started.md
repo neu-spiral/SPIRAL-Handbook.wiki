@@ -74,4 +74,4 @@ Once you are all set with the above on-boarding tasks, allocate some time within
    - [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
    - [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
 
-Finally, if while perusing this getting started guide you found something in this wiki that is wrong, incomplete, or could in any way be improved: please help your colleagues by [fixing it](editing-wiki).
+Finally, if while perusing this "Getting Started" guide you found something that is wrong, incomplete, or could in any way be improved, please help your colleagues by [fixing it](editing-wiki).
