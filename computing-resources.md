@@ -1,11 +1,19 @@
 # Computing Resources
 
+* [Discovery Cluster](#discovery-cluster)
 * [Printers](#printers)
 * [S Drive](#s-drive)
 * [Google Drive](#google-drive)
-* [Discovery Cluster](#discovery-cluster)
 * [Swing](#swing)
 * [Virtual Private Network](#virtual-private-network)
+
+
+## Discovery Cluster
+
+The Discovery Cluster is a cluster of >300 machines and >20K CPUs managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. The cluster is available to the broader Northeastern community; beyond common hardware, several SPIRAL faculty maintain dedicated hardware at the cluster.
+
+Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki).
+
 
 ## Printers
 | IP          | Model              |Building| Location                      |
@@ -50,11 +58,6 @@ This process requires that you create the folder yourself so that you are the ow
 
 Add the SPIRAL shared [Google Drive folder](https://drive.google.com/folderview?id=0B31qFbHSxDB4bEdSbzhrSkVVVzA&usp=sharing) to your [Google Drive](https://drive.google.com).
 
-## Discovery Cluster
-
-The Discovery Cluster is a cluster of >300 machines and >20K CPUs managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. The cluster is available to the broader Northeastern community; beyond common hardware, several SPIRAL faculty maintain dedicated hardware at the cluster.
-
-Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki).
 
 ## Swing 
 Swing is a number crunching machine managed by Bspiral (managed by Jaume). Send an email to cogsyslab@ece.neu.edu and ask for access to Swing. To access it you will need an account and a ssh client program in your computer.
