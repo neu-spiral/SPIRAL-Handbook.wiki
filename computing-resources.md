@@ -70,7 +70,10 @@ Swing access is not restrained to fixed execution scheduling. This gives users f
 - If you want to run a program that really needs a lot of resources, ask the admin for a time slot when this process does not disrupt other people's work.
 
 ## Multi-factor Authentication
-Beginning on Monday, September 25, all users of the VPN will be required to authenticate their accounts with Multi-Factor Authentication (MFA). Here are the steps to enable it:   
+
+A Virtual Private Network (VPN) provides Northeastern students, faculty, staff with end-to-end secure remote access between a computer or device in a remote location and certain on-campus resources. This includes, e.g., accessing GUIs on compute nodes on the Discovery cluster, or sshing to COE servers from overseas. Instructions on how to set up a VPN connection can be found [here](https://its.northeastern.edu/services/vpn/).
+  
+All users of the VPN are required to authenticate their accounts with Multi-Factor Authentication (MFA). Here are the instructions on how to enable Multi-Factor Authentication (see [here](https://its.northeastern.edu/services/vpn/) for more details):   
 1. Click [here](https://neuidmsso.neu.edu/duo/devsvc)
 2. Log in to your Northeastern account with your University credentials
 3. Select “Enable” on the registration page
