@@ -13,7 +13,7 @@ DNAL has restricted access to partitions `ioannidis` and `ioannidis2` on the Dis
 Beyond the usual SPIRAL [mailing lists](#email-cal), DNAL students should also subscribe to:
  * [IoT-Students](https://lists.coe.neu.edu/cgi-bin/mailman/listinfo/iot-students) 
 
-##Vacation and Travel
+## Vacation and Travel
 
 If you plan to be away from the lab, either on vacation or work related travel (e.g., to attend a conference):
  * Email Prof. Ioannidis to inform him of your travel plans. Give sufficient notice (e.g., two months in advance) especially for absence longer than a day.
