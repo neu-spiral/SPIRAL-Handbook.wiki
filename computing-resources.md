@@ -5,7 +5,7 @@
 * [Google Drive](#google-drive)
 * [Discovery Cluster](#discovery-cluster)
 * [Swing](#swing)
-* [Multi-Factor Authentication for VPN](#multi-factor-authentication)
+* [Virtual Private Network](#virtual-private-network)
 
 ## Printers
 | IP          | Model              |Building| Location                      |
@@ -69,7 +69,7 @@ Swing access is not restrained to fixed execution scheduling. This gives users f
 - Make sure your program does not use too much RAM.
 - If you want to run a program that really needs a lot of resources, ask the admin for a time slot when this process does not disrupt other people's work.
 
-## Multi-factor Authentication
+## Virtual Private Network
 
 A Virtual Private Network (VPN) provides Northeastern students, faculty, staff with end-to-end secure remote access between a computer or device in a remote location and certain on-campus resources. This includes, e.g., accessing GUIs on compute nodes on the Discovery cluster, or sshing to COE servers from overseas. Instructions on how to set up a VPN connection can be found [here](https://its.northeastern.edu/services/vpn/).
   
