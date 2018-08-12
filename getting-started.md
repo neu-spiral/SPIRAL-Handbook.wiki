@@ -56,7 +56,9 @@ Confirm with your advisor which of the following training courses you need to co
 * **NSF Responsible Conduct of Research.** Complete [NSF's RCR training class](http://www.northeastern.edu/research/responsible-conduct-of-research/nsf-rcr-policy/). See also [this](http://www.northeastern.edu/research/responsible-conduct-of-research/rcr-training-plan/).  A passing grade of 80% must be achieved on the quizzes taken at the end of these modules. Notification of successful completion of on-line training will be provided by e-mail to the student, post-doc fellow, or faculty, and to the Office of Research Compliance.
 * **Environmental Health and Safety Training**. Everyone located at ISEC should complete [this training class](https://www.northeastern.edu/ehs/training/online-training/).
 
+## Lab-Specific Instructions
 
+Read the [lab-specific instructions](wiki#lab-specific-topics) on this wiki for lab-specific on-boarding tasks that you need to complete (e.g., lab-specific mailing lists, calendars, etc.).
 
 
 ## Read These Books
