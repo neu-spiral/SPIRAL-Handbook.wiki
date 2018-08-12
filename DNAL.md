@@ -1,17 +1,26 @@
 # Data, Networks, and Algorithms Lab
 
-* [Discovery Cluster Partitions](discovery-cluster-Partitions)
 * [Mailing Lists](#mailing-lists)
+* [Discovery Cluster Partitions](#discovery-cluster-Partitions)
+* [Google Cloud](#google-cloud)
 * [Vacation and Travel](#vacation-and-travel)
 
-## Discovery Cluster Partitions
 
-DNAL has restricted access to partitions `ioannidis` and `ioannidis2` on the Discovery Cluster, described [here](https://github.com/neu-spiral/Discovery-Cluster/wiki/partitions#dedicated-access-partitions). To gain access to these partitions, please email Professor Ioannidis.
 
 ## Mailing Lists
 
 Beyond the usual SPIRAL [mailing lists](#email-cal), DNAL students should also subscribe to:
  * [IoT-Students](https://lists.coe.neu.edu/cgi-bin/mailman/listinfo/iot-students) 
+
+
+## Discovery Cluster Partitions
+
+DNAL has restricted access to partitions `ioannidis` and `ioannidis2` on the Discovery Cluster, described [here](https://github.com/neu-spiral/Discovery-Cluster/wiki/partitions#dedicated-access-partitions). If you are in Prof. Ioannidis's group, please request access to these queues when you submit your application.
+
+
+## Google Cloud
+
+Consult with Prof. Ioannidis on whether you will be conducting experiments on Google Cloud. If so, you will find information on how to access the cluster on the [GCP wiki](https://github.com/neu-spiral/GoogleCloudPlatform/wiki).
 
 ## Vacation and Travel
 
