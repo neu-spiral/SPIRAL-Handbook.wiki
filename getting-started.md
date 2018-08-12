@@ -4,7 +4,8 @@
 * [Google Services](#google-services)
 * [NEU & COE IT Services](#neu-and-coe-it-services)
 * [Training](#training)
-* [Read These Books](#read-these-books)
+* [Lab-Specific Topics](getting-started#lab-specific-topics)
+* [Further Reading](#further-reading)
 
 This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
 
@@ -61,9 +62,11 @@ Confirm with your advisor which of the following training courses you need to co
 Read the [lab-specific instructions](wiki#lab-specific-topics) on this wiki for lab-specific on-boarding tasks that you need to complete (e.g., lab-specific mailing lists, calendars, etc.).
 
 
-## Read These Books
+## Further Reading
 
-You will spend a lot of time writing manuscripts while at SPIRAL. To be successful at this, read these books as soon as you can:
-
-* [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
-* [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
+Once you are all set with the above on-boarding tasks, allocate sometime in the first few months you are at Northeastern to:
+* Familiarize yourself with the contents of [this wiki](wiki). 
+* Familiarize yourself with the contents of the [Discovery Cluster wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki). It is quite probable that you will run your experiments on this cluster.
+* Read these books as soon as you can:
+ * [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
+ * [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
