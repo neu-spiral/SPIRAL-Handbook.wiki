@@ -1,7 +1,7 @@
 # Data, Networks, and Algorithms Lab
 
 * [Mailing Lists](#mailing-lists)
-* [Discovery Cluster Partitions](#discovery-cluster-Partitions)
+* [Discovery Cluster Partitions](#discovery-cluster-partitions)
 * [Google Cloud](#google-cloud)
 * [Vacation and Travel](#vacation-and-travel)
 
