@@ -38,8 +38,7 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 - Get access to the SPIRAL disk drive, a.k.a the [S Drive](computing-resources#s-drive). 
 - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for [ShareLatex](www.sharelatex.org) license. After Fred confirms your ShareLatex license, register at http://www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
 - Go to https://rooms.ece.neu.edu and login with your ECE/COE account credentials (this registers you as a user). Then send an email to Fred DellaPorta (help@ece.neu.edu) and ask for permission to make reservations through this portal.
-- Apply for an account on the [Discovery Cluster](https://github
-com/neu-spiral/Discovery-Cluster/wiki).
+- Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki).
 - Certain COE and NU services are accessible off-campus only using a VPN.  You may want to install the appropriate software (the VPN requires multiple factor authentication), especially if you are traveling overseas; instructions can be found [here](computing-resources#virtual-private-network).
 
 - (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). 
