@@ -6,7 +6,7 @@
 * [Github](#github)
 * [Training](#training)
 * [Lab-Specific Topics](getting-started#lab-specific-topics)
-* [Further Reading](#further-reading)
+* [Where To Go From Here](#where-to-go-from-here)
 
 This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
 
@@ -65,11 +65,13 @@ Confirm with your advisor which of the following training courses you need to co
 Read the [lab-specific topics](wiki#lab-specific-topics) on this wiki for lab-specific on-boarding tasks that you need to complete (e.g., lab-specific mailing lists, calendars, etc.).
 
 
-## Further Reading
+## Where To Go From Here
 
 Once you are all set with the above on-boarding tasks, allocate some time within the first few weeks at Northeastern to:
 * Familiarize yourself with the contents of [this wiki](wiki). 
-* Familiarize yourself with the contents of the [Discovery Cluster wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki). It is quite probable that you will run your experiments on this cluster.
-* Read these books as soon as you can:
+* Familiarize yourself with the contents of the [Discovery Cluster wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki). It is quite probable that you will run your experiments on this cluster. If you have not worked with UNIX-like systems before, the wiki has several pointers to UNIX tutorials.
+* Read these books as soon as you can (more academic resources [here](academic-resources)):
    - [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
    - [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
+
+Finally, if while perusing this getting started guide you found something in this wiki that is wrong, incomplete, or could in any way be improved: please help your colleagues by [fixing it](edit-this-wiki).
