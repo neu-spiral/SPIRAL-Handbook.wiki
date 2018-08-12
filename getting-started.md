@@ -32,7 +32,7 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 
 ## NEU and COE IT Services
  
-- Get an ECE email account [here](https://www2.coe.neu.edu/account/register.cgi). **This is not optional! Do not rely on using your @husky email address as a work email address!** Try to get your family name as username (if available). Add your ECE email as altenative email to your gmail ([how-to](email-cal#linking-your-google-account-to-your-ece-email-address)).  
+- Get an ECE email account [here](https://www2.coe.neu.edu/account/register.cgi). **This is not optional! Do not rely on using your @husky email address as a work email address!** Try to get your family name as username (if available). Follow [these instructions](email-cal) to link your ECE email as altenative email to your gmail, and to subscribe to SPIRAL mailing lists and calendars.  
 - Download and install the VPN client [here](https://vpn.northeastern.edu/global-protect/login.esp) & enable [MFA](computing-resources#multi-factor-authentication).
 - Get access to the SPIRAL server, a.k.a the [S Drive](computing-resources#s-drive). 
 - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for [ShareLatex](www.sharelatex.org) license. After Fred confirms your ShareLatex license, register at http://www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program.
