@@ -72,5 +72,5 @@ Once you are all set with the above on-boarding tasks, allocate sometime in the 
 * Familiarize yourself with the contents of [this wiki](wiki). 
 * Familiarize yourself with the contents of the [Discovery Cluster wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki). It is quite probable that you will run your experiments on this cluster.
 * Read these books as soon as you can:
- * [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
- * [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
+   - [The Not So Short Introduction to LaTeX](https://tobi.oetiker.ch/lshort/lshort.pdf) 
+   - [The Elements of Style](http://onesearch.northeastern.edu/primo-explore/fulldisplay?docid=NEU_ALMA21159025320001401&context=L&vid=NU&search_scope=default_scope&tab=default_tab&lang=en_US)
