@@ -67,7 +67,7 @@ Read the [lab-specific topics](wiki#lab-specific-topics) on this wiki for lab-sp
 
 ## Further Reading
 
-Once you are all set with the above on-boarding tasks, allocate some time in the first few weeks at Northeastern to:
+Once you are all set with the above on-boarding tasks, allocate some time within the first few weeks at Northeastern to:
 * Familiarize yourself with the contents of [this wiki](wiki). 
 * Familiarize yourself with the contents of the [Discovery Cluster wiki](https://github.com/neu-spiral/Discovery-Cluster/wiki). It is quite probable that you will run your experiments on this cluster.
 * Read these books as soon as you can:
