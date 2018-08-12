@@ -41,7 +41,7 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 - Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki). See [lab-specific topics](wiki#lab-specific-topics) to see if you need to request privileged access to restricted queues.
 - Certain COE and NU services (including access to the [S Drive](computing-resources#s-drive)) are accessible off-campus only using a VPN.  You may want to install the appropriate software (the VPN requires multiple factor authentication), especially if you are traveling overseas; instructions can be found [here](computing-resources#virtual-private-network).
 
-- (Optional) [Apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). 
+- If you are a post-doc or visiting researcher you may need to [apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). 
 
 
 ## GitHub
