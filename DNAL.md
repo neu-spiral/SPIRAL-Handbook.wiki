@@ -1,11 +1,14 @@
 # Data, Networks, and Algorithms Lab
 
+* [Lab and Offices](#lab-and-offices)
 * [Mailing Lists](#mailing-lists)
 * [Discovery Cluster Partitions](#discovery-cluster-partitions)
 * [Google Cloud](#google-cloud)
 * [Vacation and Travel](#vacation-and-travel)
 
+## Lab and Offices
 
+Our lab is located on the 4th floor of the [ISEC Building](https://web.northeastern.edu/spiral/labs/). Prof. Ioannidis's office is also on the 4th floor, at [room 414](http://www.ece.neu.edu/fac-ece/ioannidis/bio.html).
 
 ## Mailing Lists
 
