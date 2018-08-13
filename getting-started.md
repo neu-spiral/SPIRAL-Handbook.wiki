@@ -5,7 +5,7 @@
 * [NEU & COE IT Services](#neu-and-coe-it-services)
 * [Github](#github)
 * [Training](#training)
-* [Lab-Specific Topics](getting-started#lab-specific-topics)
+* [Lab-Specific Topics](#lab-specific-topics)
 * [Where To Go From Here](#where-to-go-from-here)
 
 This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
@@ -38,7 +38,7 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 - Get access to the SPIRAL disk drive, a.k.a the [S Drive](computing-resources#s-drive). 
 - Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for [ShareLatex](www.sharelatex.org) license. After Fred confirms your ShareLatex license, register at http://www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program. 
 - Go to https://rooms.ece.neu.edu and login with your ECE/COE account credentials (this registers you as a user). Then send an email to Fred DellaPorta (help@ece.neu.edu) and ask for permission to make reservations through this portal.
-- Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki). See [lab-specific topics](wiki#lab-specific-topics) to see if you need to request privileged access to restricted queues.
+- Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki). See [lab-specific topics](#lab-specific-topics) to see if you need to request privileged access to restricted queues.
 - Certain COE and NU services (including access to the [S Drive](computing-resources#s-drive)) are accessible off-campus only using a VPN.  You may want to install the appropriate software (the VPN requires multiple factor authentication), especially if you are traveling overseas; instructions can be found [here](computing-resources#virtual-private-network).
 
 - If you are a post-doc or visiting researcher you may need to [apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). 
@@ -62,7 +62,12 @@ Confirm with your advisor which of the following training courses you need to co
 
 ## Lab-Specific Topics
 
-Read the [lab-specific topics](wiki#lab-specific-topics) on this wiki for lab-specific on-boarding tasks that you need to complete (e.g., lab-specific mailing lists, calendars, etc.).
+Read the lab-specific topics on this wiki for lab-specific on-boarding tasks that you need to complete (e.g., lab-specific mailing lists, calendars, etc.):
+* [**AC:** Augmented Cognition Lab](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/AC)
+* [**BSP:** Biomedical Signal Processing Lab](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/BSP)
+* [**CSL:** Cognitive Systems Lab](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/CSL)
+* [**DNAL:** Data, Networks, and Algorithms Lab](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/DNAL)
+* [**ML:** Machine Learning Lab](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/ML)
 
 
 ## Where To Go From Here
