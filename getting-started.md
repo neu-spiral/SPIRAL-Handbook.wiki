@@ -1,5 +1,6 @@
 # Getting Started
 
+* [WIFI Access](#wifi-access)
 * [Access to Buildings](#access-to-buildings)
 * [Google Services](#google-services)
 * [NEU & COE IT Services](#neu-and-coe-it-services)
@@ -9,6 +10,10 @@
 * [Where To Go From Here](#where-to-go-from-here)
 
 This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
+
+## WIFI Access
+
+The NU-wide wifi access point SSID is NUwave; you can access it using your northeastern credentials. Instructions on how to do so are [here](https://its.northeastern.edu/services/networks/nuwave/). Once you have set that up, you may also want to set up [eduroam](https://its.northeastern.edu/services/networks/eduroam/), which gives you access to academic institutions worldwide.
 
 ## Access to buildings
 
