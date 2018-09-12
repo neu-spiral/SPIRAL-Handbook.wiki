@@ -28,7 +28,7 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 ## Basic Paper Writing and Formatting Advice
 
 * Read `S:\CSL\_Resources\ScholarlyWriting`
-* Use [LaTeX](academic-resources#latex--writing)
+* Use  LaTeX; read the books mentioned [here](academic-resources#latex--writing)
 * Have something interesting to say; say it; stop.
 * Use consistent and rigorous notation in equations. Use a crisp language.
 * Do not ever use default Matlab figure settings for lines and fonts.
