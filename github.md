@@ -3,6 +3,7 @@ Github and Code Repositories
 
 * [Introduction](#introduction)
 * [Opening a GitHub Account & Setting Up Git](#opening-a-github-account-and-setting-up-git)
+ * [Making Your Email Public](#making-your-email-public)
 * [Repositories](#repositories)
   * [New & Imported Repositories](#new--imported-repositories)
   * [Repository Ownership](#repository-ownership)
@@ -44,6 +45,9 @@ If another reasonably knowledgeable and capable person cannot (1) use your code 
 
 5. Remember to assign your full name (First Last) and ECE email address correctly in any GIT software you use. When you commit a code to a repository these credentials are used to show who committed the code.
 
+### Making Your Email Public
+
+When you sign up to github, your email is private by default. This means that people cannot search for you using your email, nor add you to a repository or an organization using your email. For that reason, you need to provide your username, not your email, to your advisor to sign-up to the `neu-spiral` organization. To make your email public, go to your [email settings](https://github.com/settings/emails) and unclick the box `Keep my email address private`.
 
 ## Repositories
 
