@@ -17,15 +17,15 @@ The NU-wide wifi access point SSID is NUwave; you can access it using your north
 
 ## Access to buildings
 
-- **For TF-306:** 
-  - Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/) (if needed, supervisor: Stephen Keane).
-  - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
-  - Info about TF Printers can be found [here](computing-resources#printers)
-
 - **For ISEC:** 
   - Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/) (if needed, supervisor: Stephen Keane).
   - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
   - Info about ISEC printers can be found [here](computing-resources#printers)
+
+- **For TF-306:** 
+  - Complete the [Safety Training](https://ehsa.nunet.neu.edu/ehstrn/EHStrainwebisapi.dll/) (if needed, supervisor: Stephen Keane).
+  - Send an email to your advisor indicating your Name & NUID number, with subject line "Lab Access Request". 
+  - Info about TF Printers can be found [here](computing-resources#printers)
 
 > **Pro-tip!** [Download CBORD Mobile ID](http://www.northeastern.edu/resnet/?p=3028) to 
 > open doors with your phone.
