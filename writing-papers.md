@@ -13,17 +13,17 @@
   *  [Producing PDF/A Versions](#producing-pdfa-versions)
 * [Acknowledgment Text](#acknowledgment-text)
 
-You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips. In the text below, `S` refers to the [S Drive](computing-resources#s-drive) and `G` refers to the [Google Drive](computing-resources#google-drive). Instead of `CSL`, use your group's respective directory instead.
+You will be doing a lot of this while a SPIRAL member, so make sure to familiarize yourself with the following rules, conventions, and tips. In the text below, `S` refers to the [S Drive](computing-resources#s-drive) and `G` refers to the [Google Drive](computing-resources#google-drive). Instead of `LAB`, use your group's respective directory instead (e.g., CSL, DNAL, etc.).
 
 ## First Author Checklist for All Written Products
 
-* Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
-* Initiate a product package in `S:\CSL\WorkingOn`
+* Initiate and share a ShareLatex project using the SPIRAL account! Substitute `DOCX` or `GDOC` if necessary.
+* Initiate a product package in `S:\LAB\WorkingOn`
 * For camera ready versions/single-blind submissions, include acknowledgements to specific grants (below). Confirm with your advisor and other coauthors.
-* Move the complete package to `S:\CSL\Submitted` by the time of submission. 
+* Move the complete package to `S:\LAB\Submitted` by the time of submission. 
 * Check author instructions, ensure formatting & [double-blind](#double-blind-submissions) issues (if any) are addressed. Submit with approval of coauthors.
 * Email submitted version to coauthors (ShareLatexZIP + PDF) immediately after submission.
-* Provide timely updates to coauthors about all status changes; update package in `S:\CSL`.
+* Provide timely updates to coauthors about all status changes; update package in `S:\LAB`.
 
 ## Basic Paper Writing and Formatting Advice
 
@@ -39,8 +39,8 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 
 * Find the right template for the venue. Make sure that the template is designed for the year of submission, since formats may change in time. 
 * Read the Call for Papers (CfP) and instructions for authors thoroughly. Make note of each deadline in your calendar.
-* Initiate and share a ShareLatex project using the CSL account! Substitute `DOCX` or `GDOC` if necessary.
-* Initiate a product package in `S:\CSL\WorkingOn` (read [product-package](#product-package)). 
+* Initiate and share a ShareLatex project using the SPIRAL account! Substitute `DOCX` or `GDOC` if necessary.
+* Initiate a product package in `S:\LAB\WorkingOn` (read [product-package](#product-package)). 
 * Check the review policy of the venue, read [double blind submissions](#double-blind-submissions). 
 * For camera ready versions / single-blind submissions: 
 1. Include acknowledgments to specific grants (check [acknowledgment text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
@@ -82,7 +82,7 @@ Congratulations, your paper got accepted! More details will be provided later.
 
 ## Archiving Your Work
  
-The first author is responsible for updating package folders in `S/CSL` and moving them through `/WorkingOn` to `/Submitted` to other appropriate folders as status changes occur. Each package in `S/CSL` follows this trajectory in time:
+The first author is responsible for updating package folders in `S/LAB` and moving them through `/WorkingOn` to `/Submitted` to other appropriate folders as status changes occur. Each package in `S/LAB` follows this trajectory in time:
 
 * Initiate in `\WorkingOn` (use `_venueTBD_yearTBD` if these parts are unknown at the time)
 * When submitted move to `\Submitted` (now _venue should be known; leave `_yearTBD` if this is still uncertain)
@@ -96,7 +96,7 @@ Data acquired for projects (from experiments we conduct or from collaborators) m
 
 ### Product Package
 
-All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `S:\CSL\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
+All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `S:\LAB\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
 
 
 * `\code` contains all software (with `\documentation`).
