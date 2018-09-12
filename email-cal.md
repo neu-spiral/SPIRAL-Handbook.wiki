@@ -70,6 +70,15 @@ SPIRAL uses two shared calendars to coordinate events across the group.
 |SUC: Spiral Unavailability Calendar| 0au5r9lb4nfu9ae9oovcq4vd1s@group.calendar.google.com| 
 |SSC: Spiral Seminar Calendar| cb5li85qm7hljnq24fs0tklmhs@group.calendar.google.com| 
 
+To add a calendar:
+- Open Google [Calendar](https://www.google.com/calendar). 
+- On the left side, click *Other calendars*.
+- Select *Add a friend's calendar*
+- Enter the address of the calendar.
+
+The purpose and suggested usage of each of these calendars is described in detail below.
+
+
 ### Spiral Events Calendar
 This calendar is a repository of events across all labs participating in SPIRAL. It is used to host (own) almost all events of relevance to SPIRAL to which guests will be invited as appropriate. It will appear cluttered, but will be useful to see and recover events not hosted in or lost from individual calendars.
 - Add event to SEC, invite all guests from Spiral and outside (use google groups maximally in guest lists).
@@ -93,12 +102,6 @@ The procedure to add an event in SSC is as follows:
    neuspiral@gmail.com (event appears in SEC)  
    neu_spiral@googlegroups.com (event appears in personal calendars of SPIRAL members)  
 
-
-### Adding a Calendar
-- Open Google [Calendar](https://www.google.com/calendar). 
-- On the left side, click *Other calendars*.
-- Select *Add a friend's calendar*
-- Enter the address of the calendar.
 
 ### Automatically Add Invitations & Allow Invitations to Alternate Email Addresses
 In your Google Calendar (gCal) settings, allow incoming invitations to appear automatically in the calendar view.
