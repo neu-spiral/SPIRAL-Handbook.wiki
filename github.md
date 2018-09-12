@@ -3,7 +3,7 @@ Github and Code Repositories
 
 * [Introduction](#introduction)
 * [Opening a GitHub Account & Setting Up Git](#opening-a-github-account-and-setting-up-git)
- * [Making Your Email Public](#making-your-email-public)
+  * [Making Your Email Public](#making-your-email-public)
 * [Repositories](#repositories)
   * [New & Imported Repositories](#new--imported-repositories)
   * [Repository Ownership](#repository-ownership)
