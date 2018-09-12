@@ -81,7 +81,7 @@ The purpose and suggested usage of each of these calendars is described in detai
 
 ### Spiral Events Calendar
 This calendar is a repository of events across all labs participating in SPIRAL. It is used to host (own) almost all events of relevance to SPIRAL to which guests will be invited as appropriate. It will appear cluttered, but will be useful to see and recover events not hosted in or lost from individual calendars.
-- Add event to SEC, invite all guests from Spiral and outside (use google groups maximally in guest lists).
+- [Add event to SEC](#creating-new-events-in-sec), invite all guests from Spiral and outside (use google groups maximally in guest lists).
 - Keep OFF in your personal gcalendar view, access to create/recover an event.
 
 ### Spiral Unavailability Calendar
