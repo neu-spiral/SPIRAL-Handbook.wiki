@@ -39,6 +39,7 @@ Please use your ECE email address to subscribe to appropriate google-groups belo
 ||		LABERRORteam|	https://groups.google.com/forum/#!forum/laberrorteam|
 || LEGS	|		https://groups.google.com/forum/#!forum/legs|
 ||PROTEINteam		|https://groups.google.com/forum/#!forum/proteinteam|
+|| RFMLS | https://groups.google.com/forum/#!forum/rfmls|
 ||		RSVPkeyboard	|	https://groups.google.com/forum/#!forum/rsvpkeyboard|
 ||		RSVPteam	|	https://groups.google.com/forum/#!forum/rsvpteam|
 ||SHARPteam|		https://groups.google.com/forum/#!forum/sharpteam|
