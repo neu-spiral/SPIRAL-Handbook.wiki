@@ -25,12 +25,13 @@ Make sure your ECE email is defined as an alternate for your work Google account
 > Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up. Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
 
 ## Email Lists
-Please use your ECE email address to subscribe to appropriate google-groups below (check your lab specific page for additional groups):
+Please use your ECE email address to subscribe to appropriate google-groups below. Check your lab specific page for additional groups. You can join each of these member lists by clicking on the respective link and requesting to be added as a member.
 
 |Membership  | Group Name  | Link |
 |--|--|--|
 |Everyone | NEU-SPIRAL| [https://groups.google.com/forum/#!forum/neu_spiral](https://groups.google.com/forum/#!forum/neu_spiral)|
 |CSL| CSL | [https://groups.google.com/forum/#!forum/cognitivesystemslaboratory](https://groups.google.com/forum/#!forum/cognitivesystemslaboratory)|
+|DNAL|DNAL-neu| [https://groups.google.com/forum/#!forum/dnal-neu](https://groups.google.com/forum/#!forum/dnal-neu)|
 |ML|ML-neu|[https://groups.google.com/forum/#!forum/ml-neu](https://groups.google.com/forum/#!forum/ml-neu)|
 |Projects| ASSISTteam|[https://groups.google.com/forum/#!forum/assistteam](https://groups.google.com/forum/#!forum/assistteam)|
 ||HANDsystems| [https://groups.google.com/forum/#!forum/handsystems](https://groups.google.com/forum/#!forum/handsystems)|
