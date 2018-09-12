@@ -7,7 +7,7 @@
 * [Calendars](#calendars)
   * [Spiral Events Calendar](#spiral-events-calendar)
   * [Spiral Unavailability Calendar](#spiral-unavailability-calendar)
-  * [Adding a Calendar](#adding-a-calendar)
+  * [Spiral Seminar Calendar](#spiral-seminar-calendar)
   * [Automatically Add Invitations & Allow Invitations to Alternate Email Addresses](#automatically-add-invitations--allow-invitations-to-alternate-email-addresses)
   * [Creating New Events in SEC](#creating-new-events-in-sec)
 
