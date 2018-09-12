@@ -18,5 +18,6 @@
 * [**BSP:** Biomedical Signal Processing Lab](BSP)
 * [**CSL:** Cognitive Systems Lab](CSL)
 * [**DNAL:** Data, Networks, and Algorithms Lab](DNAL)
+* [**IPL:** Information Processing Lab](IPL)
 * [**ML:** Machine Learning Lab](ML)
 
