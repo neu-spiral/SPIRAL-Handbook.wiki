@@ -159,3 +159,15 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 
 * **RCM**
 > This project was supported by NIH grant R01CA199673 from NCI. This project was also supported in part by MSKCC's Cancer Center core support NIH grant P30CA008748 from NCI.
+
+* **FW**
+> Our work is supported by NSF CAREER grant CCF-1750539.
+
+* **CachingNetworks** 
+> Our work is supported by NSF grant NETS-1718355.
+
+* **GraphMatching**
+> Our work is supported by NSF grant IIS-1718355.
+
+* **MASSIF**
+> Our work is supported by NSF grant CNS-1717213.
