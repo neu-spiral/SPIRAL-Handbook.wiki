@@ -14,8 +14,9 @@ This is a check-list with things new SPIRAL members need to get started. It shou
 
 ## NUID
 
-All instructions below assume that you have an NUid. If you are a student, you must have automatically received one. If you are a post-doc or visiting researcher you need to [apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). Do so at your earliest convenience, as this is necessary to gain access to NU services. 
+All instructions below assume that you have an NUid. If you are a student, you must have automatically received one. If you are a post-doc or visiting researcher, you need to [apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). Do so at your earliest convenience, as this is necessary to gain access to NU services. 
 
+Once you have an NUid, you can apply for a [husky card](https://www.northeastern.edu/huskycard/). This acts as a key for SPIRAL labs; getting this should also be a priority once you are on campus (instructions [here](https://www.northeastern.edu/huskycard/)).
 
 ## WIFI Access
 
