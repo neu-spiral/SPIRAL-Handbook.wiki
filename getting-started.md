@@ -1,5 +1,6 @@
 # Getting Started
 
+* [NUid](#nuid)
 * [WIFI Access](#wifi-access)
 * [Access to Buildings](#access-to-buildings)
 * [Google Services](#google-services)
@@ -10,6 +11,11 @@
 * [Where To Go From Here](#where-to-go-from-here)
 
 This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
+
+## NUid
+
+All instructions below assume that you have an NUid. If you are a student, you must have automatically received one. If you are a post-doc or visiting researcher you need to [apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). Do so at your earliest convenience, as this is necessary to gain access to NU services. 
+
 
 ## WIFI Access
 
@@ -46,7 +52,6 @@ The NU-wide wifi access point SSID is NUwave; you can access it using your north
 - Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki). See [lab-specific topics](#lab-specific-topics) to see if you need to request privileged access to restricted queues.
 - Certain COE and NU services (including access to the [S Drive](computing-resources#s-drive)) are accessible off-campus only using a VPN.  You may want to install the appropriate software (the VPN requires multiple factor authentication), especially if you are traveling overseas; instructions can be found [here](computing-resources#virtual-private-network).
 
-- If you are a post-doc or visiting researcher you may need to [apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). 
 
 
 ## GitHub
