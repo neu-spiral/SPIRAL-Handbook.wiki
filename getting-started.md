@@ -1,6 +1,6 @@
 # Getting Started
 
-* [NUid](#nuid)
+* [NUID](#nuid)
 * [WIFI Access](#wifi-access)
 * [Access to Buildings](#access-to-buildings)
 * [Google Services](#google-services)
@@ -12,7 +12,7 @@
 
 This is a check-list with things new SPIRAL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab. 
 
-## NUid
+## NUID
 
 All instructions below assume that you have an NUid. If you are a student, you must have automatically received one. If you are a post-doc or visiting researcher you need to [apply for a sponsored account](https://www.northeastern.edu/its/services/sponsored/). Do so at your earliest convenience, as this is necessary to gain access to NU services. 
 
