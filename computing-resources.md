@@ -21,7 +21,7 @@ Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](h
 | 10.30.3.108 | HP LaserJet 9050dn |TF| Next to Banach                |
 | 10.30.3.107 | HP LaserJet 9050dn |TF| Printing room (across Pod 11) |
 | 10.30.3.234 | HP LaserJet Pro MF M521dn|ISEC| On the Fourth Floor 460-472|
-| 10.30.4.0 | HP LaserJet 9040dn |ISEC| On the Fifth Floor 560-572|
+| 10.30.4.0 | HP LaserJet 9040n |ISEC| On the Fifth Floor 560-572|
 
 ## S Drive
 S Drive is a shared storage space for SPIRAL. To get access, send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for access to SPIRAL server.
