@@ -19,9 +19,9 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 
 * Initiate and share a ShareLatex project using the SPIRAL account! Substitute `DOCX` or `GDOC` if necessary.
 * Initiate a product package in `S:\LAB\WorkingOn`
-* For camera ready versions/single-blind submissions, include acknowledgements to specific grants (below). Confirm with your advisor and other coauthors.
-* Move the complete package to `S:\LAB\Submitted` by the time of submission. 
 * Check author instructions, ensure formatting & [double-blind](#double-blind-submissions) issues (if any) are addressed. Submit with approval of coauthors.
+* For camera ready versions/single-blind submissions, include acknowledgements to specific grants (below). Confirm with your advisor and other coauthors.
+* Move the complete package to `S:\LAB\Submitted` by the time of submission.
 * Email submitted version to coauthors (ShareLatexZIP + PDF) immediately after submission.
 * Provide timely updates to coauthors about all status changes; update package in `S:\LAB`.
 
