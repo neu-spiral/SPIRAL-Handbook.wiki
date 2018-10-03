@@ -41,8 +41,8 @@ The NU-wide wifi access point SSID is NUwave; you can access it using your north
 ## Google Services
    - A lot of services used in SPIRAL depend on google infrastructure. If you don't have one already, [create a gmail account](http://www.gmail.com). 
    - Add SPIRAL's [calendars](email-cal#calendars) to your [google calendar](https://calendar.google.com/).
-   - Add  [SPIRAL's shared folder](computing-resources#google-drive) to your [Google Drive](https://drive.google.com).
    - Enroll in all SPIRAL [email lists](email-cal#email-lists) that apply to you (and [set your display name](email-cal##setting-display-name)).
+   - Add  [SPIRAL's shared folder](computing-resources#google-drive) to your [Google Drive](https://drive.google.com). Do so *after* you have enrolled to the `neu-spiral` [mailing list](email-cal#email-lists): you need to do this to get access.
 
 ## NEU and COE IT Services
  
