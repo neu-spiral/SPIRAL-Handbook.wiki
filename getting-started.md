@@ -60,7 +60,7 @@ A lot of services used in SPIRAL depend on google infrastructure, and completing
 ## GitHub
 
 - Get a [GitHub account](https://github.com/join) using your ECE email (if you already have one, add your ECE email to your github account).  Ask your advisor to add you on the  `neu-spiral` organization on GitHub, as well as on your lab team and any other appropriate teams. 
-- To be added, you need to provide your advisor with your github account name. This is not the same as the email you used when you signed up. You can find your account name by clicking on your avatar picture on the top right corner of your screen; this will show you a menu saying "signed in as". **Sending your email address will not allow your advisor to add you to github**, [unless you make your email public](github#making-your-email-public). This is not the default option when you sign up: your email is **not** public by default.
+- To be added, you need to provide your advisor with your github account name. This is not the same as the email you used when you signed up. You can find your account name by clicking on your avatar picture on the top right corner of your screen; this will show you a menu saying "Signed in as" followed by your account name. **Sending your email address will not allow your advisor to add you to github**, [unless you make your email public](github#making-your-email-public). This is not the default option when you sign up: your email is **not** public by default.
 - More info on git &
  GitHub [here](github). Membership to `neu-spiral` gives you unlimited private
 organization repositories, and ensures that code you contribute is accessible by members of your lab.
