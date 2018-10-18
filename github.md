@@ -112,6 +112,8 @@ Each project might have subprojects that may or may not share code with each oth
 
 Project codes should strive to use shared libraries and available code in other projects as much as possible – do not reinvent the wheel. Project leaders are ultimately responsible for repository organization, however, coordination between project leaders to provide a uniform look across repositories, especially at the higher scales of the organizational hierarchy, will make it easy to navigate between several repositories for members that are involved in more than one project (which is everyone).
 
+Note: If you run your code on Discovery Cluster, especially in batch mode, you must be using SLURM code files to run your code. Do not upload these files to GitHub and share with your collaborators / public. Not everybody has to install SLURM to use/run your code. Provide the code and instructions for running it for the language in which the code is written. 
+
 ### Push Code That Works and Push Frequently
 
 Never push a code/module/function/script with errors to any repository. When you push a code it is assumed that you have a working version of the code. A code with errors is not a working version! In this statement, a code may refer to a logical functional unit within your overall framework, so code verification must be applied in a multiscale fashion. Do not wait to push until the entire project code is “working”. Push as intermediate modules are verified and work as they are supposed to. 
