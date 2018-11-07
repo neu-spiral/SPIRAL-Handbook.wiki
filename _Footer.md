@@ -1,1 +1,1 @@
-Back to [main page](home)
+Back to [main page](home).
