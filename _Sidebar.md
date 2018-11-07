@@ -10,6 +10,7 @@
 * [Github and Code Repositories](github)
 * [Writing Papers](writing-papers)
 * [Academic Resources](academic-resources)
+* [Searching this Wiki](searching-wiki)
 * [Editing this Wiki](editing-wiki)
 
 ### Lab-Specific Topics
