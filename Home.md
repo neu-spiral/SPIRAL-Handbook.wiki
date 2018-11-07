@@ -19,6 +19,7 @@ You can use links below or the sidebar on the right to navigate this wiki.
 * [Github and Code Repositories](github)
 * [Writing Papers](writing-papers)
 * [Academic Resources](academic-resources)
+* [Searching this wiki](searching-wiki)
 * [Editing this Wiki](editing-wiki)
 
 ## Lab-Specific Topics
