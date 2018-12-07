@@ -38,7 +38,8 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 ## Submission Procedure
 
 * Find the right template for the venue. Make sure that the template is designed for the year of submission, since formats may change in time. 
-* Read the Call for Papers (CfP) and instructions for authors thoroughly. Make note of each deadline in your calendar.
+* Read the Call for Papers (CfP) and instructions for authors thoroughly. Different venues may require different details, such as inclusion of keywords, single-column formatting, citation formats, etc.
+* Make note of each deadline in your calendar.
 * Initiate and share a ShareLatex project using the SPIRAL account! Substitute `DOCX` or `GDOC` if necessary.
 * Initiate a product package in `S:\LAB\WorkingOn` (read [product-package](#product-package)). 
 * Check the review policy of the venue, read [double blind submissions](#double-blind-submissions). 
