@@ -25,7 +25,7 @@ Make sure your ECE email is defined as an alternate for your work Google account
 > Go to *Google Account > Personal Info > Email > Alternate Emails* to set this up. Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
 
 ## Email Lists
-Please use your ECE email address to subscribe to appropriate google-groups below. Check your lab specific page for additional groups. You can join each of these member lists by clicking on the respective link and requesting to be added as a member.
+Please use your ECE email address to subscribe to appropriate google-groups below. Check your lab specific page for additional groups. You can join each of these member lists by clicking on the respective link and then clicking on "Apply for membership".
 
 |Membership  | Group Name  | Link |
 |--|--|--|
