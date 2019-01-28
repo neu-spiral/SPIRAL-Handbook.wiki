@@ -27,7 +27,7 @@ Make sure your ECE email is defined as an alternate for your work Google account
 ## Email Lists
 Please use your ECE email address to subscribe to appropriate google-groups below. Check your lab specific page for additional groups. You can join each of these member lists by clicking on the respective link and then clicking on "Apply for membership".
 
-In your request to join a mailing list, please include some information on who you are, what relationship you have to SPIRAL (Ph.D., M.Sc.), who is your advisor, etc.
+In your request to join a mailing list, please include some information on who you are, what is relationship with SPIRAL (e.g., are you a Ph.D., M.Sc., student?), who is your advisor, etc.
 
 |Membership  | Group Name  | Link |
 |--|--|--|
