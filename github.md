@@ -55,6 +55,11 @@ When you sign up to github, your email is private by default. This means that pe
 ### New & Imported Repositories
 **Follow [these instructions](https://help.github.com/articles/creating-a-new-repository/) to create a new git repository**. Make sure that you assign it to the `neu-spiral` organization and to set it to `private`. If you do not import it to `neu-spiral`, it may automatically become public.
 
+Please make sure to follow these SPIRAL repository naming conventions when creating new repositories:
+* Use capitalized letters for acronyms and first letters of each word.
+* Never use connectors like - or _ (despite what SPIRAL-Handbook does, which predates the establishment of these conventions).
+* Do not change the names of existing repos, if the link has been disseminated in public products, such as papers.
+
 Repositories from bitbucket, gitlab, or elsewhere, can be seamlessly transferred to github. **Instructions on how to import a repository from, e.g., bitbucket, are [here](https://help.github.com/articles/importing-a-repository-with-github-importer/)**. Make sure that you import the project to `neu-spiral`, as opposed to your personal account, and that you make the repository `private`. Once a repository has been imported, it is very easy to change any local copies (e.g., on your laptop or on discovery) to make them point to GitHub rather than, e.g., bitbucket. **Instructions on how to make local repo copy point to github rather than bitbucket are [here](https://help.github.com/articles/changing-a-remote-s-url/).**
 
 Once you have created a repository you may want to [invite team members](#teams) to collaborate with you, or invite [external collaborators](#individual-collaborators). Finally, once a project is good to be shared with the outside world, you may want to [make it public](#making-a-repository-public).
