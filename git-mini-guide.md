@@ -123,5 +123,11 @@ You can also see a log of all commits, local and remote (after you have pulled),
 git log
 ```
 
+## Additional Resources
+
+* Git Tutorials:[1](https://www.tutorialspoint.com/git/), [2](https://git-scm.com/docs/gittutorial),[3](http://rogerdudler.github.io/git-guide/)
+* [Git CheatSheet](https://help.github.com/articles/git-cheatsheet/)
+* [GitHub Learning Resources](https://help.github.com/articles/git-and-github-learning-resources/)
+* [GitHub Help](https://help.github.com/)
 
 
