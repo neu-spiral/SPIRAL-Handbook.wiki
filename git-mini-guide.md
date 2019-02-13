@@ -1,4 +1,4 @@
-#Git Mini-Guide
+# Git Mini-Guide
 
 * [Introduction](#introduction)
 * [Installing Git](#installing-Git)
