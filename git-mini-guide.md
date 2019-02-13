@@ -2,27 +2,33 @@
 
 * [Introduction](#introduction)
 * [Installing Git](#installing-Git)
-* [Cloning A Repository](#cloning-a-repository)
-* [Adding Files](#adding-files)
-* [Commit-Pull-Push](#commit-pull-push)
-* [Resolving Conflicts](#resolving-conflicts)
+ - [Command Line](#command-line)
+ - [Git GUI](#git-gui)
+ - [Git Extensions](#git-extensions)
+ - [GitHub Desktop](#github-desktop)
+* [Using Git]
+ - [Cloning A Repository](#cloning-a-repository)
+ - [Adding Files](#adding-files)
+ - [Commit-Pull-Push](#commit-pull-push)
+ - [Resolving Conflicts](#resolving-conflicts)
 * [Additional Resources](#additional-resources)
 
 ## Introduction
 
-This is a mini-tutorial on how to install and use git. More detailed instructions can be find in the extended tutorials under the [additional resources](#additional-resources). The usage part (cloning a repo, committing, etc.) is described assuming you are using the command line; the same workflow applies for git GUIs.
+
 
 ## Installing Git
 
-You have a couple of different choices for GIT software on your computer.Y ou can use any GIT software you want as long as you make sure everything is working correctly.
+You have a couple of different choices for Git software on your computer. You can use any Git software you want as long as you make sure everything is working correctly.
+
 
 
 ### Command Line 
 
-More complete and more advanced, but may require GIT proficiency. This option is preferred by some CSL users. Installation instructions for various platforms can be found [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+Also known as Git Bash. Installation instructions for various platforms can be found [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
 ### Git GUI  
-The [GIT GUI](https://gitforwindows.org/) also has the GIT Bash option. Note that when merging different versions, unresolved conflicts will cause extra text to be inserted in the code file, and this breaks the code. Do not leave any conflicts unresolved when committing. 
+The [GIT GUI](https://gitforwindows.org/) also provides command line functionality. Note that when merging different versions, unresolved conflicts will cause extra text to be inserted in the code file, and this breaks the code. Do not leave any conflicts unresolved when committing. 
    
 ### Git Extensions
 
@@ -32,9 +38,92 @@ The [GIT GUI](https://gitforwindows.org/) also has the GIT Bash option. Note tha
 
 [Github Desktop](https://desktop.github.com/) is platform-independent and maintained by GitHub.
 
+## Using Git
 
-## Cloning A Repository
+This is a mini-tutorial on how to use git. More detailed instructions can be find in the extended tutorials under the [additional resources](#additional-resources). The description below assumes you are using the command line; the same workflow applies for git GUIs.
+
+### Cloning A Repository
+
+You can clone a repository using `git clone`. For example
+``` bash
+git clone git@github.com:neu-spiral/SPIRAL-Handbook.git
+```
+clones the repository that contains this wiki. Most repository hosts, like GitHub or Overleaf, provide easy ways for cutting and pasting the text that should appear after `git clone` on a repo.
+ 
+### Workflow Overview
+
+Your interaction with git should follow the following workflow:
+
+ 1. You should [add](#adding-files) new files to your local repository
+ 2. You should edit files using your favorite editor.
+ 3. After you add a new file and or edit an existing file, you should  [commit](#commiting-changes) your changes locally.  
+ 4. After you have committed one or more changes, you need to [pull](#pull) any changes that have been made in the remote repository (e.g., in GitHub). Git will try to merge your committed changes with the ones on the remote repo. If the merge succeeds, you can proceed to [push](#push) your commits the remote repository; if it fails, you need to [resolve any conflicts](#resolving conflicts), and go back to step 3.
+ 
+Overall, you should always remember to `commit` before you `pull`, and `pull` before you `push`. 
+```
+commit -> pull -> push
+``` 
+
+### Adding Files
+
+After you have created file `myfile`, you can add it to your local repository by typing
+``` bash
+git add myfile
+```
+You can remove a file via
+``` bash
+git rm myfile
+```
+
+### Commit
+After you have made some changes on a file, or added a new file, or resolved a conflict, you need to commit your changes to your local repository by typing
+``` bash
+git commit -a -m "Message describing by edits"
+```
+Try to provide descriptive messages.
+
+### Pull
+
+To synch changes made at the remote repo with your local repo, you need to pull any remote commits by typing
+``` bash
+git pull
+```
+**You should always commit before you pull.** If there are changes in files in your local repo that have been edited but not committed, git will complain and will not allow you to pull.  If there are remote changes on the same files as the ones you edited, then the repo will try to merge them. A successful merge may prompt you to enter a message (using the [vi](https://vim.rtorr.com/) editor). A failed merge will ask you to [resolve conflicts](#resolving-conflicts). 
+
+### Push
+
+To push changes made at your local repo to the remote repo, you should first (a) [commit](#commit) them, and then (b) [pull](#pull) any remote commits. Only then, and presuming there are no [conflicts](#resolving-conflicts), you can go ahead and push your changes to the remote repo by typing:
+```bash
+git push
+```
+If the remote repo is out-of-synch, it will ask you to commit your changes and pull; you will not be able to push before you pull.
+
+### Resolving Conflicts
+
+After a failed merge (that happened during a [pull](#pull)), git will ask you to resolve conflicts. It will identify the files that contain conflicts. To resolve the conflicts, you need to open each one of these files and locate places that contain something like this:
+``` bash
+<<<<<<< HEAD
+This is something that was written in your local repo, that git did not know how to merge with the remote repo.
+=======
+This is something that was written in the remote repo, that git did not know to to merge with your local repo 
+>>>>>>> remote-branch
+```
+You should use your best judgement of text to keep (yours, above the `=======`, or the remote text, under the `=======`) or whether you should somehow blend the two.
+
+After you have edited all the files that contained such conflicts to resolve them, you should [commit](#commit) these edits, and then try to  [pull](#pull) again. 
+
+Note that if someone has been editing the same files while you were resolving conflicts, this may give rise to more conflicts that need to be resolved, either manually or via git's merge. If you want to avoid conflicts, it may be a good idea to (a) split your project into multiple files, and/or (b) agree with your collaborators on which part of the project/file each of you should be working on. Such coordination is usually conflict-free.
+
+### Monitoring Status
+
+You can check the status of your repo w.r.t to the remote via
+``` bash
+git status
+```
+You can also see a log of all commits, local and remote (after you have pulled), via
+``` bash
+git log
+```
 
 
 
-## Adding Files
