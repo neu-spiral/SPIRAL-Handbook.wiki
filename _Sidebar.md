@@ -8,6 +8,7 @@
 * [Emails & Calendars](email-cal)
 * [Computing Resources](computing-resources)
 * [Github and Code Repositories](github)
+* [Git Mini-Guide](git-mini-guide)
 * [Writing Papers](writing-papers)
 * [Academic Resources](academic-resources)
 * [Editing this Wiki](editing-wiki)
