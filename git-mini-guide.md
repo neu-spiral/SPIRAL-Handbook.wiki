@@ -46,7 +46,8 @@ Your interaction with git should follow the following workflow:
  1. You should [add](#adding-files) new files to your local repository
  2. You should edit files using your favorite editor.
  3. After you add a new file and/or edit an existing file, you should  [commit](#commit) your changes locally.  
- 4. After you have committed one or more changes locally, you need to [pull](#pull) any changes that have been made in the remote repository (e.g., on GitHub). Git will try to merge your committed changes with the ones on the remote repo. If the merge succeeds, you can proceed to [push](#push) your commits the remote repository; if it fails, you need to [resolve any conflicts](#resolving-conflicts), and go back to step 3.
+ 4. After you have committed one or more changes locally, you need to [pull](#pull) any changes that have been made in the remote repository (e.g., on GitHub). Git will try to merge your committed changes with the ones on the remote repo. 
+ 5. If the merge succeeds, you can proceed to [push](#push) your commits the remote repository; if it fails, you need to [resolve any conflicts](#resolving-conflicts), and go back to step 3.
  
 Overall, you should always remember to `commit` before you `pull`, and `pull` before you `push`. 
 ```
