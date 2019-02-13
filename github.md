@@ -41,22 +41,27 @@ If another reasonably knowledgeable and capable person cannot (1) use your code 
 
 ### Installing Git
 
-You have a couple of different choices for GIT software on your computer.
+You have a couple of different choices for GIT software on your computer.Y ou can use any GIT software you want as long as you make sure everything is working correctly.
+
 
 #### Command Line 
 
-More complete and more advanced, but may require GIT proficiency. This option is preferred by some CSL users.
+More complete and more advanced, but may require GIT proficiency. This option is preferred by some CSL users. Installation instructions for various platforms can be found [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-#### GIT GUI  
-The [GIT GUI](http://code.google.com/p/msysgit/downloads/list) also has the GIT Bash option. Note that when merging different versions, unresolved conflicts will cause extra text to be inserted in the code file, and this breaks the code. Do not leave any conflicts unresolved when committing. 
+#### Git GUI  
+The [GIT GUI](https://gitforwindows.org/) also has the GIT Bash option. Note that when merging different versions, unresolved conflicts will cause extra text to be inserted in the code file, and this breaks the code. Do not leave any conflicts unresolved when committing. 
    
-#### GIT Extensions[GIT Extensions](http://code.google.com/p/gitextensions/). This option is preferred by some CSL users.
+#### Git Extensions
+
+[Git Extensions](http://gitextensions.github.io/) is preferred by some CSL users.
    
+#### GitHub Desktop
 
-
-You can use any GIT software you want as long as you make sure everything is working correctly.
+[Github Desktop](https://desktop.github.com/) is platform-independent and maintained by GitHub.
 
 ### Using Git
+
+See the [Git Mini-Tutorial](git-mini-tutorial) on how basic Git commands and operations.
 
 ### Making Your Email Public
 
