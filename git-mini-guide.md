@@ -39,7 +39,7 @@ The [GIT GUI](https://gitforwindows.org/) also provides command line functionali
 
 ## Using Git
 
-This is a mini-tutorial on how to use git. More detailed instructions can be found in the extended tutorials under the [additional resources](#additional-resources). The description below assumes you are using the command line; the same workflow applies for git GUIs.
+This is a mini-tutorial on how to use git. More detailed instructions can be found in the extended tutorials under the [additional resources](#additional-resources) section. The description below assumes you are using the command line; the same workflow applies for git GUIs.
 
 Your interaction with git should follow the following workflow:
 
