@@ -3,6 +3,8 @@ Github and Code Repositories
 
 * [Introduction](#introduction)
 * [Opening a GitHub Account & Setting Up Git](#opening-a-github-account-and-setting-up-git)
+  * [Installing Git](#installing-git)
+  * [Using Git](#using-git)
   * [Making Your Email Public](#making-your-email-public)
 * [Repositories](#repositories)
   * [New & Imported Repositories](#new--imported-repositories)
@@ -33,17 +35,28 @@ If another reasonably knowledgeable and capable person cannot (1) use your code 
 
 3. Read the [GitHub documentation](https://guides.github.com/).
 
-4. You have a couple of different choices for GIT software on your computer.
 
-   a. [GIT GUI](http://code.google.com/p/msysgit/downloads/list). (Also has the GIT Bash option) Note that when merging different versions, unresolved conflicts will cause extra text to be inserted in the code file, and this breaks the code. Do not leave any conflicts unresolved when committing. 
+
+4. Remember to assign your full name (First Last) and ECE email address correctly in any GIT software you use. When you commit a code to a repository these credentials are used to show who committed the code.
+
+### Installing Git
+
+You have a couple of different choices for GIT software on your computer.
+
+#### Command Line 
+
+More complete and more advanced, but may require GIT proficiency. This option is preferred by some CSL users.
+
+#### GIT GUI  
+The [GIT GUI](http://code.google.com/p/msysgit/downloads/list) also has the GIT Bash option. Note that when merging different versions, unresolved conflicts will cause extra text to be inserted in the code file, and this breaks the code. Do not leave any conflicts unresolved when committing. 
    
-   b. [GIT Extensions](http://code.google.com/p/gitextensions/). This option is preferred by some CSL users.
+#### GIT Extensions[GIT Extensions](http://code.google.com/p/gitextensions/). This option is preferred by some CSL users.
    
-   c. Command line (GIT Bash), more complete and more advanced, but may require GIT proficiency. This option is preferred by some CSL users.
 
-   You can use any GIT software you want as long as you make sure everything is working correctly.
 
-5. Remember to assign your full name (First Last) and ECE email address correctly in any GIT software you use. When you commit a code to a repository these credentials are used to show who committed the code.
+You can use any GIT software you want as long as you make sure everything is working correctly.
+
+### Using Git
 
 ### Making Your Email Public
 
