@@ -3,8 +3,6 @@ Github and Code Repositories
 
 * [Introduction](#introduction)
 * [Opening a GitHub Account & Setting Up Git](#opening-a-github-account-and-setting-up-git)
-  * [Installing Git](#installing-git)
-  * [Using Git](#using-git)
   * [Making Your Email Public](#making-your-email-public)
 * [Repositories](#repositories)
   * [New & Imported Repositories](#new--imported-repositories)
@@ -35,29 +33,10 @@ If another reasonably knowledgeable and capable person cannot (1) use your code 
 
 3. Read the [GitHub documentation](https://guides.github.com/).
 
+4. Install git, and learn how to use it: see our [git guide](git-mini-guide).
 
+5. Remember to assign your full name (First Last) and ECE email address correctly in any GIT software you use. When you commit a code to a repository these credentials are used to show who committed the code.
 
-4. Remember to assign your full name (First Last) and ECE email address correctly in any GIT software you use. When you commit a code to a repository these credentials are used to show who committed the code.
-
-### Installing Git
-
-You have a couple of different choices for GIT software on your computer.Y ou can use any GIT software you want as long as you make sure everything is working correctly.
-
-
-#### Command Line 
-
-More complete and more advanced, but may require GIT proficiency. This option is preferred by some CSL users. Installation instructions for various platforms can be found [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
-
-#### Git GUI  
-The [GIT GUI](https://gitforwindows.org/) also has the GIT Bash option. Note that when merging different versions, unresolved conflicts will cause extra text to be inserted in the code file, and this breaks the code. Do not leave any conflicts unresolved when committing. 
-   
-#### Git Extensions
-
-[Git Extensions](http://gitextensions.github.io/) is preferred by some CSL users.
-   
-#### GitHub Desktop
-
-[Github Desktop](https://desktop.github.com/) is platform-independent and maintained by GitHub.
 
 ### Using Git
 
