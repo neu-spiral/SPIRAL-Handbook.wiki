@@ -1,20 +1,19 @@
-# Git Mini-Guide
+Git Mini-Guide
+==============
 
-* [Introduction](#introduction)
-* [Installing Git](#installing-Git)
- - [Command Line](#command-line)
- - [Git GUI](#git-gui)
- - [Git Extensions](#git-extensions)
- - [GitHub Desktop](#github-desktop)
-* [Using Git]
- - [Cloning A Repository](#cloning-a-repository)
- - [Adding Files](#adding-files)
- - [Commit-Pull-Push](#commit-pull-push)
- - [Resolving Conflicts](#resolving-conflicts)
+* [Installing Git](#installing-git)
+  * [Command Line](#command-line)
+  * [Git GUI](#git-gui)
+  * [Git Extensions](#git-extensions)
+  * [GitHub Desktop](#github-desktop)
+* [Using Git](#using-git)
+  * [Cloning A Repository](#cloning-a-repository)
+  * [Adding Files](#adding-files)
+  * [Commit](#commit)
+  * [Pull](#pull)
+  * [Push](#push)
+  * [Resolving Conflicts](#resolving-conflicts)
 * [Additional Resources](#additional-resources)
-
-## Introduction
-
 
 
 ## Installing Git
@@ -42,6 +41,18 @@ The [GIT GUI](https://gitforwindows.org/) also provides command line functionali
 
 This is a mini-tutorial on how to use git. More detailed instructions can be find in the extended tutorials under the [additional resources](#additional-resources). The description below assumes you are using the command line; the same workflow applies for git GUIs.
 
+Your interaction with git should follow the following workflow:
+
+ 1. You should [add](#adding-files) new files to your local repository
+ 2. You should edit files using your favorite editor.
+ 3. After you add a new file and or edit an existing file, you should  [commit](#commit) your changes locally.  
+ 4. After you have committed one or more changes, you need to [pull](#pull) any changes that have been made in the remote repository (e.g., in GitHub). Git will try to merge your committed changes with the ones on the remote repo. If the merge succeeds, you can proceed to [push](#push) your commits the remote repository; if it fails, you need to [resolve any conflicts](#resolving conflicts), and go back to step 3.
+ 
+Overall, you should always remember to `commit` before you `pull`, and `pull` before you `push`. 
+```
+commit -> pull -> push
+``` 
+
 ### Cloning A Repository
 
 You can clone a repository using `git clone`. For example
@@ -50,19 +61,6 @@ git clone git@github.com:neu-spiral/SPIRAL-Handbook.git
 ```
 clones the repository that contains this wiki. Most repository hosts, like GitHub or Overleaf, provide easy ways for cutting and pasting the text that should appear after `git clone` on a repo.
  
-### Workflow Overview
-
-Your interaction with git should follow the following workflow:
-
- 1. You should [add](#adding-files) new files to your local repository
- 2. You should edit files using your favorite editor.
- 3. After you add a new file and or edit an existing file, you should  [commit](#commiting-changes) your changes locally.  
- 4. After you have committed one or more changes, you need to [pull](#pull) any changes that have been made in the remote repository (e.g., in GitHub). Git will try to merge your committed changes with the ones on the remote repo. If the merge succeeds, you can proceed to [push](#push) your commits the remote repository; if it fails, you need to [resolve any conflicts](#resolving conflicts), and go back to step 3.
- 
-Overall, you should always remember to `commit` before you `pull`, and `pull` before you `push`. 
-```
-commit -> pull -> push
-``` 
 
 ### Adding Files
 
