@@ -59,7 +59,9 @@ You can clone a repository using `git clone`. For example
 ``` bash
 git clone git@github.com:neu-spiral/SPIRAL-Handbook.git
 ```
-clones the repository that contains this wiki. The last argument may seem opaque; however, most repository hosts, like GitHub, GitLab, and Overleaf, provide easy ways for cutting and pasting the text that should appear after `git clone` part of this for a specific repository.
+clones the repository that contains this wiki. Most repository hosts, like GitHub, GitLab, and Overleaf, provide easy ways for cutting and pasting the text that should appear after `git clone` part of this command for a specific repository.
+
+This will create a directory with your `local` copy of the remote repository (in this case, the directory would be `SPIRAL-Handbook`. You can rename the directory if you desire. All commands described below should be executed from within this directory.
  
 
 ### Adding Files
