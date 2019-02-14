@@ -71,10 +71,14 @@ After you have created file `myfile`, you can add it to your local repository by
 ``` bash
 git add myfile
 ```
+Files in the directory holding your local repo that are not "added" thusly are untracked: they are not considered part of the distribution, are not synched with the remote repo, and are not version-controlled (you cannot recover them if you delete them). The rule of thumb is that you should add source files to your repo, but never add binary  files either compiled or derived from your source files. 
+
 You can remove a file via
 ``` bash
 git rm myfile
 ```
+Note that this also deletes the file.
+
 
 ### Commit
 After you have made some changes on a file, or added a new file, or resolved a conflict, you need to commit your changes to your local repository by typing
