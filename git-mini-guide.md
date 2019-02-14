@@ -27,7 +27,7 @@ You have a couple of different choices for Git software on your computer. You ca
 Also known as Git Bash. Installation instructions for various platforms can be found [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
 ### Git GUI  
-The [GIT GUI](https://gitforwindows.org/) also provides command line functionality. Note that when merging different versions, unresolved conflicts will cause extra text to be inserted in the code file, and this breaks the code. Do not leave any conflicts unresolved when committing. 
+The [GIT GUI](https://gitforwindows.org/) also provides command line functionality. Note that when merging different versions, unresolved conflicts will cause [extra text to be inserted in the code file](#resolving-conflicts], and this breaks the code. It is easy to miss these when using a GUI. Do not leave any conflicts unresolved when committing. 
    
 ### Git Extensions
 
