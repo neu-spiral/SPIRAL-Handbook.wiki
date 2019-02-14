@@ -71,7 +71,7 @@ After you have created file `myfile`, you can add it to your local repository by
 ``` bash
 git add myfile
 ```
-Files in the directory holding your local repo that are not "added" thusly are untracked: they are not considered part of the distribution, are not synched with the remote repo, and are not version-controlled (you cannot recover them if you delete them). The rule of thumb is that you should add source files to your repo, but never add binary  files either compiled or derived from your source files. 
+Files in the directory holding your local repo that are not "added" thusly are untracked: they are not considered part of the distribution, are not synched with the remote repo, and are not version-controlled (you cannot recover them if you delete them). The rule of thumb is that you should add source files to your repo, but never add binary  files  compiled or derived from your source files. 
 
 You can remove a file via
 ``` bash
@@ -101,11 +101,11 @@ To push changes made at your local repo to the remote repo, you should first (a)
 ```bash
 git push
 ```
-If the remote repo is out-of-synch, it will ask you to commit your changes and pull; you will not be able to push before you pull.
+If the remote repo is out-of-synch, it will ask you to commit your changes and pull; **you will not be able to push before you pull.**
 
 ### Resolving Conflicts
 
-After a failed merge (that happened during a [pull](#pull)), git will ask you to resolve conflicts. It will identify the files that contain conflicts. To resolve the conflicts, you need to open each one of these files and locate places that contain something like this:
+After a failed merge (that happened during a [pull](#pull)), git will ask you to resolve conflicts. It will tell which files contain conflicts. To resolve the conflicts, you need to open each one of these files and locate places that contain something like this:
 ``` bash
 <<<<<<< HEAD
 This is something that was written in your local repo, that git did not know how to merge with the remote repo.
