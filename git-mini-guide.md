@@ -131,8 +131,8 @@ git log
 ```
 
 ## Additional Resources
-
-* Git Tutorials:[1](https://www.tutorialspoint.com/git/), [2](https://git-scm.com/docs/gittutorial),[3](http://rogerdudler.github.io/git-guide/)
+* [Resources to learn Git](http://try.github.io/)
+* Git Tutorials:[1](https://www.tutorialspoint.com/git/), [2](https://git-scm.com/docs/gittutorial), [3](http://rogerdudler.github.io/git-guide/)
 * [Git CheatSheet](https://help.github.com/articles/git-cheatsheet/)
 * [GitHub Learning Resources](https://help.github.com/articles/git-and-github-learning-resources/)
 * [GitHub Help](https://help.github.com/)
