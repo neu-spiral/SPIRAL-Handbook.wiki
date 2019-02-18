@@ -41,9 +41,13 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 * As noted above, to create your project first sign in with the SPIRAL account and then create the project. Follow SPIRAL naming conventions. Invite co-authors from this account. Then sign in and use your own account to actually edit.
 * You can use the comments features in Overleaf by clicking on the Review tab on the upper right. You can also use "track changes" like features but they are a bit buggy and a bit klugey so use them sparingly,
 * You can also clone your Overleaf project with git. Go to the Menu tab on upper left, pick "git" (not "github"!), copy the clone command, and execute it where you want the repository to be. It will create an unreadable parent directory name but you can change it locally as you desire. Be careful to pull before editing and to follow the "commit-->pull-->push" trajectory as described in the Git portion of this wiki. You will not see change tracking or comments in your git respository so you may need to manage this when editing with others. There are simple LaTeX commands you can use to add markup in your document, for example:
+
 \newcommand{\com}[1]{\textbf{Comment: }\textcolor{green}{[#1]} }
+
 \newcommand{\del}[1]{\textbf{Take this out: }\textcolor{red}{#1} }
+
 \newcommand{\add}[1]{\textbf{Insert this: }\textcolor{blue}{#1} }
+
 * Don't forget to push frequently when co-editing !
 
 
