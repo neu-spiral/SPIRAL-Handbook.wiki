@@ -5,7 +5,7 @@
 
 If something is missing from this wiki, please add it! If something in this wiki is wrong, please fix it!  Remember that this wiki is meant to help people exactly like you, so you are the best judge of what should or should not be here, and on whether it is useful.
 
-Any member of the `neu-spiral` organization can edit this wiki. You can edit everything by clicking on the various `edit` buttons. GitHub will immediately display an editor, including a summary of markdown rules on the very top of the page. This contains most of the markdown syntax you will ever need while editing this wiki.
+Any member of the `neu-spiral` organization can edit this wiki. (Note that if you are not signed in github while reading the wiki you will need to sign in before editing.) You can edit everything by clicking on the various `edit` buttons. (You won't see these buttons unless you are signed in.) GitHub will immediately display an editor, including a summary of markdown rules on the very top of the page. This contains most of the markdown syntax you will ever need while editing this wiki.
 
 
 > **Tip.** To quickly see examples of how to create headers, lists, references, code blocks, block-quotes, etc., just click on `edit` on the top right
