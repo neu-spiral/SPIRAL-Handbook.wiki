@@ -46,8 +46,7 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
   3. execute it where you want the repository to be. 
 
   This will create an unreadable parent directory name but you can change it locally as you desire. 
-  Be careful to pull before editing and to follow the "[commit](git-mini-guide#commit)-->[pull](git-mini- 
-  guide#pull)-->[push](git-mini-guide#push)" trajectory as described in the [Git mini guide](git-mini-guide#using-git). You will not see change tracking or comments in your git respository so you may need to manage this when 
+  Be careful to pull before editing and to follow the "[commit](git-mini-guide#commit)-->[pull](git-mini-guide#pull)-->[push](git-mini-guide#push)" trajectory as described in the [Git mini guide](git-mini-guide#using-git). You will not see change tracking or comments in your git respository so you may need to manage this when 
   editing with others. There are simple LaTeX commands you can use to add markup in your document, for example:
 ```tex
 \newcommand{\com}[1]{\textbf{Comment: }\textcolor{green}{[#1]} }
