@@ -125,3 +125,6 @@ Allowing invitations to alternate email addresses will allow event invitations s
 - SPIRAL always uses the video link in the gCal event entry; do not initiate other/parallel hangouts!
 - Include and maintain further details, such as location, file attachments, and event details as accurately.
 - To reduce email traffic, do not send emails to participants if you make minor modifications to an event entry.
+
+## Sponsored Emails
+- Some activities require an @northeastern.edu email, such as [accessing Asset Disposition forms for recycling university materials](http://www.northeastern.edu/facilities/46-2/operations/facilities-services/landscaping-grounds-maintenance-waste-management/recycling/). Faculty and temporary staff are given this email, but graduate students need to apply for one. You can make this request by following the instructions [here](https://its.northeastern.edu/services/sponsored/).
