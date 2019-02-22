@@ -10,6 +10,7 @@
   * [Spiral Seminar Calendar](#spiral-seminar-calendar)
   * [Automatically Add Invitations & Allow Invitations to Alternate Email Addresses](#automatically-add-invitations--allow-invitations-to-alternate-email-addresses)
   * [Creating New Events in SEC](#creating-new-events-in-sec)
+* [Sponsored Emails](#sponsored-emails)
 
 
 This section is for procedures involving email, email lists, and calendars.
