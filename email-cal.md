@@ -53,6 +53,12 @@ In your request to join a mailing list, please include some information on who y
 |Alumni	| CSLalumni| [https://groups.google.com/forum/#!forum/cslalumni](https://groups.google.com/forum/#!forum/cslalumni)|
 |TF|		TF-R306		|tf@coe.neu.edu	(neu-spiral GoogleGroup is already member of this mail list.)|
 
+There are lists who are not for SPIRAL members but still related to SPIRAL community. They are listed below for completeness: 
+
+|Membership  | Group Name  | Link |
+|--|--|--|
+|Not in SPIRAL but attending to ML reading groups|		ml-readinggroup-neu		|https://groups.google.com/forum/#!forum/ml-readinggroup-neu|
+
 ### Setting Your Display Name
 
 Please make sure to use your display name as your full name for groups. 
