@@ -135,3 +135,18 @@ Allowing invitations to alternate email addresses will allow event invitations s
 
 ## Sponsored Emails
 - Some activities require an @northeastern.edu email, such as [accessing Asset Disposition forms for recycling university materials](http://www.northeastern.edu/facilities/46-2/operations/facilities-services/landscaping-grounds-maintenance-waste-management/recycling/) or reserving classrooms via myneu. Faculty and staff are given this email, but graduate students and temporary employees need to apply for one. You can make this request by following the instructions [here](https://its.northeastern.edu/services/sponsored/).
+
+## Reserving a Meeting Room
+Graduate students and faculty members can reserve classrooms via myneu-registrar's classroom reservation system. Make sure that you use a sponsored email to use this service and follow the instructions at [Sponsored Emails](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/email-cal#sponsored-emails). 
+
+Alternatively, you can use ISEC 550 for small SPIRAL meetings. ISEC-550 is a small experiment room for CSL and it has two doors - from inside 555 and from the corridor across from the freight elevator. The room has a working AV/setup using a desktop. We leave the door to 550 from inside 555 open using a doorstop, so please do not unlock that door if you use the room for a meeting. To reserve this room for your meeting, here is the first attempt at making an easy procedure:
+
+Create your event in SEC or SUC or your personal google calendar (whichever is appropriate). Invite the following CSL lab email as a guest: 'cogsyslab@gmail.com' to your event. This is the calendar ID email and you should be also able to add it to your calendars and view existing reservations.
+
+The rules for using this room for your events/meetings are simple:
+1) CSL experiments always override any other type of event.
+2) Events with reservation on the calendar always override spontaneous gatherings in the room.
+3) You must leave the room in sparkling clean and super neat condition up to my standards (not yours - so imagine the most severe level of OCD and make that person happy before leaving the room).
+4) The computer/AV must be always left in working condition - it is extremely irritating to walk in to a meeting room and struggle with technology for 15 minutes, as you all know. 
+5) Always check the room calendar (cogsyslab@gmail.com) for availability before making your reservation for this room. 
+CSL experiments are usually planned ahead of time, and they usually take entire days/weeks -- so we should be able to let you know in advance if we need to move your reservation elsewhere.
