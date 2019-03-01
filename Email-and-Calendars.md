@@ -1,4 +1,4 @@
-# Email & Slack & Calendars
+# Email, Slack, and Calendars
 
 * [Linking your Google Account to your ECE Email Address](#linking-your-google-account-to-your-ece-email-address)
 * [Email Lists](#email-lists)
@@ -134,4 +134,4 @@ Allowing invitations to alternate email addresses will allow event invitations s
 - To reduce email traffic, do not send emails to participants if you make minor modifications to an event entry.
 
 ## Sponsored Emails
-- Some activities require an @northeastern.edu email, such as [accessing Asset Disposition forms for recycling university materials](http://www.northeastern.edu/facilities/46-2/operations/facilities-services/landscaping-grounds-maintenance-waste-management/recycling/). Faculty and staff are given this email, but graduate students and temporary employees need to apply for one. You can make this request by following the instructions [here](https://its.northeastern.edu/services/sponsored/).
+- Some activities require an @northeastern.edu email, such as [accessing Asset Disposition forms for recycling university materials](http://www.northeastern.edu/facilities/46-2/operations/facilities-services/landscaping-grounds-maintenance-waste-management/recycling/) or reserving classrooms via myneu. Faculty and staff are given this email, but graduate students and temporary employees need to apply for one. You can make this request by following the instructions [here](https://its.northeastern.edu/services/sponsored/).
