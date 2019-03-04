@@ -134,10 +134,12 @@ git log
 When you clone a repository, github creates a 'remote'. A remote describes the github repositories you are working with. To view your setup remotes type 
 ```$ git remote -v
    origin  https://github.com/neu-spiral/RFMLS (fetch)
-   origin  https://github.com/neu-spiral/RFMLS (push)```
+   origin  https://github.com/neu-spiral/RFMLS (push)
+```
 Origin is the label you assign to the given repository. To remove or add a remote:
 ```$ git remote rm origin
-   $ git remote add origin https://github.com/neu-spiral/RFMLS```
+   $ git remote add origin https://github.com/neu-spiral/RFMLS
+```
 If you are interested in using an SSH with github, and not having to enter your username and password for each pull and push, please see the following steps:
 1. Create an ssh-key if you do not have one. To check, see if you have a public rsa key:
 ```
