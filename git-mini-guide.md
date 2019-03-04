@@ -132,21 +132,25 @@ git log
 
 ### Remotes and SSH Keys
 When you clone a repository, github creates a 'remote'. A remote describes the github repositories you are working with. To view your setup remotes type 
-```$ git remote -v
+```
+   $ git remote -v
    origin  https://github.com/neu-spiral/RFMLS (fetch)
    origin  https://github.com/neu-spiral/RFMLS (push)
 ```
 Origin is the label you assign to the given repository. To remove or add a remote:
-```$ git remote rm origin
+```
+   $ git remote rm origin
    $ git remote add origin https://github.com/neu-spiral/RFMLS
 ```
 If you are interested in using an SSH with github, and not having to enter your username and password for each pull and push, please see the following steps:
+
 1. Create an ssh-key if you do not have one. To check, see if you have a public rsa key:
 ```
-    $ $ head ~/.ssh/id_rsa.pub
+    $ head ~/.ssh/id_rsa.pub
     ssh-rsa AAAAB3NzaC1{...}== costarendon.b@discovery4.neu.edu
 ``` 
-You may or may not have an email assigned to the key, it is not important.
+You may or may not have an email assigned to the key, it is okay if you don't have one.
+
 2. If you do not have a public rsa key you may create one with `ssh-keygen`. You will be prompted with the following:
 ```
     $ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
@@ -171,9 +175,12 @@ You may or may not have an email assigned to the key, it is not important.
     +-----------------+
 ```
 Save the key in the default location ~/.ssh/id_rsa. You do not need to create a passphrase.
-3. Go to github.com/settings/keys, or go to github.com and click dropdown menu at the top-right on navigation bar > Settings > SSH and GPG keys. Click on 'New SSH Key'. Copy the whole ssh-rsa key including the header 'ssh-rsa AAA...'. 
+
+3. Go to github.com/settings/keys, or go to github.com and click dropdown menu at the top-right on navigation bar > Settings > SSH and GPG keys. Click on 'New SSH Key'. Copy the whole ssh-rsa key including the header 'ssh-rsa AAA...'.
+ 
 4. Remove your remote and re-add it with the following link:
-``` $ git remote rm origin
+``` 
+    $ git remote rm origin
     $ git remote add origin git@github.com:USER/REPOSITORY
 ```
 In the case of the RFMLS repository, you would add it as:
