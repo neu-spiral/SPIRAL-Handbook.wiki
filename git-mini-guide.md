@@ -92,17 +92,19 @@ Try to provide descriptive messages.
 ### Pull
 
 To synch changes made at the remote repo with your local repo, you need to pull any remote commits by typing
-``` bash
-git pull
 ```
+$ git pull origin master
+```
+Origin stands for the remote label and master the branch name you are working on.
 **You should always commit before you pull.** If there are changes in files in your local repo that have been edited but not committed, git will complain and will not allow you to pull.  If there are remote changes on the same files as the ones you edited, then the repo will try to merge them. A successful merge may prompt you to enter a message (using the [vi](https://vim.rtorr.com/) editor). A failed merge will ask you to [resolve conflicts](#resolving-conflicts). 
 
 ### Push
 
 To push changes made at your local repo to the remote repo, you should first (a) [commit](#commit) them, and then (b) [pull](#pull) any remote commits. Only then, and presuming there are no [conflicts](#resolving-conflicts), you can go ahead and push your changes to the remote repo by typing:
-```bash
-git push
 ```
+$ git push origin master
+```
+Origin stands for the remote label and master the branch name you are working on.
 If the remote repo is out-of-synch, it will ask you to commit your changes and pull; **you will not be able to push before you pull.**
 
 ### Resolving Conflicts
@@ -176,7 +178,7 @@ You may or may not have an email assigned to the key, it is okay if you don't ha
     |                 |
     +-----------------+
 ```
-Save the key in the default location ~/.ssh/id_rsa. You do not need to create a passphrase.
+Save the key in the default location ~/.ssh/id_rsa. You do not need to create a passphrase. If you are using multiple devices, it is recommended to create a separate ssh key for each device (personal laptop, DGX, Discovery Cluster...).
 
 3. Go to github.com/settings/keys, or go to github.com and click dropdown menu at the top-right on navigation bar > Settings > SSH and GPG keys. Click on 'New SSH Key'. Copy the whole ssh-rsa key including the header 'ssh-rsa AAA...'.
  
