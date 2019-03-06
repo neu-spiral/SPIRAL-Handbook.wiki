@@ -13,6 +13,8 @@ Git Mini-Guide
   * [Pull](#pull)
   * [Push](#push)
   * [Resolving Conflicts](#resolving-conflicts)
+  * [Monitoring Status](#monitoring-status)
+  * [Remotes and SSH Keys](#remotes-and-shh-keys)
 * [Additional Resources](#additional-resources)
 
 
