@@ -5,7 +5,7 @@
 * [Using Overleaf and Git to Write in LaTeX](#using-overleaf-and-git-to-write-in-latex)
 * [Submission Procedure](#submission-procedure)
   *  [Double-Blind Submissions](#double-blind-submissions)
-* [After the Submission](#after-submission)
+* [After the Submission](#after-the-submission)
   *  [Rebuttals](#rebuttals)
   *  [Camera-Ready](#camera-ready)
 * [Archiving Your Work](#archiving-your-work)
