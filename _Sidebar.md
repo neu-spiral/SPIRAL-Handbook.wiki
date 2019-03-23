@@ -9,6 +9,7 @@
 * [Computing Resources](computing-resources)
 * [Github and Code Repositories](github)
 * [Git Mini-Guide](git-mini-guide)
+* [Docker](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/Docker)
 * [Writing Papers](writing-papers)
 * [Academic Resources](academic-resources)
 * [Editing this Wiki](editing-wiki)
