@@ -1,7 +1,11 @@
 Docker guide
 ============
 
+![alt text](https://docs.docker.com/get-started/images/laurel-docker-containers.png)
+
+
 * [Installing Docker](#installing-docker)
+* [Cheat Sheet](#cheat-sheet)
 
 
 # Installing Docker
@@ -56,6 +60,44 @@ $ sudo apt-get install docker-ce docker-ce-cli containerd.io
 3. Verify that Docker CE is installed correctly by running the hello-world image.
 ```
 $ sudo docker run hello-world
+```
+### User Permissions 
+1. Create the `docker` group.
+```
+$ sudo groupadd docker
+```
+2. Add your user to the `docker` group.
+```
+$ sudo usermod -aG docker $USER
+```
+3. Log out and log back in so that your group membership is re-evaluated.
+
+### Test Docker Installation
+```
+$ docker run hello-world
+```
+
+# Cheat Sheet
+```
+## List Docker CLI commands
+docker
+docker container --help
+
+## Display Docker version and info
+docker --version
+docker version
+docker info
+
+## Execute Docker image
+docker run hello-world
+
+## List Docker images
+docker image ls
+
+## List Docker containers (running, all, all in quiet mode)
+docker container ls
+docker container ls --all
+docker container ls -aq
 ```
 
 
