@@ -4,11 +4,12 @@ Docker guide
 ![alt text](https://docs.docker.com/get-started/images/laurel-docker-containers.png)
 
 
-* [Installing Docker](#installing-docker)
+* [Part 1: Installing Docker](#installing-docker)
+* [Part 2: Containers](#containers)
 * [Cheat Sheet](#cheat-sheet)
 
 
-# Installing Docker
+# Part1: Installing Docker
 ### Setup the repository
 1. Update the `apt` package index:
 ```
@@ -77,6 +78,8 @@ $ sudo usermod -aG docker $USER
 $ docker run hello-world
 ```
 
+# Part 2: Containers
+
 # Cheat Sheet
 ```
 ## List Docker CLI commands
@@ -98,6 +101,23 @@ docker image ls
 docker container ls
 docker container ls --all
 docker container ls -aq
+
+docker build -t friendlyhello .  # Create image using this directory's Dockerfile
+docker run -p 4000:80 friendlyhello  # Run "friendlyname" mapping port 4000 to 80
+docker run -d -p 4000:80 friendlyhello         # Same thing, but in detached mode
+docker container ls                                # List all running containers
+docker container ls -a             # List all containers, even those not running
+docker container stop <hash>           # Gracefully stop the specified container
+docker container kill <hash>         # Force shutdown of the specified container
+docker container rm <hash>        # Remove specified container from this machine
+docker container rm $(docker container ls -a -q)         # Remove all containers
+docker image ls -a                             # List all images on this machine
+docker image rm <image id>            # Remove specified image from this machine
+docker image rm $(docker image ls -a -q)   # Remove all images from this machine
+docker login             # Log in this CLI session using your Docker credentials
+docker tag <image> username/repository:tag  # Tag <image> for upload to registry
+docker push username/repository:tag            # Upload tagged image to registry
+docker run username/repository:tag                   # Run image from a registry
 ```
 
 
