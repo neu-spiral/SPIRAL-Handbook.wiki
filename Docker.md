@@ -96,11 +96,6 @@ docker run image_name
 docker image ls
 docker container ls
 
-## List Docker containers (running, all, all in quiet mode)
-docker container ls
-docker container ls --all
-docker container ls -aq
-
 ## Delete all images / containers
 docker rmi $(docker images -q)
 docker rm $(docker ps -a -q)
