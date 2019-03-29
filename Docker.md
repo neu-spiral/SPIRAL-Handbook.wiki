@@ -6,6 +6,7 @@ Docker guide
 
 * [Part 1: Installing Docker](#part-1-installing-docker)
 * [Part 2: Images and Containers](#part-2-images-and-containers)
+* [Example](#example)
 * [Cheat Sheet](#cheat-sheet)
 
 
@@ -134,6 +135,50 @@ docker run image_name                # run the image image_name. this also creat
 docker stop $(docker ps -a -q)       # stop all docker containers
 docker rm $(docker ps -a -q)         # remove all docker containers
 docker rmi $(docker images -q)       # remove all docker images
+```
+
+# Example 
+
+Below is an example output and usage from [RMLFS](https://github.com/neu-spiral/RFMLS/tree/master/docker): 
+```
+~/RFMLS/docker$ docker build -t rfmls .
+Sending build context to Docker daemon  20.81MB
+Step 1/5 : FROM python:2.7-slim
+ ---> 8559620b5b0d
+Step 2/5 : WORKDIR /RFMLS
+ ---> Running in 94d9f9cf60dc
+Removing intermediate container 94d9f9cf60dc
+ ---> 5e0870d8fc66
+Step 3/5 : COPY . /RFMLS
+ ---> a8dbd6e163b8
+Step 4/5 : RUN pip install --trusted-host pypi.python.org -r requirements.txt
+ ---> Running in 42b550ae9a38
+...
+Successfully built 03edcd0002ad
+Successfully tagged rfmls:latest
+~/RFMLS/docker$ docker run rfmls -h
+run.sh [-h] [option] -- script to pre-proess data and a wrapper for test_framework.py,
+                                  the main program for training and testing models.
+
+Usage :
+    -h, --help        show this help text
+
+    -t, --task        set the task ID
+                      {1A | 1B | 1C | 2A | 2B | 2C | 3A | 3B |
+                       3C | 3D | 4A | 4B | 4C | 4D | 4E | 5B }.
+                      default: 1A
+
+    -d, --data        set the data type {wifi | adsb}. default: wifi
+
+    -e, --equalize    equalize the data, only for wifi {true | false}
+                      default: false
+
+    -m, --model       set model architecture {baseline | vgg | resnet}
+                      default: baseline
+
+    -g, --gpu         set gpu id number {0 | 1 | 2 | 3}. default: 0
+
+    -i, --input       set data input path. default: ''
 ```
 
 
