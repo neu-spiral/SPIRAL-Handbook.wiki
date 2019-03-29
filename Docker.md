@@ -4,12 +4,12 @@ Docker guide
 ![alt text](https://docs.docker.com/get-started/images/laurel-docker-containers.png)
 
 
-* [Part 1: Installing Docker](#installing-docker)
-* [Part 2: Containers](#containers)
+* [Part 1: Installing Docker](#part-1-installing-docker)
+* [Part 2: Images and Containers](#part-2-images-and-containers)
 * [Cheat Sheet](#cheat-sheet)
 
 
-# Part1: Installing Docker
+# Part 1: Installing Docker
 ### Setup the repository
 1. Update the `apt` package index:
 ```
@@ -78,7 +78,64 @@ $ sudo usermod -aG docker $USER
 $ docker run hello-world
 ```
 
-# Part 2: Containers
+# Part 2: Images and Containers
+
+Docker is a platform for developers and sysadmins to **develop**, **deploy**, and **run** applications with containers.
+A container is launched by running an image. An image is an executable package that includes everything needed to run an application--the code, a runtime, libraries, environment variables, and configuration files.
+
+## Prepare the environment
+1. Create an empty directory on your machine for Docker. All files and data you want to include in your docker image, must be in this directory. 
+```
+mkdir docker
+```
+
+2. Create a file called `Dockerfile` and paste the following:
+
+```
+# Use an official Python runtime as a parent image
+FROM python:2.7-slim
+
+# Copy the current directory contents into the container at /app
+COPY . /app
+
+# Install any needed packages specified in requirements.txt
+RUN pip install --trusted-host pypi.python.org -r requirements.txt
+```
+
+(The `Docker` file can be thought of a `Makefile`)
+
+There are a list of commands for `Dockerfile`:
+* ADD: add files from path, URL or tar file. 
+* COPY: add files from path on host. 
+* ENV: set environment variable.
+* ENTRYPOINT: script to execute on image run. 
+* FROM: import another docker image. all `Dockerfile`s must start with this.
+* VOLUME: specify a volume to use.
+* WORKDIR: specify the home work directory of image.
+
+An example `Dockerfile` that executes the bash script `run.sh` on run:
+```
+FROM python:2.7-slim
+WORKDIR /RFMLS
+COPY . /RFMLS
+RUN pip install --trusted-host pypi.python.org -r requirements.txt
+ENTRYPOINT ["sh", "run.sh"]
+```
+
+### Working with images and containers 
+
+When building the image, the current directory must contain `Dockerfile`.
+```
+docker build -t image_name .         # create an image named image_name from this directory
+docker image ls                      # list all images
+docker image rm image_name           # remove image image_name
+docker run image_name                # run the image image_name. this also creates a container
+
+docker stop $(docker ps -a -q)       # stop all docker containers
+docker rm $(docker ps -a -q)         # remove all docker containers
+docker rmi $(docker images -q)       # remove all docker images
+```
+
 
 # Cheat Sheet
 ```
