@@ -73,6 +73,7 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 > `{username1, username, erdogmus}@ece.neu.edu`
 * Some venues require you to register your abstract in advance of the full submission. In such cases, create your submission and upload the abstract as soon as possible.
 * Submit something (as much as you currently wrote) and familiarize yourself with the system early: you do not want to have to figure out how the submission system works a couple of minutes before the deadline. Sometimes submissions also require information from your coauthors (conflicts, etc.), keywords, that you may need to solicit. So, it is good to get these out of the way. 
+* Learn the list of conflicts of interests of all coauthors as early as possible. 
 * Some conferences require shorter papers. Start by writing comprehensively, save your work when you have a full draft, and then start chopping stuff. At this point, keep in mind that there is always a more concise way to explain when you know what you want to say.
 
 ### Double Blind Submissions
