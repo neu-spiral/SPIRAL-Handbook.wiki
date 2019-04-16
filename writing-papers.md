@@ -154,6 +154,10 @@ Here:
 |**C =** Conference paper  | **J =** Journal paper         | **PT =** PaTent | **W =** Whitepaper |
 |**D =** Ph.D. Dissertation  | **M =** Media files           | **S =** Software | **WS =** WorkShop |
 
+### Nice Tools for Creating Snippets to/from Latex Code
+* From image to latex code: https://mathpix.com/
+* From latex code to image: https://www.chachatelier.fr/latexit/
+
 ### Producing PDF/A Versions
 
 Certain publication repositories, like the [NSF Public Access Repository](https://nsfpar.research.gov/), require submitting [PDF/A](https://en.wikipedia.org/wiki/PDF/A) versions of papers. The default output of `pdflatex` is **not** PDF/A compliant. Instructions on how to produce PDF/A version of your paper with `pdflatex` can be found [here](https://www.mathstat.dal.ca/~selinger/pdfa/). Instructions on how to produce PDF/A versions of Word or Google documents can be found [here](https://rbsc.princeton.edu/sites/default/files/Creating_PDFA.pdf).
