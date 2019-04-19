@@ -14,8 +14,7 @@ Please read the following two books:
 
 Here are a few additional resources on LaTeX:
 * [BibTex Basics](https://www.sharelatex.com/learn/Bibliography_management_with_bibtex)
-* [Sharelatex](https://www.sharelatex.com) is the preferred platform for collaborative latex writing.
-* [Overleaf](https://overleaf.com) is an alternative.
+* [Overleaf](https://overleaf.com) is the preferred platform for collaborative latex writing.
 * [LaTeXiT](http://latexit.com) is a nice program for generating LaTeX equations for PowerPoint presentations or posters.
 * [Mathpix](https://mathpix.com/) converts images to LaTeX code.
 
