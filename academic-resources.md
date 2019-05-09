@@ -1,10 +1,17 @@
 # Academic Resources
 
+* [Poster Printing](#poster-printing)
 * [LaTeX & Writing](#latex--writing)
 * [Advice to Graduate Students](#advice-to-graduate-students)
 * [Northeastern Resources](#northeastern-resources)
 
 This page contains several links to resources that Spiral members may find useful.
+
+## Poster Printing
+1. Email help@coe.neu.edu (Maria suggests emailing them 48 hours in advance.)
+2. help@coe.neu.edu will create a ticket for you. 
+3. Once the poster is ready, you will receive an email and you will be asked to pick it up from 009 Hayden Hall (basement floor)
+
 
 ## LaTeX & Writing
 
