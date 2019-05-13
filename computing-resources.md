@@ -2,6 +2,7 @@
 
 * [Discovery Cluster](#discovery-cluster)
 * [Printers](#printers)
+* [Printing a Poster](#print-poster)
 * [S Drive](#s-drive)
 * [Google Drive](#google-drive)
 * [Swing](#swing)
@@ -22,6 +23,11 @@ Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](h
 | 10.30.3.107 | HP LaserJet 9050dn |TF| Printing room (across Pod 11) |
 | 10.30.3.234 | HP LaserJet Pro MF M521dn|ISEC| On the Fourth Floor 460-472|
 | 10.30.4.0 | HP LaserJet 9040n |ISEC| On the Fifth Floor 560-572|
+
+## Printing a Poster
+1) Email help@coe.neu.edu, if possible, 48 hours in advance. They will create a ticket for you.
+2) Once the poster is ready, you will receive an email and will be asked to pick it up from 009 Hayden Hall (basement floor).
+3) Your poster will be placed outside the door of 009 Hayden Hall.
 
 ## S Drive
 S Drive is a shared storage space for SPIRAL. To get access, send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for access to SPIRAL server.
