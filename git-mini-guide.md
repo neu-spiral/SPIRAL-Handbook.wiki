@@ -180,7 +180,7 @@ You may or may not have an email assigned to the key, it is okay if you don't ha
 ```
 Save the key in the default location ~/.ssh/id_rsa. You do not need to create a passphrase. If you are using multiple devices, it is recommended to create a separate ssh key for each device (personal laptop, DGX, Discovery Cluster...).
 
-3. Go to github.com/settings/keys, or go to github.com and click dropdown menu at the top-right on navigation bar > Settings > SSH and GPG keys. Click on 'New SSH Key'. Copy the whole ssh-rsa key including the header 'ssh-rsa AAA...'.
+3. Go to github.com/settings/keys, or go to github.com and click dropdown menu at the top-right on navigation bar > Settings > SSH and GPG keys. Click on 'New SSH Key'. Copy the whole ssh-rsa key including the header from  ~/.ssh/id_rsa.pub into the text field. It should start with something like: 'ssh-rsa AAA...'.
  
 4. Remove your remote and re-add it with the following link:
 ``` 
