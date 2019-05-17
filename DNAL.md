@@ -15,6 +15,7 @@ Our lab is located on the 4th floor of the [ISEC Building](https://web.northeast
 Beyond the usual SPIRAL [mailing lists](email-cal), DNAL students should also subscribe to:
  * [DNAL-neu](https://groups.google.com/forum/#!forum/dnal-neu)
  * [IoT-Students](https://lists.coe.neu.edu/cgi-bin/mailman/listinfo/iot-students) 
+ * [discovery-ioannidis](https://groups.google.com/forum/#!forum/discovery-ioannidis)
 
 
 ## Discovery Cluster Partitions
