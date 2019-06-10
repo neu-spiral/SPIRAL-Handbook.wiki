@@ -39,7 +39,7 @@ It is also recommended that you set scheduled meetings to be "moderator-less". T
 2. Open your Account Menu in the top, right-hand, corner of the dashboard and choose Settings.
 3. Scroll down to Default Scheduling Options, select the Scheduled Meeting tab (**NOT** the My Meeting tab), and check "Start Meeting Without Moderator", and click on Save Changes. 
 
-It is **NOT** recommended to make your personal meeting moderator free. In general, the rule of thumb is: make meetings you share with people outside Northeastern moderated, and ones that are internal moderator-free.
+It is **NOT** recommended to make your personal meeting moderator-free. In general, the rule of thumb is: make meetings you share with people outside Northeastern moderated, and ones that are internal moderator-free.
 
 ### Scheduling Meetings  
 
