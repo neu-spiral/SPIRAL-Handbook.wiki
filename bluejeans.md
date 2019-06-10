@@ -34,7 +34,7 @@ In addition, install the [Bluejeans Chrome Browser Extension](https://www.blueje
 ### Configuration
 Go to the [Northeastern bluejeans page](https://northeastern.bluejeans.com/) and find out what is your personal meeting. You can do so by clicking "More info" under start my meeting. 
 
-It is also recommended that you set scheduled meetings to be "Moderator-less". This will allow them to happen without your presence. To enable moderator-less meetings:
+It is also recommended that you set scheduled meetings to be "moderator-less". This will allow them to happen without your presence. To enable moderator-less meetings:
 1. Go to the [Northeastern bluejeans page](https://northeastern.bluejeans.com/).
 2. Open your Account Menu in the top, right-hand, corner of the dashboard and choose Settings.
 3. Scroll down to Default Scheduling Options, select the Scheduled Meeting tab (**NOT** the My Meeting tab), and check "Start Meeting Without Moderator", and click on Save Changes. 
