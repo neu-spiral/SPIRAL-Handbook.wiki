@@ -19,6 +19,7 @@ You can use links below or the sidebar on the right to navigate this wiki. You c
 * [Github and Code Repositories](github)
 * [Git Mini-Guide](git-mini-guide)
 * [Writing Papers](writing-papers)
+* [Bluejeans](bluejeans)
 * [Academic Resources](academic-resources)
 * [Editing this Wiki](editing-wiki)
 
