@@ -72,3 +72,9 @@ bjn.vc or 199.48.152.152
 Want to test your video connection?
 https://bluejeans.com/111
 ```
+
+### Joining a Moderated Meeting as a Moderator
+
+To join a moderated meeting as the moderator, you need to enter both the meeting id ***and*** the passcode. If you do not enter the passcode, you will enter as a participant. If the meeting is moderated, it will not start until the moderator (presumably, you) joins.
+
+To start your (moderated) personal meeting, an easier way is to go to the [Northeastern bluejeans page](https://northeastern.bluejeans.com/) and click on Start My Meeting. This is an additional way that your personal meeting differs from other moderated meetings: it is easier to start from both the website and the app (presuming you have logged in).
