@@ -23,13 +23,13 @@ You can join a meeting, e.g., with meeting id `12345678`, by either:
 * Going to the web address
 ```https://bluejeans.com/12345678```
 * Entering the meeting id `12345678` directly to your Bluejeans app, or
-* Dialing `+1.408.740.7256`, and entering the meeting id `12345678` followed by the pound key. If you are dialing outside the US, you can use one of the numbers listed [here](https://www.bluejeans.com/premium-numbers).
+* Dialing `+1.408.740.7256`, and entering the meeting id `12345678` followed by the`#` key. If you are dialing outside the US, you can use one of the numbers listed [here](https://www.bluejeans.com/premium-numbers).
 
 ### Join a Meeting from a Conference Room
 To join a meeting using the room system, go to the console and:
 * Select "VideoConference". Make sure that the bottom button is set also to "VideoConference" by pressing it.
 * Select the dialing field. A full keyboard will appear. Type `bjn.vc`.  Press `Dial`
-* Enter the meeting id when prompted, followed by the pound key. Alternately, pair the conference room with your laptop using [these instructions](https://support.bluejeans.com/s/article/How-to-pair-with-Room-System-using-BlueJeans-App-2-0).
+* Enter the meeting id when prompted, followed by the`#` key. Alternately, pair the conference room with your laptop using [these instructions](https://support.bluejeans.com/s/article/How-to-pair-with-Room-System-using-BlueJeans-App-2-0).
 
 
 ## For Faculty
