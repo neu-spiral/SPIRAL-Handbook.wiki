@@ -81,7 +81,7 @@ Want to test your video connection?
 https://bluejeans.com/111
 ```
 
-If the meeting is moderated, do not share the passcode with participants. You might as well create an moderator-free meeting instead.
+If the meeting is moderated, do not share the passcode with participants. You might as well create a moderator-free meeting instead.
 
 ### Joining as a Moderator
 
