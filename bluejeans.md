@@ -1,7 +1,15 @@
 # BlueJeans
 
 * [For Students](#for-students)
+  *  [Installation](#installation)
+  *  [Join a Meeting](#join-a-meeting)
+  *  [Join a Meeting from a Conference Room](#join-a-meeting-from-a-conference-room)
 * [For Faculty](#for-faculty)
+  *  [Installation for Faculty](#installation-for-faculty)
+  *  [Configuration](#configuration)
+  *  [Scheduling Meetings](#scheduling-meetings)
+  *  [Email Template](#email-template)
+  *  [Joining as a Moderator](#joining-as-a-moderator) 
 
 ## For Students
 
@@ -9,7 +17,7 @@
 * Download the [Bluejeans desktop app](https://www.bluejeans.com/downloads#desktop)
 * Optionally, install the [Bluejeans mobile/tablet app](https://www.bluejeans.com/downloads#mobile-tablet) on your favorite handheld device.
 
-### Join a Meeting from Your Laptop or Your Phone
+### Join a Meeting 
 
 You can join a meeting, e.g., with meeting id `12345678`, by either:
 * Going to the web address
@@ -17,7 +25,7 @@ You can join a meeting, e.g., with meeting id `12345678`, by either:
 * Entering the meeting id `12345678` directly to your Bluejeans app, or
 * Dialing `+1.408.740.7256`, and entering the meeting id `12345678` followed by the pound key. If you are dialing outside the US, you can use one of the numbers listed [here](https://www.bluejeans.com/premium-numbers).
 
-### Join a Meeting from a Conference room
+### Join a Meeting from a Conference Room
 To join a meeting using the room system, go to the console and:
 * Select "VideoConference". Make sure that the bottom button is set also to "VideoConference" by pressing it.
 * Select the dialing field. A full keyboard will appear. Type `bjn.vc`.  Press `Dial`
@@ -53,7 +61,7 @@ Using the app has the additional advantage that instructions are immediately add
 
 Alternatively, you can schedule a meeting by cutting and pasting the instructions of your personal meeting to a calendar event, or creating a scheduled meeting on [Northeastern bluejeans page](https://northeastern.bluejeans.com/) (moderated or not, up to you) and sharing the instructions of the meeting with participants.
 
-### Template to Share
+### Email Template
 
 Here is a template to share with meeting participants for meeting with id 12345678. This is automatically generated if you use the Chrome extension.
 
@@ -73,7 +81,7 @@ Want to test your video connection?
 https://bluejeans.com/111
 ```
 
-### Joining a Moderated Meeting as a Moderator
+### Joining as a Moderator
 
 To join a moderated meeting as the moderator, you need to enter both the meeting id ***and*** the passcode. If you do not enter the passcode, you will enter as a participant. If the meeting is moderated, it will not start until the moderator (presumably, you) joins.
 
