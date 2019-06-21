@@ -167,7 +167,7 @@ Certain publication repositories, like the [NSF Public Access Repository](https:
 Please use the following generic acknowledgement sentences as appropriate for your particular product. Most of the time, these should be sufficient, but just to make sure, the first author should confirm with all coauthors. Others may want to acknowledge additional grants.
 
 * **ASSIST/iROP**
-> Our work is supported by NIH (R01EY019474, P30EY10572), NSF (SCH-1622542 at MGH; SCH-1622536 at Northeastern; 
+> Our work is supported by NIH (R01EY019474), NSF (SCH-1622542 at MGH; SCH-1622536 at Northeastern; 
 > SCH-1622679 at OHSU), and by unrestricted departmental funding from Research to Prevent Blindness (OHSU).
 
 * **Brain-interfaces** (possibly including some SHARP papers)
