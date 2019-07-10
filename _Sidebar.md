@@ -5,7 +5,7 @@
 ### Main Topics
 
 * [Getting Started](getting-started)
-* [Emails & Calendars](email-cal)
+* [Emails, Slack, and Calendars](email-cal)
 * [Computing Resources](computing-resources)
 * [Github and Code Repositories](github)
 * [Git Mini-Guide](git-mini-guide)
