@@ -160,7 +160,7 @@ Here:
 
 ### Producing PDF/A Versions
 
-Certain publication repositories, like the [NSF Public Access Repository](https://nsfpar.research.gov/), require submitting [PDF/A](https://en.wikipedia.org/wiki/PDF/A) versions of papers. The default output of `pdflatex` is **not** PDF/A compliant. Instructions on how to produce PDF/A version of your paper with `pdflatex` can be found [here](https://www.mathstat.dal.ca/~selinger/pdfa/). Instructions on how to produce PDF/A versions of Word or Google documents can be found [here](https://rbsc.princeton.edu/sites/default/files/Creating_PDFA.pdf).
+Certain publication repositories, like the [NSF Public Access Repository](https://nsfpar.research.gov/), require submitting [PDF/A](https://en.wikipedia.org/wiki/PDF/A) versions of papers. The default output of `pdflatex` is **not** PDF/A compliant. Instructions on how to produce PDF/A version of your paper with `pdflatex` can be found [here](https://www.mathstat.dal.ca/~selinger/pdfa/). Instructions on how to produce PDF/A versions of Word or Google documents can be found [here](https://rbsc.princeton.edu/sites/default/files/Creating_PDFA.pdf). Finally, instructions on how to do so using Adobe Acrobat are [here](https://www.research.gov/common/attachment/Desktop/How_do_I_create_a_PDF-A_file.pdf).
  
 ## Acknowledgment Text 
 
