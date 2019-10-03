@@ -23,6 +23,7 @@ Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](h
 | 10.30.3.107 | HP LaserJet 9050dn |TF| Printing room (across Pod 11) |
 | 10.30.3.234 | HP LaserJet Pro MF M521dn|ISEC| On the Fourth Floor 460-472|
 | 10.30.4.0 | HP LaserJet 9040n |ISEC| On the Fifth Floor 560-572|
+| 10.30.7.68 (new) | HP Color LaserJet Pro M453-4 |ISEC| 555|
 
 ## Printing a Poster
 1) Email help@coe.neu.edu, if possible, 48 hours in advance. They will create a ticket for you.
