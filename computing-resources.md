@@ -39,6 +39,22 @@ If you are connecting from outside the campus, use the [NEU-VPN](#virtual-privat
 ### Windows:
 My Computer > Tools > Map Network Drive. Server: \\\\129.10.32.90\spiral. Authenticate with your COE/ECE username and password. {Strongly Suggested: Map as S drive.} In the login credential entry window, for username use WINCOE\your_coe_username so that the domain is set properly for your remote connection attempt. For CLI gurus:  ```net use s: \\129.10.32.90\spiral /u:WINCOE\user pass```
 ### Linux:
+#### installation: sudo apt install cifs-utils
+#### connection:
+1) Create the mounting point: mkdir -p ~/spiral
+2) Mount:: sudo mount -t cifs -o user=<your COE username>,uid=$(id -u),gid=$(id -g) //129.10.32.90/spiral <created  mounting point in step 1>
+3) Use: ls <mounting point address>
+4) Unmount: sudo umount /home/behnaz/spiral
+#### Resolving a possible issue: if you could not mount try following
+$ sudo vim /etc/samba/smb.conf
+and then it should look like this:
+*****
+[global]
+client min protocol = SMB2
+client max protocol = SMB2
+*****
+if one of them is not smb2 (i.e. smb3) change it to smb2. This should resolve the issue!
+
 Remote login to bspiral.coe.neu.edu with your COE/ECE credentials. The disk space is mounted on /bspiral.  You can log in to spiral via SSH on port 27, and use SFTP to transfer files (sftp -oPort=27 user@spiral.coe.neu.edu).
 If you are root on your own Linux desktop, you can use "smbmount" to mount the bspiral share via Samba.  Support for smbfs must be compiled into your kernel for smbmount to work.
 ### Mac: 
