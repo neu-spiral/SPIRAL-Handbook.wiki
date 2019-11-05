@@ -39,13 +39,11 @@ If you are connecting from outside the campus, use the [NEU-VPN](#virtual-privat
 ### Windows:
 My Computer > Tools > Map Network Drive. Server: \\\\129.10.32.90\spiral. Authenticate with your COE/ECE username and password. {Strongly Suggested: Map as S drive.} In the login credential entry window, for username use WINCOE\your_coe_username so that the domain is set properly for your remote connection attempt. For CLI gurus:  ```net use s: \\129.10.32.90\spiral /u:WINCOE\user pass```
 ### Linux:
-**Install:**
-```bash
-sudo apt install cifs-utils
-```
 
-**
 ```bash
+# Install the prerequisite
+sudo apt install cifs-utils
+
 # Create the mounting point
 mkdir -p <your_mounting_point>
 
