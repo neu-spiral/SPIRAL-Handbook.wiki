@@ -37,7 +37,7 @@ S Drive is a shared storage space for SPIRAL. To get access, send email to Fred 
 
 If you are connecting from outside the campus, use the [NEU-VPN](#virtual-private-network) service. Then use your COE credentials and one of the following cases:
 ### Windows:
-My Computer > Tools > Map Network Drive. Server: \\\\129.10.32.90\spiral. Authenticate with your COE/ECE username and password. {Strongly Suggested: Map as S drive.} In the login credential entry window, for username use WINCOE\your_coe_username so that the domain is set properly for your remote connection attempt. For CLI gurus:  ```net use s: \\129.10.32.90\spiral /u:WINCOE\user pass```
+My Computer > Tools > Map Network Drive. Server: ```\\shares.coe.neu.edu\spiral``` . Authenticate with your COE/ECE username and password. {Strongly Suggested: Map as S drive.} In the login credential entry window, for username use ```WINCOE\your_coe_username``` so that the domain is set properly for your remote connection attempt. For CLI gurus:  ```net use s: \\shares.coe.neu.edu\\spiral /u:WINCOE\user pass```
 ### Linux:
 
 ```bash
@@ -48,13 +48,13 @@ sudo apt install cifs-utils
 mkdir -p <your_mounting_point>
 
 # Mount
-sudo mount -t cifs -o user=<user>,uid=$(id -u),gid=$(id -g) //129.10.32.90/spiral <your_mounting_point>
+sudo mount -t cifs -o user=<user>,uid=$(id -u),gid=$(id -g) //shares.coe.neu.edu/spiral <your_mounting_point>
 
 # List
 ls <your_mounting_point>
 
 # Unmount
-sudo umount ~/spiral
+sudo umount <your_mounting_point>
 ```
 
 #### Troubleshoot:
