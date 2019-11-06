@@ -33,7 +33,7 @@ Information on the Discovery Cluster is maintained in a separate SPIRAL [wiki](h
 3) Your poster will be placed outside the door of 009 Hayden Hall.
 
 ## S Drive
-S Drive is a shared storage space for SPIRAL. To get access, send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for access to SPIRAL server.
+S Drive is a shared storage space for SPIRAL. To get access, send email to help@coe.neu.edu (cc your advisor), and ask for access to SPIRAL server.
 
 If you are connecting from outside the campus, use the [NEU-VPN](#virtual-private-network) service. Then use your COE credentials and one of the following cases:
 ### Windows:
