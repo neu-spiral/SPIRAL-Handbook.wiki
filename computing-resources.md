@@ -77,7 +77,7 @@ If one of them is not smb2 (i.e. smb3) change it to smb2. This should resolve th
 If you are root on your own Linux desktop, you can use "smbmount" to mount the bspiral share via Samba.  Support for smbfs must be compiled into your kernel for smbmount to work.
 
 ### Mac: 
-Go to Finder>Go>”Connect to Server” and enter Server Address “smb://129.10.32.90/spiral” and click “+”. Click on Connect and make sure to set credentials to Connect As “your_coe_username” with your_coe_password.
+Go to Finder>Go>”Connect to Server” and enter Server Address “smb://shares.coe.neu.edu/spiral” and click “+”. Click on Connect and make sure to set credentials to Connect As “your_coe_username” with your_coe_password.
 
 Creating a private folder in the B drive: You need an SSH client to do this.
 0) Install the SSH client using ssh3.exe found in B:\CSL\_Resources\Software\WinApps
