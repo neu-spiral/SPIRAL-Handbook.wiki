@@ -47,13 +47,13 @@ My Computer > Tools > Map Network Drive. Server: ```\\shares.coe.neu.edu\spiral`
 
 ```bash
 # Install the prerequisite
-sudo apt install cifs-utils
+sudo apt install cifs-utils keyutils
 
 # Create the mounting point
 mkdir -p <your_mounting_point>
 
 # Mount
-sudo mount -t cifs -o user=<user>,uid=$(id -u),gid=$(id -g),nodfs //shares.coe.neu.edu/spiral <your_mounting_point>
+sudo mount -t cifs -o user=<user>,uid=$(id -u),gid=$(id -g) //shares.coe.neu.edu/spiral <your_mounting_point>
 
 # List
 ls <your_mounting_point>
@@ -63,7 +63,7 @@ sudo umount <your_mounting_point>
 ```
 
 #### Troubleshoot:
-* `mount error(2): No such file or directory`: Use option `nodfs`.
+* `mount error(2): No such file or directory`: Use option `nodfs`. Installing package `keyutils` may alo help resolve it.
 
 * If you could not mount try following
 ```bash
