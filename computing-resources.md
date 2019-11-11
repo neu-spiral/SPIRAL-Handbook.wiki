@@ -63,7 +63,7 @@ sudo umount <your_mounting_point>
 ```
 
 #### Troubleshoot:
-* `mount error(2): No such file or directory`: Use option `nodfs`. Installing package `keyutils` may alo help resolve it.
+* `mount error(2): No such file or directory`: Use option `nodfs`. Installing package `keyutils` may also help resolving the issue.
 
 * If you could not mount try following
 ```bash
