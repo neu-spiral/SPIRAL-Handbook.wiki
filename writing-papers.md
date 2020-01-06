@@ -119,7 +119,7 @@ Data acquired for projects (from experiments we conduct or from collaborators) m
 
 ### Product Package
 
-All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `S:\LAB\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
+All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `S:\LAB\WorkingOn` create a directory that includes these subfolders (follow the template in the same directory):
 
 * `\code` contains all software (with `\documentation`).
 * `\data` contains all data (with descriptive text and nicely organized for ease of use).*
