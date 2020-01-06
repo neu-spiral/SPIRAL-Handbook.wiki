@@ -121,7 +121,6 @@ Data acquired for projects (from experiments we conduct or from collaborators) m
 
 All code and data will be made available on the internet. Our goal is reproducible research. *Start preparing the package during the coding/writing process!* In `S:\LAB\WorkingOn` create a directory that includes these subfolders (see naming convention below for package/project names):
 
-
 * `\code` contains all software (with `\documentation`).
 * `\data` contains all data (with descriptive text and nicely organized for ease of use).*
 * `\figsource` contains sources of figures/images in a quality/editable format (e.g. `*.fig`, `*.png`, `*eps`).
@@ -129,6 +128,34 @@ All code and data will be made available on the internet. Our goal is reproducib
 * `\paper` contains Latex/Word sources. ZIP containing the Sharelatex project is acceptable.
 * `\presentation` contains all presentation/poster materials.
 * **PDF** file of the latest version of the paper.
+
+Please do NOT make up additional folders. Try to organize materials into this subfolder structure.
+
+Here is what goes in each subfolder. If the paper undergoes multiple rounds of revisions, then please create subfolders for each subfolder as follows: /r0, /r1, /r2, /accepted to indicate the revision index for intermediate versions and to clearly indicate which version corresponds to the accepted paper.
+
+#### `\code`
+All code versions associated with revised versions of the paper.
+You may include a link to a GIT repo online however this is NOT sufficient. I want a snapshot of the code repo associated with each paper version in here (e.g. ZIP files or subfolders). We cannot guarantee that the GIT repo will survive the test of time.
+
+#### `\data`
+All data, raw and processed (worth keeping to not recompute) associated with all versions of the associated revisions of the paper.
+
+#### `\figsource`
+All data and scripts used to create plots, charts tables, in the paper. This is not a place where you put the PNG file that went into the TEX source. That is already in the paper source. This is a place where I want the data which got used in the preparation of plots/figures, so that we can recreate those plots and perhaps modify as needed for future papers, proposals, presentations. These should be easily editable scripts that load the data and create the figure/chart/plotwhatever. In the case of drawings, you can include the editable source of the image so we can make edits if needed. This is why the subfolder is not called /figures but instead it is called \figsource.
+
+#### `\misc`
+Everything that does not logically fall into one of the other subfolders can be dumped in here.
+
+#### `\paper`
+TEX/DOCX sources of all versions of the paper as it gets reviewed and revised. Please make sure to create a new subfolder for each revision following the /r0 /r1 /r2 /accepted format, and also include reviewer comments and our responses in the appropriate submitted revision subfolder - e.g. first round of reviews and our responses will go into /r1 along with the resubmitted once-revised version of the paper. The /accepted folder will be the final accepted version. Along with source files in tex/docx format, please also put in a PDF version so that we do not need to recompile the TEX sources or to reconvert DOCX to PDF later. Do NOT name these source DOCX and PDF files in weird nonstandard ways. Follow the naming convention for these. There should not be multiple versions in here - those are in Overleaf history), we just want the submitted version source and PDF.
+
+#### `\presentation`
+Editable PPTX or TEX source for slides as well as a PDF version of these
+
+#### `\poster`
+Editable PPTX or TEX source for the poster as well as a PDF version of this
+
+For the slides and poster, make sure to follow the template in S/CSL (prepared by Stratis and conforms to Northeastern visual identity requirements). Do NOT make up arbitrary styles for presentations and posters. Maintaining a standard visual identity is important to get recognition as a group over time. 
 
 > **Tip.** If code/data for package are identical to existing package coded with S or DT, may put a `readme.txt` pointing to source.
 
