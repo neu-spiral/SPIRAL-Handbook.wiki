@@ -101,7 +101,14 @@ The rebuttal period is usually short, so these need to happen rather quickly.
 
 ### Camera-Ready
 
-Congratulations, your paper got accepted! More details will be provided later.
+Congratulations, your paper got accepted! 
+1. Share the reviews with your coauthors immediately. 
+2. Include acknowledgments to specific grants (check [acknowledgment text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
+3. Please ask coauthors how they like their name spelled. For example, Deniz prefers:
+> Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
+4. Please use the following affiliation and emails with appropriate usernames for CSL coauthors:	
+> Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
+> `{username1, username, erdogmus}@ece.neu.edu`
 
 ## Archiving Your Work
  
