@@ -127,7 +127,7 @@ Swing access is not restrained to fixed execution scheduling. This gives users f
 
 ## Virtual Private Network
 
-A Virtual Private Network (VPN) provides Northeastern students, faculty, staff with end-to-end secure remote access between a computer or device in a remote location and certain on-campus resources. This includes, e.g., accessing the [S Drive](#s-drive), accessing GUIs on compute nodes on the [Discovery cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki), or sshing to COE servers from overseas. Instructions on how to set up a VPN connection can be found [here](https://its.northeastern.edu/services/vpn/).
+A Virtual Private Network (VPN) provides Northeastern students, faculty, staff with end-to-end secure remote access between a computer or device in a remote location and certain on-campus resources. This includes, e.g., accessing the [S Drive](#s-drive), accessing GUIs on compute nodes on the [Discovery cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki), or sshing to COE servers from overseas. Instructions on how to set up a VPN connection can be found [here](https://northeastern.service-now.com/sp?id=kb_article&sys_id=8ec7ca8bdb50ccd4bb9fdbf0ce961945).
   
 All users of the VPN are required to authenticate their accounts with Multi-Factor Authentication (MFA). Here are the instructions on how to enable Multi-Factor Authentication (see [here](https://its.northeastern.edu/services/vpn/) for more details):   
 1. Click [here](https://neuidmsso.neu.edu/duo/devsvc)
