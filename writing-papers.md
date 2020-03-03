@@ -106,8 +106,8 @@ Congratulations, your paper got accepted!
 2. Follow a process similar to the one for [rebuttals](#rebuttals) to prepare the camera-ready manuscript: 
    1. Create a Q+A Google document with reviewer feedback and your responses, indicating how reviewer comments will be addressed. 
    2. Share that with co-authors, and solicit their feedback.
-   3. Edit the paper to reflect these changes. Color your edits in, e.g., blue, and share the document with your co-authors, asking again for feedback.
-   4. Remove coloring after all edits conclude.
+   3. Edit the paper to reflect these changes. Color your edits in, e.g., blue, and share the document with your co-authors, asking again for feedback. Using a macro for coloring is recommended, as it will make the next step easier.
+   4. Remove coloring after all edits conclude (e.g., by redefining the macro). 
 3. Include acknowledgments to specific grants (check [acknowledgment text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
 4. Please ask coauthors how they like their name spelled. For example, Deniz prefers:
 > Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
