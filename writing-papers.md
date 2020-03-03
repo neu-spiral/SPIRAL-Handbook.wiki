@@ -103,10 +103,14 @@ The rebuttal period is usually short, so these need to happen rather quickly.
 
 Congratulations, your paper got accepted! 
 1. Share the reviews with your coauthors immediately. 
-2. Include acknowledgments to specific grants (check [acknowledgment text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
-3. Please ask coauthors how they like their name spelled. For example, Deniz prefers:
+2. Follow a process similar to the one for [rebuttals](#rebuttals) to prepare the camera-ready paper: 
+  a. Create a Q+A Google document with reviewer feedback and your responses, indicating how reviewer comments will be addressed. 
+  b. Share that with co-authors, and solicit their feedback.
+  c. Edit the paper to reflect these changes. Color your edits in, e.g., blue, and share the document with your co-authors, asking again for feedback.
+3. Include acknowledgments to specific grants (check [acknowledgment text](#acknowledgment-text)). Confirm with your advisor and other coauthors.
+4. Please ask coauthors how they like their name spelled. For example, Deniz prefers:
 > Deniz Erdoğmuş -- in Latex, `Deniz Erdo\u{g}mu\c{s}` 
-4. Please use the following affiliation and emails with appropriate usernames for CSL coauthors:	
+5. Please use the following affiliation and emails with appropriate usernames for CSL coauthors:	
 > Cognitive Systems Laboratory, ECE Department, Northeastern University, Boston, MA, USA
 > `{username1, username, erdogmus}@ece.neu.edu`
 
