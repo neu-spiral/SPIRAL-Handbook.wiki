@@ -13,9 +13,10 @@
 
 ## For Students
 
-### Installation
-* Download the [Bluejeans desktop app](https://www.bluejeans.com/downloads#desktop)
-* Optionally, install the [Bluejeans mobile/tablet app](https://www.bluejeans.com/downloads#mobile-tablet) on your favorite handheld device.
+### Setting Up
+* Download and Install the [Zoom desktop app](https://zoom.us/download)
+* Install this [G-Cal Add On](https://support.zoom.us/hc/en-us/articles/360020187492-Google-Calendar-add-on).
+
 
 ### Join a Meeting 
 
