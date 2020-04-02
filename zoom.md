@@ -1,8 +1,9 @@
 # BlueJeans
 
 * [For Students](#for-students)
-  *  [Installation](#installation)
-  *  [Join a Meeting](#join-a-meeting)
+  *  [Setting Up](#setting-up)
+  *  [Connect your Northeastern account](#connect-your-northeastern-account)
+  *  [Join a Meeting from Google Calendar](#join-a-meeting-from-google-calendar)
   *  [Join a Meeting from a Conference Room](#join-a-meeting-from-a-conference-room)
 * [For Faculty](#for-faculty)
   *  [Installation for Faculty](#installation-for-faculty)
@@ -17,38 +18,19 @@
 * Download and Install the [Zoom desktop app](https://zoom.us/download)
 * Install this [G-Cal Add On](https://support.zoom.us/hc/en-us/articles/360020187492-Google-Calendar-add-on). (For Windows you can directly go [here](https://gsuite.google.com/marketplace/app/zoom_for_gsuite/364750910244))
 
+### Connect your Northeastern account
+* Sign in to your [Northeastern Zoom profile](https://northeastern.zoom.us/profile) using your Northeastern credentials. Hint: These are the credentials you use to access your Husky/Northeastern email accounts.
+* Connect your work gmail account (the one you use for all SPIRAL related activities) to this profile by scrolling down and clicking "Calendar and Contact Integration", you will then be given an option to connect your gmail account and allow Zoom to access your calendar and contacts. (Example: if the gmail account you use for SPIRAL is deeplearningistheanswertoeverything@gmail.com, please use that, NOT your husky email)
+* Go to your [google calendar](calendar.google.com), make a test event, click add conferencing you should see the option to add zoom. When you click that it'll say log-in required, click that button and make sure on the top right that this is the northeastern profile and not your gmail.
+* Launch zoom app on your PC. If you are already signed in with some other account, please sign out. Sign in using SSO
+it will ask your company domain, please write in northeastern (the zoom.us part is pre-filled).
+* This will take you to the northeastern login page for your northeastern credentials if you are not logged in.
+if you are, it'll launch zoom with your pro account. You are now all set to use Zoom like a Pro!
 
-### Join a Meeting 
-
-You can join a meeting, e.g., with meeting id `12345678`, by either:
-* Going to the web address
-```https://bluejeans.com/12345678```
-* Entering the meeting id `12345678` directly to your Bluejeans app, or
-* Dialing `+1.408.740.7256`, and entering the meeting id `12345678` followed by the`#` key. If you are dialing outside the US, you can use one of the numbers listed [here](https://www.bluejeans.com/premium-numbers).
-
-### Join a Meeting from a Conference Room
-To join a meeting using the room system, go to the console and:
-* Select "VideoConference". Make sure that the bottom button is set also to "VideoConference" by pressing it.
-* Select the dialing field. A full keyboard will appear. Type `bjn.vc`.  Press `Dial`
-* Enter the meeting id when prompted, followed by the`#` key. Alternately, pair the conference room with your laptop using [these instructions](https://support.bluejeans.com/s/article/How-to-pair-with-Room-System-using-BlueJeans-App-2-0).
-
+### Join a Meeting from Google Calendar 
+* You can join an existing meeting from your google calendar by clicking on the event and clicking "Join Zoom meeting" if the meeting is zoom enabled. 
 
 ## For Faculty
-
-### Installation for Faculty
-Follow all the [installation instructions](#installation) listed in the [For Students](#for-students) section.
-
-In addition, install the [Bluejeans Chrome Browser Extension](https://www.bluejeans.com/downloads#calendar). This will make it easy to add Bluejeans meetings to Google Calendar events you create.
-
-### Configuration
-Go to the [Northeastern bluejeans page](https://northeastern.bluejeans.com/) and find out what is your personal meeting. You can do so by clicking "More info" under start my meeting. 
-
-It is also recommended that you set scheduled meetings to be "moderator-less". This will allow them to happen without your presence. To enable moderator-less meetings:
-1. Go to the [Northeastern bluejeans page](https://northeastern.bluejeans.com/).
-2. Open your Account Menu in the top, right-hand, corner of the dashboard and choose Settings.
-3. Scroll down to Default Scheduling Options, select the Scheduled Meeting tab (**NOT** the My Meeting tab), and check "Start Meeting Without Moderator", and click on Save Changes. 
-
-It is **NOT** recommended to make your personal meeting moderator-free. In general, the rule of thumb is: make meetings you share with people outside Northeastern moderated, and ones that are internal moderator-free.
 
 ### Scheduling Meetings  
 
