@@ -20,6 +20,7 @@ You can use links below or the sidebar on the right to navigate this wiki. You c
 * [Git Mini-Guide](git-mini-guide)
 * [Writing Papers](writing-papers)
 * [Bluejeans](bluejeans)
+* [Zoom](zoom)
 * [Academic Resources](academic-resources)
 * [Editing this Wiki](editing-wiki)
 
