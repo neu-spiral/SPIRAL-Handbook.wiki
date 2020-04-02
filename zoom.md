@@ -15,7 +15,7 @@
 
 ### Setting Up
 * Download and Install the [Zoom desktop app](https://zoom.us/download)
-* Install this [G-Cal Add On](https://support.zoom.us/hc/en-us/articles/360020187492-Google-Calendar-add-on).
+* Install this [G-Cal Add On](https://support.zoom.us/hc/en-us/articles/360020187492-Google-Calendar-add-on). (For Windows you can directly go [here](https://gsuite.google.com/marketplace/app/zoom_for_gsuite/364750910244))
 
 
 ### Join a Meeting 
