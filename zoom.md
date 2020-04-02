@@ -1,4 +1,4 @@
-# BlueJeans
+# Zoom
 
 * [For Students](#for-students)
   *  [Setting Up](#setting-up)
