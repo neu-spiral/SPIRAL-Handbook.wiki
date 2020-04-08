@@ -18,6 +18,7 @@
 it will ask your company domain, please write in northeastern (the zoom.us part is pre-filled).
 * This will take you to the northeastern login page for your northeastern credentials if you are not logged in.
 if you are, it'll launch zoom with your pro account. You are now all set to use Zoom like a Pro!
+* After creating your profile, you can change some of the default Zoom settings for additional security precautions. On the Zoom app, you can find the Settings tab by clicking to your profile picture or initials on the top right corner of the app. Under the Profile tab, clicking on View Advanced Features will take you to the https://northeastern.zoom.us/profile/setting page. From there, under Meeting --> Schedule Meeting, you can enable "Only authenticated users can join meetings" and "Only authenticated users can join meetings from Web client" options.    
 
 ### Join a Meeting from Google Calendar 
 * You can join an existing meeting from your google calendar by clicking on the event and clicking "Join Zoom meeting" if the meeting is zoom enabled. 
