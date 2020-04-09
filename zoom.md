@@ -1,12 +1,12 @@
 # Zoom
 * [Setting Up](#setting-up)
 * [Connect Your Gmail Account](#connect-your-gmail-account)
-* [Join a Meeting from Google Calendar](#join-a-meeting-from-google-calendar)
+* [Managing Zoom Meetings from Google Calendar](#managing-zoom-meetings-from-google-calendar)
 
 ## Setting Up
 * Sign in to your [Northeastern Zoom profile](https://northeastern.zoom.us/profile) using your Northeastern credentials. Hint: These are the credentials you use to access your Husky/Northeastern email accounts.
 * Download and Install the [Zoom desktop app](https://zoom.us/download)
-* Launch zoom app on your PC. If you are already signed in with some other account, please sign out. Sign in using SSO
+* Launch the zoom app on your PC. If you are already signed in with some other account, please sign out. Sign in using SSO
 it will ask your company domain, please write in northeastern (the zoom.us part is pre-filled).
 * This will take you to the northeastern login page for your northeastern credentials if you are not logged in.
 if you are, it'll launch zoom with your pro account. You are now all set to use Zoom like a Pro!
