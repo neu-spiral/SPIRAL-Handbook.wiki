@@ -1,6 +1,6 @@
 # Zoom
 * [Setting Up](#setting-up)
-* [Connect Your Gortheastern Account](#connect-your-gmail-account)
+* [Connect Your Gmail Account](#connect-your-gmail-account)
 * [Join a Meeting from Google Calendar](#join-a-meeting-from-google-calendar)
 
 ## Setting Up
