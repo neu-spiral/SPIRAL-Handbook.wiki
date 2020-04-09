@@ -11,6 +11,7 @@
 * [Git Mini-Guide](git-mini-guide)
 * [Writing Papers](writing-papers)
 * [Bluejeans](bluejeans)
+* [Zoom](zoom)
 * [Academic Resources](academic-resources)
 * [Editing this Wiki](editing-wiki)
 
