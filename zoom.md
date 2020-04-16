@@ -25,6 +25,6 @@ if you are, it'll launch zoom with your pro account. You are now all set to use 
 
 ## Joining by Phone
 * If you have a poor internet connection, you can dial in via phone. Numbers and meeting ids are included in the calendar invitation.
-* You can dial in with "one-click" from your phone by clicking on the respective field from the google calendar event. 
+* You can dial in with "one-click" from your phone by clicking on the respective field from the google calendar event. This will dial in and enter the meeting id for you.
 * Once you have joined a meeting, you can merge the audio and video from within the zoom app on your desktop; this will allow you to mute yourself etc. from your computer, while still ensuring you do not lose audio of your connection is unstable.
 
