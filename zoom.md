@@ -2,6 +2,7 @@
 * [Setting Up](#setting-up)
 * [Connect Your Gmail Account](#connect-your-gmail-account)
 * [Managing Zoom Meetings from Google Calendar](#managing-zoom-meetings-from-google-calendar)
+* [Joining by Phone](#joining-by-phone)
 
 ## Setting Up
 * Sign in to your [Northeastern Zoom profile](https://northeastern.zoom.us/profile) using your Northeastern credentials. Hint: These are the credentials you use to access your Husky/Northeastern email accounts.
@@ -21,4 +22,9 @@ if you are, it'll launch zoom with your pro account. You are now all set to use 
 ## Managing Zoom Meetings from Google Calendar 
 * To add a zoom conference link to your event, create an event and click "add conferencing". You should see the option to add a zoom conference.
 * You can join an existing meeting from your google calendar by clicking on the event and clicking "Join Zoom meeting" if the meeting is zoom enabled. 
+
+## Joining by Phone
+* If you have a poor internet connection, you can dial in via phone. Numbers and meeting ids are included in the calendar invitation.
+* You can dial in with "one-click" from your phone by clicking on the respective field from the google calendar event. 
+* Once you have joined a meeting, you can merge the audio and video from within the zoom app on your desktop; this will allow you to mute yourself etc. from your computer, while still ensuring you do not lose audio of your connection is unstable.
 
