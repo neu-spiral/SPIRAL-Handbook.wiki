@@ -24,7 +24,9 @@ Please designate a Google account for SPIRAL business and use it for all Google 
 
 ## Linking your Google Account to your ECE Email Address
 Make sure your ECE email is defined as an alternate for your work Google account (**not** @husky!).
-> Go to *Google Account > Personal Info  > Email > Alternate Emails* to set this up. (Note from Dana Brooks,I just looked at this and what I had to do was go to *Google Account (picture on upper right) > Personal Info (from list on upper left) > Scroll down to Contact Info and click on arrow on the right in Email box in table* )Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
+> Go to *Google Account > Personal Info  > Email > Alternate Emails* to set this up. (Note from Dana Brooks, I just looked at this and what I had to do was go to *Google Account (picture on upper right) > Personal Info (from list on upper left) > Scroll down to Contact Info and click on arrow on the right in Email box in table* ).
+
+Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
 
 ## Email Lists
 Please use your ECE email address to subscribe to appropriate google-groups below. Check your lab specific page for additional groups. You can join each of these member lists by clicking on the respective link and then clicking on "Apply for membership".
