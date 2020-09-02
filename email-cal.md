@@ -27,7 +27,7 @@ Make sure your ECE email is defined as an alternate for your work Google account
 
 Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
 
-This is not the same as forwarding, which you need to set up separately. What this does is, e.g., if someone sends a google calendar invite to your ece account it shows up in your calendar. Also, if someone shares a google drive folder with your ece account, it becomes shared with your personal account, etc.
+This is not the same as forwarding, which you need to set up separately. What this does is, it allows your work email to work as an alternate to your personal email. For example, if someone sends a google calendar invite to your ece account, it will show up in your google calendar. If someone shares a google drive folder with your ece account, or with a google group your ece account belongs to, it becomes shared with your personal account, etc. This allows you to get access to all these google services (calendar, drives, etc.) without sharing your personal google email with anyone.
 
 ## Email Lists
 Please use your ECE email address to subscribe to appropriate google-groups below. Check your lab specific page for additional groups. You can join each of these member lists by clicking on the respective link and then clicking on "Apply for membership".
