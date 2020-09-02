@@ -23,7 +23,7 @@ Please designate a Google account for SPIRAL business and use it for all Google 
 
 
 ## Linking your Google Account to your ECE Email Address
-Make sure your ECE email is defined as an alternate for your work Google account (**not** @husky!). To do so, go to *Google Account > Personal Info* [here](https://myaccount.google.com/personal-info). Scroll down to Contact Info and click on arrow on the right in Email box in table. Add your ece email address as an alternate email.
+Make sure your ECE email is defined as an alternate for your work Google account (**not** @husky!). To do so, go to *Google Account > Personal Info* using [this link](https://myaccount.google.com/personal-info). Scroll down to Contact Info and click on arrow on the right in Email box in table. Add your ece email address as an alternate email.
 
 Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
 
