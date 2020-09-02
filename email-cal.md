@@ -1,6 +1,6 @@
 # Email, Slack, and Calendars
 
-* [Linking your Google Account to your ECE Email Address](#linking-your-google-account-to-your-ece-email-address)
+* [Setting Your ECE Email Address as an Alternate to Your Google Account](#setting-your-ece-email-address-as-an-alternate-to-your-google-account)
 * [Email Forwarding](#email-forwarding)
 * [Email Lists](#email-lists)
   *  [Setting your display name](#setting-your-display-name)
@@ -23,7 +23,7 @@ Please designate a Google account for SPIRAL business and use it for all Google 
 - Do **NOT** use the @husky.neu.edu email address and the associated Google account for any SPIRAL business. These are restricted Google accounts that cause too much trouble for everyone; just forward emails from @husky to your preferred email address and never introduce the @husky email address to circulation.
 
 
-## Linking your Google Account to your ECE Email Address
+## Setting Your ECE Email Address as an Alternate to Your Google Account
 Make sure your ECE email is defined as an alternate for your work Google account (**not** @husky!). To do so, go to *Google Account > Personal Info* using [this link](https://myaccount.google.com/personal-info). Scroll down to Contact Info and click on arrow on the right in Email box in table. Add your ece email address as an alternate email.
 
 Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
