@@ -51,7 +51,7 @@ The NU-wide wifi access point SSID is NUwave; you can access it using your north
 
 A lot of services used in SPIRAL depend on google infrastructure, and completing the following steps ASAP is imperative:
    - If you don't have one already, [create a gmail account](http://www.gmail.com). 
-   - Set your ECE Email Address as an alternate to your Google account following these [instructions](email-cal#setting-your-ece-email-address-as-an-alternate-to-your-google-account).
+   - Set your ECE email address as an alternate to your Google account following these [instructions](email-cal#setting-your-ece-email-address-as-an-alternate-to-your-google-account).
    - Add SPIRAL's [calendars](email-cal#calendars) to your [google calendar](https://calendar.google.com/).
    - Enroll in all SPIRAL [email lists](email-cal#email-lists) that apply to you (and [set your display name](email-cal##setting-display-name)).
    - Add  [SPIRAL's shared folder](computing-resources#google-drive) to your [Google Drive](https://drive.google.com). Do so *after* you have enrolled to the `neu-spiral` [mailing list](email-cal#email-lists): you need to do this to get access.
