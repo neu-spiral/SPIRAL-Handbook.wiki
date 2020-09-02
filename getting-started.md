@@ -3,8 +3,8 @@
 * [NUID](#nuid)
 * [WIFI Access](#wifi-access)
 * [Access to Buildings](#access-to-buildings)
-* [Google Services](#google-services)
 * [NEU & COE IT Services](#neu-and-coe-it-services)
+* [Google Services](#google-services)
 * [Github](#github)
 * [Training](#training)
 * [Lab-Specific Topics](#lab-specific-topics)
@@ -38,22 +38,23 @@ The NU-wide wifi access point SSID is NUwave; you can access it using your north
 > open doors with your phone.
 
 
+
+## NEU and COE IT Services
+ 
+- Get an ECE email account [here](https://www2.coe.neu.edu/account/register.cgi). **This is not optional! Do not rely on using your @husky email address as a work email address!** Try to get your family name as username (if available). Follow [these instructions](email-cal#setting-your-ece-email-address-as-an-alternate-to-your-google-account) to link your ECE email as altenate email to your gmail, and to subscribe to SPIRAL mailing lists and calendars.  
+- Get access to the SPIRAL disk drive, a.k.a the [S Drive](computing-resources#s-drive). 
+- Send email to help@coe.neu.edu (cc your advisor) and ask for [ShareLatex](www.sharelatex.org) license. After they confirm your ShareLatex license, register at http://www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program. 
+- Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki). See [lab-specific topics](#lab-specific-topics) to see if you need to request privileged access to restricted queues.
+- Certain COE and NU services (including access to the [S Drive](computing-resources#s-drive)) are accessible off-campus only using a VPN.  You may want to install the appropriate software (the VPN requires multiple factor authentication), especially if you are traveling overseas; instructions can be found [here](computing-resources#virtual-private-network).
+
 ## Google Services
 
 A lot of services used in SPIRAL depend on google infrastructure, and completing the following steps ASAP is imperative:
    - If you don't have one already, [create a gmail account](http://www.gmail.com). 
+   - Set your ECE Email Address as an alternate to your Google account following these [instructions](email-cal#setting-your-ece-email-address-as-an-alternate-to-your-google-account).
    - Add SPIRAL's [calendars](email-cal#calendars) to your [google calendar](https://calendar.google.com/).
    - Enroll in all SPIRAL [email lists](email-cal#email-lists) that apply to you (and [set your display name](email-cal##setting-display-name)).
    - Add  [SPIRAL's shared folder](computing-resources#google-drive) to your [Google Drive](https://drive.google.com). Do so *after* you have enrolled to the `neu-spiral` [mailing list](email-cal#email-lists): you need to do this to get access.
-
-## NEU and COE IT Services
- 
-- Get an ECE email account [here](https://www2.coe.neu.edu/account/register.cgi). **This is not optional! Do not rely on using your @husky email address as a work email address!** Try to get your family name as username (if available). Follow [these instructions](email-cal) to link your ECE email as altenative email to your gmail, and to subscribe to SPIRAL mailing lists and calendars.  
-- Get access to the SPIRAL disk drive, a.k.a the [S Drive](computing-resources#s-drive). 
-- Send email to Fred DellaPorta (help@coe.neu.edu, cc your advisor) and ask for [ShareLatex](www.sharelatex.org) license. After Fred confirms your ShareLatex license, register at http://www.sharelatex.com with your ECE email address. SPIRAL uses ShareLatex as the default academic document editing program. 
-- Go to https://rooms.ece.neu.edu and login with your ECE/COE account credentials (this registers you as a user). Then send an email to Fred DellaPorta (help@ece.neu.edu) and ask for permission to make reservations through this portal.
-- Apply for an account on the [Discovery Cluster](https://github.com/neu-spiral/Discovery-Cluster/wiki). See [lab-specific topics](#lab-specific-topics) to see if you need to request privileged access to restricted queues.
-- Certain COE and NU services (including access to the [S Drive](computing-resources#s-drive)) are accessible off-campus only using a VPN.  You may want to install the appropriate software (the VPN requires multiple factor authentication), especially if you are traveling overseas; instructions can be found [here](computing-resources#virtual-private-network).
 
 
 
