@@ -1,6 +1,7 @@
 # Email, Slack, and Calendars
 
 * [Linking your Google Account to your ECE Email Address](#linking-your-google-account-to-your-ece-email-address)
+* [Email Forwarding](#email-forwarding)
 * [Email Lists](#email-lists)
   *  [Setting your display name](#setting-your-display-name)
 * [Slack](#slack)
@@ -28,6 +29,15 @@ Make sure your ECE email is defined as an alternate for your work Google account
 Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
 
 This is not the same as forwarding, which you need to set up separately. What this does is, it allows your work email to work as an alternate to your personal email. For example, if someone sends a google calendar invite to your ece account, it will show up in your google calendar. If someone shares a google drive folder with your ece account, or with a google group your ece account belongs to, it becomes shared with your personal account, etc. This allows you to get access to all these google services (calendar, drives, etc.) without sharing your personal google email with anyone.
+
+## Email Forwarding
+
+You can also set up email forwarding, to forward your email to your personal google account.
+
+* Instructions on how to set up email forwarding of your ece.neu.edu email are [here](https://help.coe.neu.edu/coehelp/index.php/Email_Questions).
+* Instructions on how to set up email forwarding of your northeastern.edu email are [here](https://northeastern.service-now.com/kb_view.do?sys_kb_id=2f949062db547304e459f3931d96199a&sysparm_class_name=kb_knowledge)
+
+If you have set up any of these email accounts as [alternate accounts](#linking-your-google-account-to-your-ece-email-address) to your email address, you can also respond/write emails as "@ece.neu.edu" or as "@northeastern.edu". This will also allow you to correspond with people via gmail, without however sharing your personal email account with them.
 
 ## Email Lists
 Please use your ECE email address to subscribe to appropriate google-groups below. Check your lab specific page for additional groups. You can join each of these member lists by clicking on the respective link and then clicking on "Apply for membership".
