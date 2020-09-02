@@ -35,7 +35,7 @@ This is not the same as forwarding, which you need to set up separately. What th
 You can also set up email forwarding, to forward your email to your personal google account.
 
 * Instructions on how to set up email forwarding of your ece.neu.edu email are [here](https://help.coe.neu.edu/coehelp/index.php/Email_Questions).
-* Instructions on how to set up email forwarding of your northeastern.edu email are [here](https://northeastern.service-now.com/kb_view.do?sys_kb_id=2f949062db547304e459f3931d96199a&sysparm_class_name=kb_knowledge)
+* Instructions on how to set up email forwarding of your northeastern.edu email are [here](https://northeastern.service-now.com/kb_view.do?sys_kb_id=2f949062db547304e459f3931d96199a&sysparm_class_name=kb_knowledge).
 
 If you have set up any of these email accounts as [alternate accounts](#linking-your-google-account-to-your-ece-email-address) to your email address, you can also respond/write emails as "@ece.neu.edu" or as "@northeastern.edu". This will also allow you to correspond with people via gmail, without however sharing your personal email account with them.
 
