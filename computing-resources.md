@@ -42,6 +42,8 @@ If you are connecting from outside the campus, use the [NEU-VPN](#virtual-privat
 ### Windows:
 My Computer > Tools > Map Network Drive. Server: ```\\shares.coe.neu.edu\spiral``` . Authenticate with your COE/ECE username and password. {Strongly Suggested: Map as S drive.} In the login credential entry window, for username use ```WINCOE\<your_coe_username>``` so that the domain is set properly for your remote connection attempt. For CLI gurus:  ```net use s: \\shares.coe.neu.edu\spiral /u:WINCOE\<your_coe_username> <your_coe_password>```
 
+#### Troubleshoot:
+* `The specified network password is not correct`: If you can login to the COE/ECE webmail service using the same password that means your password expired for network drive mapping. Change your password from [here](https://help.coe.neu.edu/coehelp/index.php/Password) and remap S drive with using the new password.
 
 ### Linux:
 
