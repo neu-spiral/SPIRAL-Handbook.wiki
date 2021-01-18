@@ -207,7 +207,7 @@ Please use the following generic acknowledgement sentences as appropriate for yo
 
 * **ASSIST/iROP**
 > Our work is supported by NIH (R01EY019474), NSF (SCH-1622542 at MGH, SCH-1622536 at Northeastern, 
-> SCH-1622679 at OHSU, Facebook Statistics Fellowship, and by unrestricted departmental funding from Research to Prevent Blindness (OHSU).
+> SCH-1622679 at OHSU), a Facebook Research Award, and by unrestricted departmental funding from Research to Prevent Blindness (OHSU).
 
 * **Brain-interfaces** (possibly including some SHARP papers)
 > Our work is supported by NSF (IIS-1149570, CNS-1544895, IIS-1715858), DHHS (90RE5017-02-01), and NIH (R01DC009834). 
