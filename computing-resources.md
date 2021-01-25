@@ -55,7 +55,7 @@ sudo apt install cifs-utils keyutils
 mkdir -p <your_mounting_point>
 
 # Mount
-sudo mount -t cifs -o user=<user>,uid=$(id -u),gid=$(id -g) //shares.coe.neu.edu/spiral <your_mounting_point>
+sudo mount -t cifs -o username=<user> //shares.coe.neu.edu/spiral <your_mounting_point>
 
 # List
 ls <your_mounting_point>
