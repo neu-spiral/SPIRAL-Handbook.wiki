@@ -1,5 +1,6 @@
 ### Human Subject Protection and Research Integrity Training
-Complete http://phrp.nihtraining.com/users/login.php (~3 hours) and send certificate pdf to erdogmus@ece.neu.edu.
+Complete the Citi Program Human Subject Protection Training https://www.citiprogram.org and send certificate pdf to erdogmus@ece.neu.edu.
+More information can be found here: https://research.northeastern.edu/hsrp/training/
 
 ### CSL Google Resources
 [G/CSL](https://drive.google.com/open?id=0B31qFbHSxDB4MWhxZy1kM0Ficm8) Add this shared CSL folder to your gDrive.
