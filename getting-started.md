@@ -74,7 +74,7 @@ organization repositories, and ensures that code you contribute is accessible by
 
 Confirm with your advisor which of the following training courses you need to complete.
 
-* **Human Subject Protection and Research Integrity Training**. Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 hours) and send certificate pdf to your advisor. Update: This might be an old link, please try [this](https://www.citiprogram.org/index.cfm?).
+* **Human Subject Protection and Research Integrity Training**. Complete [this training class](http://phrp.nihtraining.com/users/login.php) (~3 hours) and send certificate pdf to your advisor. Update: This is an old link, please complete the Citi Program Human Subject Protection Training instead [here](https://about.citiprogram.org/). For more information please check [here](https://research.northeastern.edu/hsrp/training/).
 * **NSF Responsible Conduct of Research.** Complete [NSF's RCR training class](http://www.northeastern.edu/research/responsible-conduct-of-research/nsf-rcr-policy/). See also [this](http://www.northeastern.edu/research/responsible-conduct-of-research/rcr-training-plan/).  A passing grade of 80% must be achieved on the quizzes taken at the end of these modules. Notification of successful completion of on-line training will be provided by e-mail to the student, post-doc fellow, or faculty, and to the Office of Research Compliance.
 * **Environmental Health and Safety Training**. Everyone located at ISEC should complete [this training class](https://www.northeastern.edu/ehs/training/online-training/).
 
