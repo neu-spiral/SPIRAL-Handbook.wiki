@@ -35,7 +35,8 @@ Here are a few additional resources on LaTeX:
 ## Northeastern Resources
 
 * [ECE Graduate Student Resources](http://www.ece.neu.edu/ece/graduate-studies/current-grad-students), including the Graduate Program Guide, annual review forms, etc.
-* [NEU library](https://library.northeastern.edu/). If you are trying to access an online article and cannot despite being on campus, sometimes going through the library's search function is successful. 
+* [NEU library](https://library.northeastern.edu/). If you are trying to access an online article and cannot despite being on campus, sometimes going through the library's search function is successful.
+* [NEU Adobe student license](https://adobe.northeastern.edu/). If you are trying to collect multiple form signatures electronically, using adobe acrobat reader would be a good choice. It can get documents signed by others using Fill and Sign tool. It lets signers quickly sign agreements from anywhere using a web browser or mobile device. Signers are not required to purchase any Adobe product to sign the agreements. Detailed introduction can be found [here](https://helpx.adobe.com/acrobat/using/send-for-signature.html).
 * Student Associations:
   * [Northeastern ECE PhD Students Association (NEPSA)](https://web.northeastern.edu/nepsa/)
   * [Iranian Students Association (ISAN)](http://neu.orgsync.com/show_profile/27984-iranian-student-association-of-northeastern-university/)
