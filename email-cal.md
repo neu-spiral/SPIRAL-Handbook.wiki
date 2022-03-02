@@ -28,7 +28,9 @@ Make sure your ECE email is defined as an alternate for your work Google account
 
 Actually, while you are at it, list ALL of your email addresses in existence as alternates to your google account; there is no downside to it.
 
-This is not the same as forwarding, which you need to set up separately. What this does is, it allows your work email to work as an alternate to your personal email. For example, if someone sends a google calendar invite to your ece account, it will show up in your google calendar. If someone shares a google drive folder with your ece account, or with a google group your ece account belongs to, it becomes shared with your personal account, etc. This allows you to get access to all these google services (calendar, drives, etc.) without sharing your personal google email with anyone.
+Setting up an alternate email is not the same as forwarding, which you need to set up separately. What this does is, it allows your work email to work as an alternate to your personal email. For example, if someone sends a google calendar invite to your ece account, it will show up in your google calendar. If someone shares a google drive folder with your ece account, or with a google group your ece account belongs to, it becomes shared with your personal account, etc. This allows you to get access to all these google services (calendar, drives, etc.) without sharing your personal google email with anyone.
+
+Note: If you still have trouble seeing and responding to calendar invitations across calendars, make sure to visit the Calendar Settings of your work Google account and activate "Allow responding to invitations forwarded through alternative email addresses" option (This option can be found under "Other Notifications" section).
 
 ## Email Forwarding
 
