@@ -39,7 +39,7 @@ You can also set up email forwarding, to forward your email to your personal goo
 * Instructions on how to set up email forwarding of your ece.neu.edu email are [here](https://help.coe.neu.edu/coehelp/index.php/Email_Questions).
 * Instructions on how to set up email forwarding of your northeastern.edu email are [here](https://northeastern.service-now.com/kb_view.do?sys_kb_id=2f949062db547304e459f3931d96199a&sysparm_class_name=kb_knowledge).
 
-If you have set up any of these email accounts as [alternate accounts](#linking-your-google-account-to-your-ece-email-address) to your email address, you can also respond/write emails as "@ece.neu.edu" or as "@northeastern.edu". This will also allow you to correspond with people via gmail, without however sharing your personal email account with them.
+If you have set up any of these email accounts as [alternate accounts](#linking-your-google-account-to-your-ece-email-address) to your email address, you can also respond/write emails as "@ece.neu.edu" or as "@northeastern.edu" by following instructions [here](https://support.google.com/mail/answer/22370?hl=en). The COE Northeastern SMTP server information and ports required for setting up alternate accounts and sending emails from different addresses may be found on the [COE email questions wiki](https://wiki.coe.neu.edu/xwiki/bin/view/Main/Email_Questions/). This will also allow you to correspond with people via gmail, without however sharing your personal email account with them.
 
 ## Email Lists
 Please use your ECE email address to subscribe to appropriate google-groups below. Check your lab specific page for additional groups. You can join each of these member lists by clicking on the respective link and then clicking on "Apply for membership".
