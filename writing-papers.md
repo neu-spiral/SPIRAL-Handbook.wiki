@@ -36,6 +36,9 @@ You will be doing a lot of this while a SPIRAL member, so make sure to familiari
 * Always put (physically) meaningful axis labels and descriptive titles on figures.
 * CSL presentations/posters must use these templates: `S:\CSL\_Resources\Templates`
 
+## Creating Overleaf Account
+* Northeastern University has a campus wide license for Overleaf Professional (formerly ShareLatex). Anyone with a `@northeastern.edu` email address may sign up by following the instructions [here](https://www.overleaf.com/edu/northeastern).
+
 ##  Using Overleaf and Git to Write in LaTeX
 
 * As noted above, to create your project first sign in with the SPIRAL account and then create the project. Follow SPIRAL naming conventions. Invite co-authors from this account. Then sign in and use your own account to actually edit.
