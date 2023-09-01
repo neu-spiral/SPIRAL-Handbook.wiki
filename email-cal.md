@@ -36,7 +36,7 @@ Note: If you still have trouble seeing and responding to calendar invitations ac
 
 You can also set up email forwarding, to forward your email to your personal google account.
 
-* Instructions on how to set up email forwarding of your ece.neu.edu email are [here](https://help.coe.neu.edu/coehelp/index.php/Email_Questions).
+* For setting up email forwarding of your ece.neu.edu email, open the ECE webmail through [here](https://webmail.coe.neu.edu/login.php). After logging into the ECE webmail, open "Forwarding" under the "My Account" panel at the top of the page.
 * Instructions on how to set up email forwarding of your northeastern.edu email are [here](https://northeastern.service-now.com/kb_view.do?sys_kb_id=2f949062db547304e459f3931d96199a&sysparm_class_name=kb_knowledge).
 
 If you have set up any of these email accounts as [alternate accounts](#linking-your-google-account-to-your-ece-email-address) to your email address, you can also respond/write emails as "@ece.neu.edu" or as "@northeastern.edu" by following instructions [here](https://support.google.com/mail/answer/22370?hl=en). The Northeastern COE SMTP server information and ports required for sending emails via your gmail account using your Northeastern COE address may be found on the [COE email questions wiki](https://wiki.coe.neu.edu/xwiki/bin/view/Main/Email_Questions/). This will also allow you to correspond with people via gmail, without however sharing your personal email account with them.
