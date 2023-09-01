@@ -30,7 +30,7 @@ Actually, while you are at it, list ALL of your email addresses in existence as 
 
 Setting up an alternate email is not the same as forwarding, which you need to set up separately. What this does is, it allows your work email to work as an alternate to your personal email. For example, if someone sends a google calendar invite to your ece account, it will show up in your google calendar. If someone shares a google drive folder with your ece account, or with a google group your ece account belongs to, it becomes shared with your personal account, etc. This allows you to get access to all these google services (calendar, drives, etc.) without sharing your personal google email with anyone.
 
-Note: If you still have trouble seeing and responding to calendar invitations across calendars, make sure to visit the Calendar Settings of your work Google account and activate "Allow responding to invitations forwarded through alternative email addresses" option (This option can be found under "Other Notifications" section).
+Note: If you still have trouble seeing and responding to calendar invitations across calendars, first make sure to [set your ece email as alternate email](#linking-your-google-account-to-your-ece-email-address). Afterwards, make sure to visit the Calendar Settings of your work Google account and activate "Allow responding to invitations forwarded through alternative email addresses" option. This option can be found under "Other Notifications" section after you click 3 dots next to your personal calendar (the one with your name) and go into the "Settings and Sharing". From now on, the invitations to alternate email addresses will allow event invitations sent to your ece address to show up in your personal calendar.
 
 ## Email Forwarding
 
@@ -133,11 +133,7 @@ In your Google Calendar (gCal) settings, allow incoming invitations to appear au
 - Click on the gear/settings symbol (top-right)
 - Select SETTINGS
 - In GENERAL select “Yes” for “Automatically add invitations…”
-
-Allowing invitations to alternate email addresses will allow event invitations sent to your ece address to show up in your personal calendar.
-- Make sure to [set your ece email as alternate email](#linking-your-google-account-to-your-ece-email-address)
-- In calendar, click 3 dots next to your personal calendar (the one with your name).
-- Under general notifications, make sure `Allow responding to invitations forwarded through alternative email addresses` is checked.  
+  
 
 ### Creating New Events in SEC
 - Create the event in an appropriate (lab) calendar.
