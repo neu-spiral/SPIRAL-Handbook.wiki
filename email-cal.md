@@ -128,11 +128,11 @@ The procedure to add an event in SSC is as follows:
    neu_spiral@googlegroups.com (event appears in personal calendars of SPIRAL members)  
 
 
-### Automatically Add Invitations & Allow Invitations to Alternate Email Addresses
+### Automatically Add Invitations from Gmail
 In your Google Calendar (gCal) settings, allow incoming invitations to appear automatically in the calendar view.
 - Click on the gear/settings symbol (top-right)
 - Select SETTINGS
-- In GENERAL select “Yes” for “Automatically add invitations…”
+- Select “Yes” for “Show events automatically created by Gmail in my calendar”
   
 
 ### Creating New Events in SEC
