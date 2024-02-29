@@ -86,6 +86,7 @@ Several conferences require *double-blind* anonymization. This often involves, b
   * Citing your prior work in the third person (i.e., re-phrasing sentences like "In [12], we show...", to "In [12], Smith et al. show").
   * Submitting files that do not contain author names in the title. **WARNING** If you named any files based on the [package naming conventions](#package-naming-conventions), you need to rename them prior to submission.
   * Removing acknowledgments.
+  * Github code repos which are linked in papers may be anonymized using [https://anonymous.4open.science/](https://anonymous.4open.science/)
 
 Different conferences have different policies regarding anonymization, make sure you read submission instructions carefully before submitting.
 
