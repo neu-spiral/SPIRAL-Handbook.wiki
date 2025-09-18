@@ -3,7 +3,7 @@
 * [Lab and Offices](#lab-and-offices)
 * [Mailing Lists](#mailing-lists)
 * [Discovery Cluster Partitions](#discovery-cluster-partitions)
-* [Discovery Cluster Storage](#discovery-cluster-storage)
+* [Explorer Cluster Storage](#explorer-cluster-storage)
 * [Google Cloud](#google-cloud)
 * [Vacation and Travel](#vacation-and-travel)
 
@@ -22,8 +22,8 @@ Beyond the usual SPIRAL [mailing lists](email-cal), DNAL students should also su
 
 DNAL has restricted access to partitions `ioannidis` and `ioannidis2` on the Discovery Cluster, described [here](https://github.com/neu-spiral/Discovery-Cluster/wiki/partitions#dedicated-access-partitions). If you are in Prof. Ioannidis's group, please request access to these queues when you submit your application.
 
-## Discovery Cluster Storage
-DNAL has dedicated storage space on the Discovery Cluster located at `/projects/DNAL`. This shared storage is available to all lab members with appropriate access permissions and is designed for collaborative research data and project files.
+## Explorer Cluster Storage
+DNAL has dedicated storage space on the Explorer Cluster located at `/projects/DNAL`. This shared storage is available to all lab members with appropriate access permissions and is designed for collaborative research data and project files.
 
 To request access to the `/projects/DNAL` storage space:
 
